@@ -4,6 +4,7 @@ import AppIcon from '../shared/components/AppIcon.vue'
 import { useFamilyStore } from '../stores/family'
 
 const family = useFamilyStore()
+const inApp = navigator.userAgent.includes(' EnglishLearningApp/1')
 </script>
 
 <template>
@@ -11,9 +12,9 @@ const family = useFamilyStore()
     <header class="site-header">
       <div class="container header-row">
         <RouterLink class="brand-link" :to="{ name: 'parent-home' }"><AppBrand /></RouterLink>
-        <RouterLink class="profile-link" :to="{ name: 'family' }">
+        <RouterLink v-if="!inApp" class="profile-link" :to="{ name: 'family' }">
           <AppIcon name="users" />
-          切换成员
+          学生端
         </RouterLink>
       </div>
     </header>

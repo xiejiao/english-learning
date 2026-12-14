@@ -22,7 +22,7 @@ async function enter(member: FamilyMember) {
   busy.value = true
   try {
     await family.select(member)
-    await router.push({ name: member.role === 'student' ? 'student-home' : 'parent-home' })
+    await router.push({ name: 'student-home' })
   } finally {
     busy.value = false
   }
@@ -71,14 +71,14 @@ async function save() {
     <div class="family-intro">
       <div class="family-symbol"><AppIcon name="users" :size="32" /></div>
       <h1>今天谁来学习？</h1>
-      <p>选择一个家庭成员，进入各自的学习空间。</p>
+      <p>选择学生，进入自己的学习空间。</p>
     </div>
 
-    <div class="family-grid" aria-label="家庭成员">
-      <button v-for="member in family.members" :key="member.id" class="card member-card" type="button" :disabled="busy" @click="enter(member)">
+    <div class="family-grid" aria-label="学生">
+      <button v-for="member in family.students" :key="member.id" class="card member-card" type="button" :disabled="busy" @click="enter(member)">
         <MemberAvatar :member="member" />
         <strong>{{ member.name }}</strong>
-        <span>{{ member.role === 'student' ? '进入学生端' : '进入家长端' }}</span>
+        <span>进入学生端</span>
       </button>
       <button v-if="!showForm" ref="addButton" class="card member-card add-member" type="button" :disabled="busy" @click="openForm">
         <span class="avatar"><AppIcon name="plus" :size="26" /></span>

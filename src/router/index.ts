@@ -66,7 +66,9 @@ export const router = createRouter({
 router.beforeEach(async (to) => {
   const family = useFamilyStore(pinia)
   await family.initialize()
-  if (to.meta.role && family.activeMember?.role !== to.meta.role) {
+  const studentApp = navigator.userAgent.includes(' EnglishLearningStudent/1')
+  if ((to.meta.role === 'student' && family.activeMember?.role !== 'student')
+    || (to.meta.role === 'parent' && studentApp)) {
     return { name: 'family' }
   }
 })

@@ -35,7 +35,7 @@ const directory = useTextbookDirectoryStore()
 const catalog = useTextbookStore()
 const personal = usePersonalVocabularyStore()
 const learning = useLearningStore()
-const isParent = computed(() => family.activeMember?.role === 'parent')
+const isParent = computed(() => route.meta.role === 'parent')
 const student = computed(() => isParent.value
   ? family.managedStudent
   : family.activeMember?.role === 'student' ? family.activeMember : undefined)
