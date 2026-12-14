@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "unitId": "demo-unit-01",
+  "words": [
+    {
+      "id": "demo-u01-w001",
+      "word": "explore",
+      "sortOrder": 1,
+      "phonetics": { "uk": "/ɪkˈsplɔː(r)/", "us": "/ɪkˈsplɔːr/" },
+      "meanings": [{ "partOfSpeech": "动词", "zh": "探索；探究" }],
+      "phrases": [{ "en": "explore an idea", "zh": "探究一个想法" }],
+      "examples": [{ "en": "We used a map to explore the park.", "zh": "我们用地图探索了这个公园。" }],
+      "source": { "type": "demo", "reviewStatus": "demo" }
+    },
+    {
+      "id": "demo-u01-w002",
+      "word": "curious",
+      "sortOrder": 2,
+      "phonetics": { "uk": "/ˈkjʊəriəs/", "us": "/ˈkjʊriəs/" },
+      "meanings": [{ "partOfSpeech": "形容词", "zh": "好奇的" }],
+      "phrases": [{ "en": "be curious about", "zh": "对……感到好奇" }],
+      "examples": [{ "en": "I am curious about how birds find their way.", "zh": "我很好奇鸟类是怎么辨别方向的。" }],
+      "source": { "type": "demo", "reviewStatus": "demo" }
+    },
+    {
+      "id": "demo-u01-w003",
+      "word": "observe",
+      "sortOrder": 3,
+      "phonetics": { "uk": "/əbˈzɜːv/", "us": "/əbˈzɝːv/" },
+      "meanings": [{ "partOfSpeech": "动词", "zh": "观察；留意" }],
+      "examples": [{ "en": "Observe how the leaves change each week.", "zh": "观察树叶每周是怎样变化的。" }],
+      "source": { "type": "demo", "reviewStatus": "demo" }
+    },
+    {
+      "id": "demo-u01-w004",
+      "word": "practice",
+      "sortOrder": 4,
+      "phonetics": { "uk": "/ˈpræktɪs/", "us": "/ˈpræktɪs/" },
+      "meanings": [{ "partOfSpeech": "名词", "zh": "练习；训练" }, { "partOfSpeech": "动词（美式）", "zh": "练习" }],
+      "phrases": [{ "en": "basketball practice", "zh": "篮球训练" }],
+      "source": { "type": "demo", "reviewStatus": "demo" }
+    },
+    {
+      "id": "demo-u01-w005",
+      "word": "share",
+      "sortOrder": 5,
+      "phonetics": { "uk": "/ʃeə(r)/", "us": "/ʃer/" },
+      "meanings": [{ "partOfSpeech": "动词", "zh": "分享；共用" }],
+      "examples": [{ "en": "Can you share your notes with me?", "zh": "你能和我分享一下你的笔记吗？" }],
+      "source": { "type": "demo", "reviewStatus": "demo" }
+    },
+    {
+      "id": "demo-u01-w006",
+      "word": "improve",
+      "sortOrder": 6,
+      "phonetics": { "uk": "/ɪmˈpruːv/", "us": "/ɪmˈpruːv/" },
+      "meanings": [{ "partOfSpeech": "动词", "zh": "改进；提高" }],
+      "examples": [{ "en": "Reading every day can help you improve your English.", "zh": "每天阅读能帮助你提高英语水平。" }],
+      "source": { "type": "demo", "reviewStatus": "demo" }
+    }
+  ]
+}

@@ -1,0 +1,1072 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fltrp-g8a-u03",
+  "words": [
+    {
+      "id": "fltrp-g8a-u03-w001",
+      "word": "fair",
+      "sortOrder": 1,
+      "phonetics": {
+        "uk": "/feə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "展览会"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w002",
+      "word": "block",
+      "sortOrder": 2,
+      "phonetics": {
+        "uk": "/blɒk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "一块（指木头、石头等有直边的硬物）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w003",
+      "word": "artificial",
+      "sortOrder": 3,
+      "phonetics": {
+        "uk": "/ˌɑːtɪˈfɪʃəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "人造的，人工的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w004",
+      "word": "hook",
+      "sortOrder": 4,
+      "phonetics": {
+        "uk": "/hʊk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "钩状物"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w005",
+      "word": "cost",
+      "sortOrder": 5,
+      "phonetics": {
+        "uk": "/kɒst/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "价格为，需支付（某一数量的钱）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w006",
+      "word": "condition",
+      "sortOrder": 6,
+      "phonetics": {
+        "uk": "/kənˈdɪʃən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "状况，状态；条件"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w007",
+      "word": "blow sb away",
+      "sortOrder": 7,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "使大为惊讶"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w008",
+      "word": "lend",
+      "sortOrder": 8,
+      "phonetics": {
+        "uk": "/lend/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "借给，借出"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w009",
+      "word": "lend (sb) a hand",
+      "sortOrder": 9,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "帮助（某人）做事；（给某人）搭把手"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w010",
+      "word": "improve",
+      "sortOrder": 10,
+      "phonetics": {
+        "uk": "/ɪmˈpruːv/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "改善，改进；变得更好"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w011",
+      "word": "3-D",
+      "sortOrder": 11,
+      "phonetics": {
+        "uk": "/ˌθriː ˈdiː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "三维的，立体的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w012",
+      "word": "printer",
+      "sortOrder": 12,
+      "phonetics": {
+        "uk": "/ˈprɪntə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "打印机"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w013",
+      "word": "invent",
+      "sortOrder": 13,
+      "phonetics": {
+        "uk": "/ɪnˈvent/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "发明，创造"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w014",
+      "word": "signal",
+      "sortOrder": 14,
+      "phonetics": {
+        "uk": "/ˈsɪɡnəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "信号"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w015",
+      "word": "weigh",
+      "sortOrder": 15,
+      "phonetics": {
+        "uk": "/weɪ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "重，重量是……"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w016",
+      "word": "kilogram",
+      "sortOrder": 16,
+      "phonetics": {
+        "uk": "/ˈkɪləɡræm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "千克，公斤"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w017",
+      "word": "fix",
+      "sortOrder": 17,
+      "phonetics": {
+        "uk": "/fɪks/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "解决（问题）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w018",
+      "word": "one after another",
+      "sortOrder": 18,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "一个接一个"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w019",
+      "word": "invention",
+      "sortOrder": 19,
+      "phonetics": {
+        "uk": "/ɪnˈvenʃən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "发明（物）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w020",
+      "word": "download",
+      "sortOrder": 20,
+      "phonetics": {
+        "uk": "/ˌdaʊnˈləʊd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "下载"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w021",
+      "word": "allow",
+      "sortOrder": 21,
+      "phonetics": {
+        "uk": "/əˈlaʊ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "允许，容许，准许"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w022",
+      "word": "solve",
+      "sortOrder": 22,
+      "phonetics": {
+        "uk": "/sɒlv/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "解决"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w023",
+      "word": "blind",
+      "sortOrder": 23,
+      "phonetics": {
+        "uk": "/blaɪnd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "盲的，失明的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w024",
+      "word": "machine",
+      "sortOrder": 24,
+      "phonetics": {
+        "uk": "/məˈʃiːn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "机器"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w025",
+      "word": "warn",
+      "sortOrder": 25,
+      "phonetics": {
+        "uk": "/wɔːn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "警告，告诫；提醒"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w026",
+      "word": "object",
+      "sortOrder": 26,
+      "phonetics": {
+        "uk": "/ˈɒbdʒɪkt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "物体"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w027",
+      "word": "sense",
+      "sortOrder": 27,
+      "phonetics": {
+        "uk": "/sens/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "检测出"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w028",
+      "word": "congratulations",
+      "sortOrder": 28,
+      "phonetics": {
+        "uk": "/kənˌɡrætʃəˈleɪʃənz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "祝贺的话"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w029",
+      "word": "everyday",
+      "sortOrder": 29,
+      "phonetics": {
+        "uk": "/ˈevrideɪ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "日常的；平常的；每天的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w030",
+      "word": "trouble",
+      "sortOrder": 30,
+      "phonetics": {
+        "uk": "/ˈtrʌbəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "使忧虑，使苦恼"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w031",
+      "word": "creative",
+      "sortOrder": 31,
+      "phonetics": {
+        "uk": "/kriˈeɪtɪv/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "有创造力的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w032",
+      "word": "imaginative",
+      "sortOrder": 32,
+      "phonetics": {
+        "uk": "/ɪˈmædʒənətɪv/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "富有想象力的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w033",
+      "word": "inventor",
+      "sortOrder": 33,
+      "phonetics": {
+        "uk": "/ɪnˈventə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "发明者，发明家"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w034",
+      "word": "am",
+      "sortOrder": 34,
+      "phonetics": {
+        "uk": "/ˌeɪ ˈem/"
+      },
+      "meanings": [
+        {
+          "zh": "午前，上午"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w035",
+      "word": "pm",
+      "sortOrder": 35,
+      "phonetics": {
+        "uk": "/ˌpiː ˈem/"
+      },
+      "meanings": [
+        {
+          "zh": "下午"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w036",
+      "word": "glue",
+      "sortOrder": 36,
+      "phonetics": {
+        "uk": "/ɡluː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "胶，胶水"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w037",
+      "word": "fail",
+      "sortOrder": 37,
+      "phonetics": {
+        "uk": "/feɪl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "失败"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w038",
+      "word": "curiosity",
+      "sortOrder": 38,
+      "phonetics": {
+        "uk": "/ˌkjʊəriˈɒsəti/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "好奇心"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w039",
+      "word": "once",
+      "sortOrder": 39,
+      "phonetics": {
+        "uk": "/wʌns/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "过去，曾经"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w040",
+      "word": "talent",
+      "sortOrder": 40,
+      "phonetics": {
+        "uk": "/ˈtælənt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "天资，天赋，才能"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w041",
+      "word": "passionately",
+      "sortOrder": 41,
+      "phonetics": {
+        "uk": "/ˈpæʃənətli/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "强烈地"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w042",
+      "word": "drive",
+      "sortOrder": 42,
+      "phonetics": {
+        "uk": "/draɪv/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "促使"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w043",
+      "word": "detector",
+      "sortOrder": 43,
+      "phonetics": {
+        "uk": "/dɪˈtektə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "探测器，检测器"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w044",
+      "word": "achievement",
+      "sortOrder": 44,
+      "phonetics": {
+        "uk": "/əˈtʃiːvmənt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "成绩；成就"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w045",
+      "word": "role",
+      "sortOrder": 45,
+      "phonetics": {
+        "uk": "/rəʊl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "作用"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w046",
+      "word": "development",
+      "sortOrder": 46,
+      "phonetics": {
+        "uk": "/dɪˈveləpmənt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "进步，发展"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w047",
+      "word": "be drawn to",
+      "sortOrder": 47,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "被……吸引"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w048",
+      "word": "electricity",
+      "sortOrder": 48,
+      "phonetics": {
+        "uk": "/ɪˌlekˈtrɪsəti/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "电"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w049",
+      "word": "during",
+      "sortOrder": 49,
+      "phonetics": {
+        "uk": "/ˈdjʊərɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "prep.",
+          "zh": "在……期间"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w050",
+      "word": "more",
+      "sortOrder": 50,
+      "phonetics": {
+        "uk": "/mɔː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "另外的，更多的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w051",
+      "word": "lightning",
+      "sortOrder": 51,
+      "phonetics": {
+        "uk": "/ˈlaɪtnɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "闪电"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w052",
+      "word": "lightning rod",
+      "sortOrder": 52,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "避雷针"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w053",
+      "word": "pioneer",
+      "sortOrder": 53,
+      "phonetics": {
+        "uk": "/ˌpaɪəˈnɪə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "先驱，先锋，创始人"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w054",
+      "word": "exploration",
+      "sortOrder": 54,
+      "phonetics": {
+        "uk": "/ˌekspləˈreɪʃən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "探索；探险；勘探；勘查"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w055",
+      "word": "test",
+      "sortOrder": 55,
+      "phonetics": {
+        "uk": "/test/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "试验，检验"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w056",
+      "word": "later",
+      "sortOrder": 56,
+      "phonetics": {
+        "uk": "/ˈleɪtə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "以后的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u03-w057",
+      "word": "generation",
+      "sortOrder": 57,
+      "phonetics": {
+        "uk": "/ˌdʒenəˈreɪʃən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "一代（人）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    }
+  ]
+}

@@ -1,0 +1,858 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fltrp-g7b-u05",
+  "words": [
+    {
+      "id": "fltrp-g7b-u05-w001",
+      "word": "plateau",
+      "sortOrder": 1,
+      "phonetics": {
+        "uk": "/ˈplætəʊ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "高原"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w002",
+      "word": "most",
+      "sortOrder": 2,
+      "phonetics": {
+        "uk": "/məʊst/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "最"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w003",
+      "word": "cloud",
+      "sortOrder": 3,
+      "phonetics": {
+        "uk": "/klaʊd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "云"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w004",
+      "word": "soft",
+      "sortOrder": 4,
+      "phonetics": {
+        "uk": "/sɒft/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "柔软的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w005",
+      "word": "brightly",
+      "sortOrder": 5,
+      "phonetics": {
+        "uk": "/ˈbraɪtli/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "明亮地"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w006",
+      "word": "sky",
+      "sortOrder": 6,
+      "phonetics": {
+        "uk": "/skaɪ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "天，天空"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w007",
+      "word": "calm",
+      "sortOrder": 7,
+      "phonetics": {
+        "uk": "/kɑːm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "镇静的，沉着的；心平气和的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w008",
+      "word": "above",
+      "sortOrder": 8,
+      "phonetics": {
+        "uk": "/əˈbʌv/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "prep.",
+          "zh": "在（……）上方"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w009",
+      "word": "express",
+      "sortOrder": 9,
+      "phonetics": {
+        "uk": "/ɪkˈspres/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "表达；表示；表现"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w010",
+      "word": "grassland",
+      "sortOrder": 10,
+      "phonetics": {
+        "uk": "/ˈɡrɑːslænd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "草原"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w011",
+      "word": "field",
+      "sortOrder": 11,
+      "phonetics": {
+        "uk": "/fiːld/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "田地，田野"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w012",
+      "word": "than",
+      "sortOrder": 12,
+      "phonetics": {
+        "uk": "/ðæn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "prep.",
+          "zh": "比"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w013",
+      "word": "few",
+      "sortOrder": 13,
+      "phonetics": {
+        "uk": "/fjuː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "很少，不多"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w014",
+      "word": "restaurant",
+      "sortOrder": 14,
+      "phonetics": {
+        "uk": "/ˈrestərɒnt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "饭店，餐馆"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w015",
+      "word": "present",
+      "sortOrder": 15,
+      "phonetics": {
+        "uk": "/ˈprezənt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "礼物，赠品"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w016",
+      "word": "better",
+      "sortOrder": 16,
+      "phonetics": {
+        "uk": "/ˈbetə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "更好的，较好的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w017",
+      "word": "proud",
+      "sortOrder": 17,
+      "phonetics": {
+        "uk": "/praʊd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "自豪的，得意的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w018",
+      "word": "diary",
+      "sortOrder": 18,
+      "phonetics": {
+        "uk": "/ˈdaɪəri/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "日记，日志"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w019",
+      "word": "describe",
+      "sortOrder": 19,
+      "phonetics": {
+        "uk": "/dɪˈskraɪb/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "描述，描写"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w020",
+      "word": "tide",
+      "sortOrder": 20,
+      "phonetics": {
+        "uk": "/taɪd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "海潮，潮汐"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w021",
+      "word": "metre",
+      "sortOrder": 21,
+      "phonetics": {
+        "uk": "/ˈmiːtə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "米，公尺"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w022",
+      "word": "exhibition",
+      "sortOrder": 22,
+      "phonetics": {
+        "uk": "/ˌeksəˈbɪʃən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "展览（会）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w023",
+      "word": "lungfish",
+      "sortOrder": 23,
+      "phonetics": {
+        "uk": "/ˈlʌŋfɪʃ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "肺鱼"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w024",
+      "word": "lung",
+      "sortOrder": 24,
+      "phonetics": {
+        "uk": "/lʌŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "肺"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w025",
+      "word": "scientist",
+      "sortOrder": 25,
+      "phonetics": {
+        "uk": "/ˈsaɪəntɪst/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "科学家"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w026",
+      "word": "develop",
+      "sortOrder": 26,
+      "phonetics": {
+        "uk": "/dɪˈveləp/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "（使）成长，（使）发展"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w027",
+      "word": "land",
+      "sortOrder": 27,
+      "phonetics": {
+        "uk": "/lænd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "陆地"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w028",
+      "word": "aloud",
+      "sortOrder": 28,
+      "phonetics": {
+        "uk": "/əˈlaʊd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "出声地"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w029",
+      "word": "die",
+      "sortOrder": 29,
+      "phonetics": {
+        "uk": "/daɪ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "消失，不复存在"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w030",
+      "word": "salty",
+      "sortOrder": 30,
+      "phonetics": {
+        "uk": "/ˈsɔːlti/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "咸的，含盐的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w031",
+      "word": "lie",
+      "sortOrder": 31,
+      "phonetics": {
+        "uk": "/laɪ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "躺，平卧"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w032",
+      "word": "surface",
+      "sortOrder": 32,
+      "phonetics": {
+        "uk": "/ˈsɜːfɪs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "表面，面"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w033",
+      "word": "flow",
+      "sortOrder": 33,
+      "phonetics": {
+        "uk": "/fləʊ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "流，流动"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w034",
+      "word": "level",
+      "sortOrder": 34,
+      "phonetics": {
+        "uk": "/ˈlevəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "水平高度；相对高度"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w035",
+      "word": "less",
+      "sortOrder": 35,
+      "phonetics": {
+        "uk": "/les/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "det.",
+          "zh": "不那么多，更（较）少"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w036",
+      "word": "suggest",
+      "sortOrder": 36,
+      "phonetics": {
+        "uk": "/səˈdʒest/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "暗示，暗指"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w037",
+      "word": "such as",
+      "sortOrder": 37,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "像，诸如，例如"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w038",
+      "word": "snake",
+      "sortOrder": 38,
+      "phonetics": {
+        "uk": "/sneɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "蛇"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w039",
+      "word": "only",
+      "sortOrder": 39,
+      "phonetics": {
+        "uk": "/ˈəʊnli/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "唯一的，仅有的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w040",
+      "word": "however",
+      "sortOrder": 40,
+      "phonetics": {
+        "uk": "/haʊˈevə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "然而，不过，但是"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w041",
+      "word": "wood",
+      "sortOrder": 41,
+      "phonetics": {
+        "uk": "/wʊd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "木头；木材，木料"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w042",
+      "word": "disappear",
+      "sortOrder": 42,
+      "phonetics": {
+        "uk": "/ˌdɪsəˈpɪə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "消失，不见"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w043",
+      "word": "if",
+      "sortOrder": 43,
+      "phonetics": {
+        "uk": "/ɪf/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "conj.",
+          "zh": "假若，要是，如果"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w044",
+      "word": "glacier",
+      "sortOrder": 44,
+      "phonetics": {
+        "uk": "/ˈɡlæsiə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "冰川"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u05-w045",
+      "word": "climate",
+      "sortOrder": 45,
+      "phonetics": {
+        "uk": "/ˈklaɪmət/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "气候"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    }
+  ]
+}

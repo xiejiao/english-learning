@@ -1,0 +1,960 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fltrp-g7b-u06",
+  "words": [
+    {
+      "id": "fltrp-g7b-u06-w001",
+      "word": "airport",
+      "sortOrder": 1,
+      "phonetics": {
+        "uk": "/ˈeəpɔːt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "机场，航空站（港）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w002",
+      "word": "burn",
+      "sortOrder": 2,
+      "phonetics": {
+        "uk": "/bɜːn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "（使）（身体部位）灼痛，（使）火辣辣地痛"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w003",
+      "word": "expect",
+      "sortOrder": 3,
+      "phonetics": {
+        "uk": "/ɪkˈspekt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "预料，预期，预计"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w004",
+      "word": "deep",
+      "sortOrder": 4,
+      "phonetics": {
+        "uk": "/diːp/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "（呼吸或叹息）深深的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w005",
+      "word": "lemon",
+      "sortOrder": 5,
+      "phonetics": {
+        "uk": "/ˈlemən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "柠檬"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w006",
+      "word": "reply",
+      "sortOrder": 6,
+      "phonetics": {
+        "uk": "/rɪˈplaɪ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "回答，答复"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w007",
+      "word": "mouthful",
+      "sortOrder": 7,
+      "phonetics": {
+        "uk": "/ˈmaʊθfʊl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（食物或饮料的）一口，一满口"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w008",
+      "word": "surprisingly",
+      "sortOrder": 8,
+      "phonetics": {
+        "uk": "/səˈpraɪzɪŋli/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "惊人地，使人吃惊地，出人意料地"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w009",
+      "word": "mask",
+      "sortOrder": 9,
+      "phonetics": {
+        "uk": "/mɑːsk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "假面具，假面"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w010",
+      "word": "normal",
+      "sortOrder": 10,
+      "phonetics": {
+        "uk": "/ˈnɔːməl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "正常的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w011",
+      "word": "ancient",
+      "sortOrder": 11,
+      "phonetics": {
+        "uk": "/ˈeɪnʃənt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "古代的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w012",
+      "word": "further",
+      "sortOrder": 12,
+      "phonetics": {
+        "uk": "/ˈfɜːðə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "更远"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w013",
+      "word": "look forward to",
+      "sortOrder": 13,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "（兴奋地）期待，盼望"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w014",
+      "word": "trip",
+      "sortOrder": 14,
+      "phonetics": {
+        "uk": "/trɪp/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "旅游；旅行，出行"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w015",
+      "word": "general",
+      "sortOrder": 15,
+      "phonetics": {
+        "uk": "/ˈdʒenərəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "大体的，大致的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w016",
+      "word": "in general",
+      "sortOrder": 16,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "通常，一般情况下；普遍地，总的说来"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w017",
+      "word": "curious",
+      "sortOrder": 17,
+      "phonetics": {
+        "uk": "/ˈkjʊəriəs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "好奇的，好打听的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w018",
+      "word": "local",
+      "sortOrder": 18,
+      "phonetics": {
+        "uk": "/ˈləʊkəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "地方性的，当（本）地的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w019",
+      "word": "places of interest",
+      "sortOrder": 19,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "名胜"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w020",
+      "word": "hotel",
+      "sortOrder": 20,
+      "phonetics": {
+        "uk": "/həʊˈtel/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "宾馆，酒店"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w021",
+      "word": "comfortable",
+      "sortOrder": 21,
+      "phonetics": {
+        "uk": "/ˈkʌmftəbəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "舒适的，令人舒服的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w022",
+      "word": "other",
+      "sortOrder": 22,
+      "phonetics": {
+        "uk": "/ˈʌðə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "另外的，其他的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w023",
+      "word": "waterfall",
+      "sortOrder": 23,
+      "phonetics": {
+        "uk": "/ˈwɔːtəfɔːl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "瀑布"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w024",
+      "word": "powerful",
+      "sortOrder": 24,
+      "phonetics": {
+        "uk": "/ˈpaʊəfəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "猛烈的，有力的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w025",
+      "word": "thunder",
+      "sortOrder": 25,
+      "phonetics": {
+        "uk": "/ˈθʌndə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "雷声"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w026",
+      "word": "painting",
+      "sortOrder": 26,
+      "phonetics": {
+        "uk": "/ˈpeɪntɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "绘画（作品）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w027",
+      "word": "roller coaster",
+      "sortOrder": 27,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "过山车，云霄飞车"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w028",
+      "word": "huge",
+      "sortOrder": 28,
+      "phonetics": {
+        "uk": "/hjuːdʒ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "巨大的，庞大的；极大量的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w029",
+      "word": "myself",
+      "sortOrder": 29,
+      "phonetics": {
+        "uk": "/maɪˈself/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "我自己"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w030",
+      "word": "ant",
+      "sortOrder": 30,
+      "phonetics": {
+        "uk": "/ænt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "蚂蚁"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w031",
+      "word": "beauty",
+      "sortOrder": 31,
+      "phonetics": {
+        "uk": "/ˈbjuːti/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "美，美丽，漂亮"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w032",
+      "word": "accept",
+      "sortOrder": 32,
+      "phonetics": {
+        "uk": "/əkˈsept/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "接受；同意做"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w033",
+      "word": "award",
+      "sortOrder": 33,
+      "phonetics": {
+        "uk": "/əˈwɔːd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "奖，奖赏；奖品；奖金"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w034",
+      "word": "understand",
+      "sortOrder": 34,
+      "phonetics": {
+        "uk": "/ˌʌndəˈstænd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "了解，知道"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w035",
+      "word": "traffic",
+      "sortOrder": 35,
+      "phonetics": {
+        "uk": "/ˈtræfɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "路上行驶的车辆，交通"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w036",
+      "word": "unexplored",
+      "sortOrder": 36,
+      "phonetics": {
+        "uk": "/ˌʌnɪkˈsplɔːd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "（地方）未曾探索的，未经勘察的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w037",
+      "word": "seriously",
+      "sortOrder": 37,
+      "phonetics": {
+        "uk": "/ˈsɪəriəsli/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "严重地，非常"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w038",
+      "word": "end",
+      "sortOrder": 38,
+      "phonetics": {
+        "uk": "/end/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "使结束，使停止"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w039",
+      "word": "spend",
+      "sortOrder": 39,
+      "phonetics": {
+        "uk": "/spend/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "度过；花（时间）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w040",
+      "word": "dream",
+      "sortOrder": 40,
+      "phonetics": {
+        "uk": "/driːm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "梦想；希望"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w041",
+      "word": "set out",
+      "sortOrder": 41,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "动身踏上"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w042",
+      "word": "achieve",
+      "sortOrder": 42,
+      "phonetics": {
+        "uk": "/əˈtʃiːv/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "实现；（尤指经过努力）取得，达到"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w043",
+      "word": "geographical",
+      "sortOrder": 43,
+      "phonetics": {
+        "uk": "/ˌdʒiːəˈɡræfɪkəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "地理的；地理（学）的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w044",
+      "word": "discovery",
+      "sortOrder": 44,
+      "phonetics": {
+        "uk": "/dɪsˈkʌvəri/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "被发现的事实（事物）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w045",
+      "word": "peak",
+      "sortOrder": 45,
+      "phonetics": {
+        "uk": "/piːk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "山顶，山峰；山，山岳"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w046",
+      "word": "truth",
+      "sortOrder": 46,
+      "phonetics": {
+        "uk": "/truːθ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "事实，真相，实情"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w047",
+      "word": "climb",
+      "sortOrder": 47,
+      "phonetics": {
+        "uk": "/klaɪm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "爬（山），登（山）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w048",
+      "word": "discover",
+      "sortOrder": 48,
+      "phonetics": {
+        "uk": "/dɪˈskʌvə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "发现，找到"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w049",
+      "word": "view",
+      "sortOrder": 49,
+      "phonetics": {
+        "uk": "/vjuː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "视野"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w050",
+      "word": "record",
+      "sortOrder": 50,
+      "phonetics": {
+        "uk": "/rɪˈkɔːd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "记录"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u06-w051",
+      "word": "description",
+      "sortOrder": 51,
+      "phonetics": {
+        "uk": "/dɪˈskrɪpʃən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "描述，描写，叙述"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+.student-game {
+  --game-ink: #282a21;
+  --game-muted: #5e5b47;
+  --game-edge: #342d23;
+  --game-forest: #24372a;
+  --game-forest-deep: #17281d;
+  --game-grass: #365f3b;
+  --game-grass-hover: #294f31;
+  --game-leaf: #a4bf68;
+  --game-leaf-light: #dbe8b1;
+  --game-sky: #dceae4;
+  --game-sky-light: #f1f0de;
+  --game-wood: #764f36;
+  --game-wood-dark: #503822;
+  --game-wood-light: #a87850;
+  --game-parchment: #fbf1d6;
+  --game-parchment-shade: #e6d8b4;
+  --game-stone: #eae8d8;
+  --game-stone-edge: #777565;
+  --game-gold: #f1c45d;
+  --game-gold-dark: #755321;
+  --game-warning: #713c2b;
+  --game-warm-white: #fff6de;
+  --game-shadow: 0 3px 0 var(--game-edge);
+  --game-number-font: ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: linear-gradient(180deg, var(--game-sky) 0, var(--game-sky-light) min(68vh, 540px), var(--game-sky-light) 100%);
+}
+
+.student-game :focus-visible { outline-color: var(--game-grass); }
+.student-game .game-header {
+  background: var(--game-forest);
+  color: var(--game-warm-white);
+  border-bottom: 4px solid var(--game-forest-deep);
+  box-shadow: inset 0 2px var(--game-grass);
+}
+.student-game .game-header .header-row { min-height: 54px; gap: 8px; }
+.student-game .game-brand { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 800; }
+.student-game .game-brand-mark {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  aspect-ratio: 1;
+  flex: none;
+  background: conic-gradient(from 0deg at 50% 48%, var(--game-grass) 0 25%, var(--game-wood-dark) 0 50%, var(--game-wood-light) 0 75%, var(--game-leaf) 0);
+  clip-path: polygon(50% 0, 96% 23%, 96% 74%, 50% 100%, 4% 74%, 4% 23%);
+}
+.student-game .game-header :focus-visible { outline-color: var(--game-gold); }
+.student-game .student-settings { position: relative; flex: none; }
+.student-game .student-settings-toggle {
+  display: grid; place-items: center; width: 44px; height: 44px;
+  padding: 0; list-style: none; cursor: pointer; color: var(--game-warm-white);
+}
+.student-game .student-settings-toggle::-webkit-details-marker { display: none; }
+.student-game .student-settings-toggle:hover, .student-game .student-settings[open] .student-settings-toggle { color: var(--game-gold); }
+.student-game .student-settings-dropdown {
+  position: absolute; z-index: 8; inset-block-start: calc(100% + 6px); inset-inline-end: 0;
+  display: flex; align-items: center; min-height: 44px; padding: 6px 14px;
+  border: 1px solid var(--game-stone-edge); background: var(--game-parchment); color: var(--game-forest-deep);
+  font-size: .875rem; font-weight: 600; white-space: nowrap;
+}
+.student-game .student-settings-dropdown:hover { background: var(--game-leaf-light); }
+.student-game .game-header .student-settings-dropdown:focus-visible { outline-color: var(--game-grass); outline-offset: -3px; }
+.student-game .game-nav {
+  z-index: 5;
+  gap: 5px;
+  border-top: 3px solid var(--game-forest-deep);
+  background: var(--game-forest);
+}
+.student-game .game-nav a {
+  min-width: 44px;
+  border: 2px solid var(--game-forest-deep);
+  border-radius: 2px;
+  background: var(--game-forest-deep);
+  color: var(--game-warm-white);
+}
+.student-game .game-nav a:hover, .student-game .game-nav a.is-active {
+  background: var(--game-leaf-light);
+  border-color: var(--game-leaf);
+  color: var(--game-forest-deep);
+  box-shadow: inset 0 -3px var(--game-leaf);
+}
+.student-game .game-nav a:focus-visible { outline-color: var(--game-gold); outline-offset: -2px; }
+.student-game .game-panel {
+  min-width: 0;
+  border: 2px solid var(--game-edge);
+  background: var(--game-parchment);
+  color: var(--game-ink);
+  border-radius: 2px;
+  box-shadow: var(--game-shadow);
+}
+.student-game .game-button {
+  min-height: 44px;
+  border: 2px solid var(--game-edge);
+  border-radius: 2px;
+  background: var(--game-stone);
+  color: var(--game-ink);
+  box-shadow: inset 0 2px var(--game-warm-white), inset 0 -3px var(--game-parchment-shade);
+}
+.student-game .game-button:not(:disabled):hover { background: var(--game-warm-white); }
+.student-game .game-button.primary {
+  background: var(--game-grass);
+  color: var(--game-warm-white);
+  box-shadow: inset 0 2px var(--game-leaf), inset 0 -3px var(--game-forest);
+}
+.student-game .game-button.primary:not(:disabled):hover { background: var(--game-grass-hover); }
+.student-game .game-button:disabled {
+  background: var(--game-stone);
+  color: var(--game-muted);
+  box-shadow: none;
+}
+.student-game .game-progress {
+  --game-track: var(--game-parchment-shade);
+  --game-track-edge: var(--game-stone-edge);
+  --game-fill: var(--game-grass);
+  --game-fill-mark: var(--game-leaf);
+  width: 100%;
+  height: 12px;
+  border: 2px solid var(--game-track-edge);
+  border-radius: 0;
+  background: var(--game-track);
+}
+.student-game .game-progress::-webkit-progress-bar { background: var(--game-track); }
+.student-game .game-progress::-webkit-progress-value {
+  background: repeating-linear-gradient(90deg, var(--game-fill) 0 9px, var(--game-fill-mark) 9px 11px);
+}
+.student-game .game-progress::-moz-progress-bar {
+  background: repeating-linear-gradient(90deg, var(--game-fill) 0 9px, var(--game-fill-mark) 9px 11px);
+}
+.student-game .game-tile {
+  border: 2px solid var(--game-stone-edge);
+  border-radius: 2px;
+  background: var(--game-stone);
+  box-shadow: inset 0 2px var(--game-warm-white), inset 0 -2px var(--game-parchment-shade);
+}
+
+@media (min-width: 768px) {
+  .student-game .game-nav { border: 0; background: transparent; }
+  .student-game .student-main { padding-block-start: 22px; }
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "textbook": {
+    "id": "demo-junior-english",
+    "publisher": "DEMO",
+    "title": "英语词汇演示教材",
+    "grade": "demo",
+    "term": "demo",
+    "edition": "demo",
+    "isDemo": true
+  },
+  "units": [
+    {
+      "id": "demo-unit-01",
+      "title": "Demo Unit 1 · 学习与探索",
+      "description": "一组用于体验单词卡的示例词汇。",
+      "wordFile": "unit-01.json",
+      "sortOrder": 1
+    }
+  ]
+}

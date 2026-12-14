@@ -1,0 +1,858 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fltrp-g7a-u02",
+  "words": [
+    {
+      "id": "fltrp-g7a-u02-w001",
+      "word": "rock music",
+      "sortOrder": 1,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "摇滚乐"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w002",
+      "word": "electric",
+      "sortOrder": 2,
+      "phonetics": {
+        "uk": "/ɪˈlektrɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "用电的；电动的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w003",
+      "word": "guitar",
+      "sortOrder": 3,
+      "phonetics": {
+        "uk": "/ɡɪˈtɑː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "吉他"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w004",
+      "word": "band",
+      "sortOrder": 4,
+      "phonetics": {
+        "uk": "/bænd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "乐队，乐团"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w005",
+      "word": "sound",
+      "sortOrder": 5,
+      "phonetics": {
+        "uk": "/saʊnd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "声音"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w006",
+      "word": "different",
+      "sortOrder": 6,
+      "phonetics": {
+        "uk": "/ˈdɪfərənt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "不同的，不一样的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w007",
+      "word": "suddenly",
+      "sortOrder": 7,
+      "phonetics": {
+        "uk": "/ˈsʌdənli/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "突然，突如其来地"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w008",
+      "word": "hit",
+      "sortOrder": 8,
+      "phonetics": {
+        "uk": "/hɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "使（某人）突然意识到"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w009",
+      "word": "rush",
+      "sortOrder": 9,
+      "phonetics": {
+        "uk": "/rʌʃ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "冲，奔"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w010",
+      "word": "festival",
+      "sortOrder": 10,
+      "phonetics": {
+        "uk": "/ˈfestəvəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（电影、戏剧、音乐等的）节，节庆，汇演"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w011",
+      "word": "decide",
+      "sortOrder": 11,
+      "phonetics": {
+        "uk": "/dɪˈsaɪd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "决定"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w012",
+      "word": "practice",
+      "sortOrder": 12,
+      "phonetics": {
+        "uk": "/ˈpræktɪs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "练习"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w013",
+      "word": "stage",
+      "sortOrder": 13,
+      "phonetics": {
+        "uk": "/steɪdʒ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "舞台"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w014",
+      "word": "nod",
+      "sortOrder": 14,
+      "phonetics": {
+        "uk": "/nɒd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "点头"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w015",
+      "word": "instrument",
+      "sortOrder": 15,
+      "phonetics": {
+        "uk": "/ˈɪnstrəmənt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "乐器"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w016",
+      "word": "everybody",
+      "sortOrder": 16,
+      "phonetics": {
+        "uk": "/ˈevribɒdi/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "每个人，人人"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w017",
+      "word": "smile",
+      "sortOrder": 17,
+      "phonetics": {
+        "uk": "/smaɪl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "笑容"
+        },
+        {
+          "partOfSpeech": "v.",
+          "zh": "微笑"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w018",
+      "word": "enjoy",
+      "sortOrder": 18,
+      "phonetics": {
+        "uk": "/ɪnˈdʒɔɪ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "喜欢；享受……的乐趣"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w019",
+      "word": "skate",
+      "sortOrder": 19,
+      "phonetics": {
+        "uk": "/skeɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "滑冰，溜冰"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w020",
+      "word": "club",
+      "sortOrder": 20,
+      "phonetics": {
+        "uk": "/klʌb/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "俱乐部"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w021",
+      "word": "volleyball",
+      "sortOrder": 21,
+      "phonetics": {
+        "uk": "/ˈvɒlibɔːl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "排球（运动）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w022",
+      "word": "traditional",
+      "sortOrder": 22,
+      "phonetics": {
+        "uk": "/trəˈdɪʃənəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "传统的；习俗的；惯例的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w023",
+      "word": "paper-cutting",
+      "sortOrder": 23,
+      "meanings": [
+        {
+          "zh": "剪纸"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w024",
+      "word": "hold",
+      "sortOrder": 24,
+      "phonetics": {
+        "uk": "/həʊld/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "握住，抓住；抱住"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w025",
+      "word": "ground",
+      "sortOrder": 25,
+      "phonetics": {
+        "uk": "/ɡraʊnd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "地，地面"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w026",
+      "word": "weak",
+      "sortOrder": 26,
+      "phonetics": {
+        "uk": "/wiːk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "虚弱的，不强壮的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w027",
+      "word": "high",
+      "sortOrder": 27,
+      "phonetics": {
+        "uk": "/haɪ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "高的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w028",
+      "word": "nature",
+      "sortOrder": 28,
+      "phonetics": {
+        "uk": "/ˈneɪtʃə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "大自然，自然界"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w029",
+      "word": "adventure",
+      "sortOrder": 29,
+      "phonetics": {
+        "uk": "/ədˈventʃə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "历险；奇遇"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w030",
+      "word": "awake",
+      "sortOrder": 30,
+      "phonetics": {
+        "uk": "/əˈweɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "醒着的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w031",
+      "word": "midnight",
+      "sortOrder": 31,
+      "phonetics": {
+        "uk": "/ˈmɪdnaɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "午夜"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w032",
+      "word": "appear",
+      "sortOrder": 32,
+      "phonetics": {
+        "uk": "/əˈpɪə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "（尤指突然）出现，呈现"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w033",
+      "word": "heart",
+      "sortOrder": 33,
+      "phonetics": {
+        "uk": "/hɑːt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "心（脏）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w034",
+      "word": "almost",
+      "sortOrder": 34,
+      "phonetics": {
+        "uk": "/ˈɔːlməʊst/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "几乎，差不多"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w035",
+      "word": "tap",
+      "sortOrder": 35,
+      "phonetics": {
+        "uk": "/tæp/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "（用手指）轻拍，轻叩，轻敲"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w036",
+      "word": "shake",
+      "sortOrder": 36,
+      "phonetics": {
+        "uk": "/ʃeɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "摇动"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w037",
+      "word": "classmate",
+      "sortOrder": 37,
+      "phonetics": {
+        "uk": "/ˈklɑːsmeɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "同班同学"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w038",
+      "word": "lonely",
+      "sortOrder": 38,
+      "phonetics": {
+        "uk": "/ˈləʊnli/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "孤单的，寂寞的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w039",
+      "word": "magic",
+      "sortOrder": 39,
+      "phonetics": {
+        "uk": "/ˈmædʒɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "有魔力的，神奇的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w040",
+      "word": "joy",
+      "sortOrder": 40,
+      "phonetics": {
+        "uk": "/dʒɔɪ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "欢欣，愉快，喜悦"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w041",
+      "word": "notebook",
+      "sortOrder": 41,
+      "phonetics": {
+        "uk": "/ˈnəʊtbʊk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "笔记本"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w042",
+      "word": "shelf",
+      "sortOrder": 42,
+      "phonetics": {
+        "uk": "/ʃelf/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "搁板，架子"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w043",
+      "word": "leave",
+      "sortOrder": 43,
+      "phonetics": {
+        "uk": "/liːv/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "离开"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w044",
+      "word": "page",
+      "sortOrder": 44,
+      "phonetics": {
+        "uk": "/peɪdʒ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（书、报纸、文件等的）页，面"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u02-w045",
+      "word": "ending",
+      "sortOrder": 45,
+      "phonetics": {
+        "uk": "/ˈendɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（故事、电影、活动等的）结局，结尾"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    }
+  ]
+}

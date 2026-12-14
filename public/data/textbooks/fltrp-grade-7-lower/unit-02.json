@@ -1,0 +1,919 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fltrp-g7b-u02",
+  "words": [
+    {
+      "id": "fltrp-g7b-u02-w001",
+      "word": "last but not least",
+      "sortOrder": 1,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "最后但同样重要的（一点）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w002",
+      "word": "marathon",
+      "sortOrder": 2,
+      "phonetics": {
+        "uk": "/ˈmærəθən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "马拉松赛跑"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w003",
+      "word": "line",
+      "sortOrder": 3,
+      "phonetics": {
+        "uk": "/laɪn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "线"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w004",
+      "word": "the finishing line",
+      "sortOrder": 4,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "终点线"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w005",
+      "word": "breath",
+      "sortOrder": 5,
+      "phonetics": {
+        "uk": "/breθ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "呼出的气；吸入的气"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w006",
+      "word": "hold your breath",
+      "sortOrder": 6,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "屏住呼吸；屏息静气"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w007",
+      "word": "confident",
+      "sortOrder": 7,
+      "phonetics": {
+        "uk": "/ˈkɒnfɪdənt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "有信心的，自信的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w008",
+      "word": "stomachache",
+      "sortOrder": 8,
+      "phonetics": {
+        "uk": "/ˈstʌmək-eɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "胃痛；肚子痛"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w009",
+      "word": "shall",
+      "sortOrder": 9,
+      "phonetics": {
+        "uk": "/ʃæl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "要不要……？"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w010",
+      "word": "either",
+      "sortOrder": 10,
+      "phonetics": {
+        "uk": "/ˈaɪðə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "（两者中的）任何一个"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w011",
+      "word": "choice",
+      "sortOrder": 11,
+      "phonetics": {
+        "uk": "/tʃɔɪs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "选择；选择权"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w012",
+      "word": "neither",
+      "sortOrder": 12,
+      "phonetics": {
+        "uk": "/ˈnaɪðə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "两者都不（的），两者中无一（的）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w013",
+      "word": "cheer",
+      "sortOrder": 13,
+      "phonetics": {
+        "uk": "/tʃɪə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "（为……）欢呼，喝彩，（为……）加油"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w014",
+      "word": "cross",
+      "sortOrder": 14,
+      "phonetics": {
+        "uk": "/krɒs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "穿过，越过，跑过（终点线、小径等）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w015",
+      "word": "lifelong",
+      "sortOrder": 15,
+      "phonetics": {
+        "uk": "/ˈlaɪflɒŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "终身的，毕生的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w016",
+      "word": "dream",
+      "sortOrder": 16,
+      "phonetics": {
+        "uk": "/driːm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "梦想，愿望，理想；梦"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w017",
+      "word": "record",
+      "sortOrder": 17,
+      "phonetics": {
+        "uk": "/ˈrekɔːd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "记录，记载"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w018",
+      "word": "none",
+      "sortOrder": 18,
+      "phonetics": {
+        "uk": "/nʌn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "全无，没有一点"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w019",
+      "word": "finish",
+      "sortOrder": 19,
+      "phonetics": {
+        "uk": "/ˈfɪnɪʃ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "完成，做完"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w020",
+      "word": "encourage",
+      "sortOrder": 20,
+      "phonetics": {
+        "uk": "/ɪnˈkʌrɪdʒ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "鼓励，激励"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w021",
+      "word": "both",
+      "sortOrder": 21,
+      "phonetics": {
+        "uk": "/bəʊθ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "两者，双方，两个都"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w022",
+      "word": "sink",
+      "sortOrder": 22,
+      "phonetics": {
+        "uk": "/sɪŋk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "下沉，沉没"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w023",
+      "word": "sink or swim",
+      "sortOrder": 23,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "自生自灭，成败全靠自己"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w024",
+      "word": "surfer",
+      "sortOrder": 24,
+      "phonetics": {
+        "uk": "/ˈsɜːfə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "冲浪者"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w025",
+      "word": "shark",
+      "sortOrder": 25,
+      "phonetics": {
+        "uk": "/ʃɑːk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "鲨（鱼）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w026",
+      "word": "attack",
+      "sortOrder": 26,
+      "phonetics": {
+        "uk": "/əˈtæk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "袭击，殴打；破坏"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w027",
+      "word": "lose",
+      "sortOrder": 27,
+      "phonetics": {
+        "uk": "/luːz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "失去；输掉"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w028",
+      "word": "surfing",
+      "sortOrder": 28,
+      "phonetics": {
+        "uk": "/ˈsɜːfɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "冲浪（运动）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w029",
+      "word": "compare",
+      "sortOrder": 29,
+      "phonetics": {
+        "uk": "/kəmˈpeə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "相比较；可媲美"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w030",
+      "word": "surfboard",
+      "sortOrder": 30,
+      "phonetics": {
+        "uk": "/ˈsɜːfbɔːd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "冲浪板"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w031",
+      "word": "wave",
+      "sortOrder": 31,
+      "phonetics": {
+        "uk": "/weɪv/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "浪潮；海浪"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w032",
+      "word": "gold",
+      "sortOrder": 32,
+      "phonetics": {
+        "uk": "/ɡəʊld/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "金质的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w033",
+      "word": "medal",
+      "sortOrder": 33,
+      "phonetics": {
+        "uk": "/ˈmedl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "奖牌；勋章"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w034",
+      "word": "success",
+      "sortOrder": 34,
+      "phonetics": {
+        "uk": "/səkˈses/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "成功，胜利，成就"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w035",
+      "word": "fit",
+      "sortOrder": 35,
+      "phonetics": {
+        "uk": "/fɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "健壮的，健康的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w036",
+      "word": "final",
+      "sortOrder": 36,
+      "phonetics": {
+        "uk": "/ˈfaɪnəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "决赛"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w037",
+      "word": "match",
+      "sortOrder": 37,
+      "phonetics": {
+        "uk": "/mætʃ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "体育比赛，竞赛"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w038",
+      "word": "attention",
+      "sortOrder": 38,
+      "phonetics": {
+        "uk": "/əˈtenʃən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "注意，专心，留心"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w039",
+      "word": "pay attention",
+      "sortOrder": 39,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "注意"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w040",
+      "word": "continue",
+      "sortOrder": 40,
+      "phonetics": {
+        "uk": "/kənˈtɪnjuː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "（使）继续；（使）延续"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w041",
+      "word": "fight",
+      "sortOrder": 41,
+      "phonetics": {
+        "uk": "/faɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "努力争取，为（……）斗争"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w042",
+      "word": "score",
+      "sortOrder": 42,
+      "phonetics": {
+        "uk": "/skɔː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "（在运动、比赛或考试中）得（分）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w043",
+      "word": "goal",
+      "sortOrder": 43,
+      "phonetics": {
+        "uk": "/ɡəʊl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "进球；进球得分；目标"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w044",
+      "word": "victory",
+      "sortOrder": 44,
+      "phonetics": {
+        "uk": "/ˈvɪktəri/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "胜利，成功，赢"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w045",
+      "word": "chance",
+      "sortOrder": 45,
+      "phonetics": {
+        "uk": "/tʃɑːns/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "机会"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w046",
+      "word": "wonder",
+      "sortOrder": 46,
+      "phonetics": {
+        "uk": "/ˈwʌndə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "想要知道"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w047",
+      "word": "courage",
+      "sortOrder": 47,
+      "phonetics": {
+        "uk": "/ˈkʌrɪdʒ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "勇气，胆量，勇敢"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w048",
+      "word": "thanks to",
+      "sortOrder": 48,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "多亏；幸亏；归功于"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u02-w049",
+      "word": "spirit",
+      "sortOrder": 49,
+      "phonetics": {
+        "uk": "/ˈspɪrɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（某一特定历史时期、地方或群体的）精神，风气"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    }
+  ]
+}

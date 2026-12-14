@@ -1,0 +1,846 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fltrp-g7a-u06",
+  "words": [
+    {
+      "id": "fltrp-g7a-u06-w001",
+      "word": "pigeon",
+      "sortOrder": 1,
+      "phonetics": {
+        "uk": "/ˈpɪdʒɪn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "鸽子"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w002",
+      "word": "surprise",
+      "sortOrder": 2,
+      "phonetics": {
+        "uk": "/səˈpraɪz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "意想不到的事"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w003",
+      "word": "knock around",
+      "sortOrder": 3,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "（在某处）悠闲地度过"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w004",
+      "word": "droppings",
+      "sortOrder": 4,
+      "phonetics": {
+        "uk": "/ˈdrɒpɪŋz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（兽或鸟的）粪"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w005",
+      "word": "boring",
+      "sortOrder": 5,
+      "phonetics": {
+        "uk": "/ˈbɔːrɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "无趣的，无聊的，乏味的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w006",
+      "word": "feed",
+      "sortOrder": 6,
+      "phonetics": {
+        "uk": "/fiːd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "喂养，饲养，给……食物"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w007",
+      "word": "madly",
+      "sortOrder": 7,
+      "phonetics": {
+        "uk": "/ˈmædli/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "发狂地；无法控制地"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w008",
+      "word": "scary",
+      "sortOrder": 8,
+      "phonetics": {
+        "uk": "/ˈskeəri/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "可怕的，骇人的，恐怖的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w009",
+      "word": "research",
+      "sortOrder": 9,
+      "phonetics": {
+        "uk": "/rɪˈsɜːtʃ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "研究，调查"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w010",
+      "word": "recognise",
+      "sortOrder": 10,
+      "phonetics": {
+        "uk": "/ˈrekəɡnaɪz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "认出；认识；辨认出"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w011",
+      "word": "themselves",
+      "sortOrder": 11,
+      "phonetics": {
+        "uk": "/ðəmˈselvz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "它们自己；他们自己；她们自己"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w012",
+      "word": "mirror",
+      "sortOrder": 12,
+      "phonetics": {
+        "uk": "/ˈmɪrə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "镜子"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w013",
+      "word": "itself",
+      "sortOrder": 13,
+      "phonetics": {
+        "uk": "/ɪtˈself/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "自己，自身"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w014",
+      "word": "maybe",
+      "sortOrder": 14,
+      "phonetics": {
+        "uk": "/ˈmeɪbi/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "也许，大概，可能"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w015",
+      "word": "several",
+      "sortOrder": 15,
+      "phonetics": {
+        "uk": "/ˈsevərəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "det.",
+          "zh": "几个，数个，一些"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w016",
+      "word": "kilometre",
+      "sortOrder": 16,
+      "phonetics": {
+        "uk": "/ˈkɪləˌmiːtə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "千米，公里"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w017",
+      "word": "get lost",
+      "sortOrder": 17,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "迷路"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w018",
+      "word": "speed",
+      "sortOrder": 18,
+      "phonetics": {
+        "uk": "/spiːd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "速度，速率"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w019",
+      "word": "amazing",
+      "sortOrder": 19,
+      "phonetics": {
+        "uk": "/əˈmeɪzɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "惊人的；了不起的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w020",
+      "word": "enough",
+      "sortOrder": 20,
+      "phonetics": {
+        "uk": "/ɪˈnʌf/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "足够"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w021",
+      "word": "beaver",
+      "sortOrder": 21,
+      "phonetics": {
+        "uk": "/ˈbiːvə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "河狸，海狸"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w022",
+      "word": "wolf",
+      "sortOrder": 22,
+      "phonetics": {
+        "uk": "/wʊlf/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "狼"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w023",
+      "word": "engineer",
+      "sortOrder": 23,
+      "phonetics": {
+        "uk": "/ˌendʒəˈnɪə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "工程师；设计师"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w024",
+      "word": "hero",
+      "sortOrder": 24,
+      "phonetics": {
+        "uk": "/ˈhɪərəʊ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "英雄"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w025",
+      "word": "rescue",
+      "sortOrder": 25,
+      "phonetics": {
+        "uk": "/ˈreskjuː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "营救，救援"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w026",
+      "word": "earthquake",
+      "sortOrder": 26,
+      "phonetics": {
+        "uk": "/ˈɜːθkweɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "地震"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w027",
+      "word": "missing",
+      "sortOrder": 27,
+      "phonetics": {
+        "uk": "/ˈmɪsɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "找不到的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w028",
+      "word": "save",
+      "sortOrder": 28,
+      "phonetics": {
+        "uk": "/seɪv/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "救，拯救，挽救"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w029",
+      "word": "dead",
+      "sortOrder": 29,
+      "phonetics": {
+        "uk": "/ded/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "死的，去世的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "8.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w030",
+      "word": "dodo",
+      "sortOrder": 30,
+      "phonetics": {
+        "uk": "/ˈdəʊdəʊ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "渡渡鸟"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "8.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w031",
+      "word": "as dead as a dodo",
+      "sortOrder": 31,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "彻底死亡"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "8.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w032",
+      "word": "character",
+      "sortOrder": 32,
+      "phonetics": {
+        "uk": "/ˈkærəktə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（书、剧本、电影中的）人物，角色"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "8.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w033",
+      "word": "museum",
+      "sortOrder": 33,
+      "phonetics": {
+        "uk": "/mjuˈziːəm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "博物馆，博物院"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "8.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w034",
+      "word": "island",
+      "sortOrder": 34,
+      "phonetics": {
+        "uk": "/ˈaɪlənd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "岛，岛屿"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "8.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w035",
+      "word": "ocean",
+      "sortOrder": 35,
+      "phonetics": {
+        "uk": "/ˈəʊʃən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "海洋，大海"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "8.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w036",
+      "word": "plenty",
+      "sortOrder": 36,
+      "phonetics": {
+        "uk": "/ˈplenti/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "丰富，充足，众多，大量"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "8.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w037",
+      "word": "friendly",
+      "sortOrder": 37,
+      "phonetics": {
+        "uk": "/ˈfrendli/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "友好的，友善的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "8.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w038",
+      "word": "peaceful",
+      "sortOrder": 38,
+      "phonetics": {
+        "uk": "/ˈpiːsfəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "和平的，非暴力的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "8.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w039",
+      "word": "arrive",
+      "sortOrder": 39,
+      "phonetics": {
+        "uk": "/əˈraɪv/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "到达，抵达"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "8.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w040",
+      "word": "forest",
+      "sortOrder": 40,
+      "phonetics": {
+        "uk": "/ˈfɒrɪst/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "森林，林区"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "8.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w041",
+      "word": "hunt",
+      "sortOrder": 41,
+      "phonetics": {
+        "uk": "/hʌnt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "打猎；猎杀"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "8.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w042",
+      "word": "die out",
+      "sortOrder": 42,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "消失；绝迹，灭绝"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "8.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w043",
+      "word": "full",
+      "sortOrder": 43,
+      "phonetics": {
+        "uk": "/fʊl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "满的；满是……的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "8.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w044",
+      "word": "fantastic",
+      "sortOrder": 44,
+      "phonetics": {
+        "uk": "/fænˈtæstɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "极好的，吸引人的，有趣的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "8.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u06-w045",
+      "word": "as happy as a clam",
+      "sortOrder": 45,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "非常高兴的，相当满足的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "8.jpg"
+      }
+    }
+  ]
+}

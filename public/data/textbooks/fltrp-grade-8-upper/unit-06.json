@@ -1,0 +1,1078 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fltrp-g8a-u06",
+  "words": [
+    {
+      "id": "fltrp-g8a-u06-w001",
+      "word": "lost",
+      "sortOrder": 1,
+      "phonetics": {
+        "uk": "/lɒst/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "不复存在的；不再拥有的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w002",
+      "word": "into",
+      "sortOrder": 2,
+      "phonetics": {
+        "uk": "/ˈɪntə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "prep.",
+          "zh": "进入，到……里面；（表示状态的改变）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w003",
+      "word": "outside",
+      "sortOrder": 3,
+      "phonetics": {
+        "uk": "/aʊtˈsaɪd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "在室外"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w004",
+      "word": "scared",
+      "sortOrder": 4,
+      "phonetics": {
+        "uk": "/skeəd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "害怕的，恐惧的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w005",
+      "word": "shut",
+      "sortOrder": 5,
+      "phonetics": {
+        "uk": "/ʃʌt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "（使）关（合）上，（使）关闭"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w006",
+      "word": "shocking",
+      "sortOrder": 6,
+      "phonetics": {
+        "uk": "/ˈʃɒkɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "惊人的，骇人的，令人难以置信的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w007",
+      "word": "coach",
+      "sortOrder": 7,
+      "phonetics": {
+        "uk": "/kəʊtʃ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "公共马车，四轮大马车"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w008",
+      "word": "straight",
+      "sortOrder": 8,
+      "phonetics": {
+        "uk": "/streɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "笔直地，成直线地"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w009",
+      "word": "ahead",
+      "sortOrder": 9,
+      "phonetics": {
+        "uk": "/əˈhed/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "向前"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w010",
+      "word": "sand",
+      "sortOrder": 10,
+      "phonetics": {
+        "uk": "/sænd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "沙滩"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w011",
+      "word": "while",
+      "sortOrder": 11,
+      "phonetics": {
+        "uk": "/waɪl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "conj.",
+          "zh": "当……时，在……时"
+        },
+        {
+          "partOfSpeech": "n.",
+          "zh": "一段时间"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w012",
+      "word": "flood",
+      "sortOrder": 12,
+      "phonetics": {
+        "uk": "/flʌd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "洪水，水灾"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w013",
+      "word": "thick",
+      "sortOrder": 13,
+      "phonetics": {
+        "uk": "/θɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "浓密的；混浊的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w014",
+      "word": "smoke",
+      "sortOrder": 14,
+      "phonetics": {
+        "uk": "/sməʊk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（燃烧产生的）烟"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w015",
+      "word": "ash",
+      "sortOrder": 15,
+      "phonetics": {
+        "uk": "/æʃ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "灰，灰烬"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w016",
+      "word": "shower",
+      "sortOrder": 16,
+      "phonetics": {
+        "uk": "/ˈʃaʊə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "一大批，一阵"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w017",
+      "word": "around",
+      "sortOrder": 17,
+      "phonetics": {
+        "uk": "/əˈraʊnd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "prep.",
+          "zh": "环绕，在（……）周围"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w018",
+      "word": "daylight",
+      "sortOrder": 18,
+      "phonetics": {
+        "uk": "/ˈdeɪlaɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "日光"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w019",
+      "word": "erupt",
+      "sortOrder": 19,
+      "phonetics": {
+        "uk": "/ɪˈrʌpt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "（火山）爆发，喷发"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w020",
+      "word": "volcano",
+      "sortOrder": 20,
+      "phonetics": {
+        "uk": "/vɒlˈkeɪnəʊ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "火山"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w021",
+      "word": "volcanic",
+      "sortOrder": 21,
+      "phonetics": {
+        "uk": "/vɒlˈkænɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "火山的；由火山作用引起的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w022",
+      "word": "eruption",
+      "sortOrder": 22,
+      "phonetics": {
+        "uk": "/ɪˈrʌpʃən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（火山）爆发，喷发"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w023",
+      "word": "reaction",
+      "sortOrder": 23,
+      "phonetics": {
+        "uk": "/riˈækʃən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "反应"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w024",
+      "word": "hurricane",
+      "sortOrder": 24,
+      "phonetics": {
+        "uk": "/ˈhʌrɪkən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "飓风"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w025",
+      "word": "airline",
+      "sortOrder": 25,
+      "phonetics": {
+        "uk": "/ˈeəlaɪn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "航空公司"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w026",
+      "word": "weekday",
+      "sortOrder": 26,
+      "phonetics": {
+        "uk": "/ˈwiːkdeɪ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "工作日"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w027",
+      "word": "railway",
+      "sortOrder": 27,
+      "phonetics": {
+        "uk": "/ˈreɪlweɪ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "铁路，铁道"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w028",
+      "word": "rainstorm",
+      "sortOrder": 28,
+      "phonetics": {
+        "uk": "/ˈreɪnstɔːm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "暴风雨"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w029",
+      "word": "service",
+      "sortOrder": 29,
+      "phonetics": {
+        "uk": "/ˈsɜːvɪs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（车、船等的）交通服务，班次"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w030",
+      "word": "search",
+      "sortOrder": 30,
+      "phonetics": {
+        "uk": "/sɜːtʃ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "寻找，搜索，搜寻"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w031",
+      "word": "report",
+      "sortOrder": 31,
+      "phonetics": {
+        "uk": "/rɪˈpɔːt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "新闻报道"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w032",
+      "word": "orchestra",
+      "sortOrder": 32,
+      "phonetics": {
+        "uk": "/ˈɔːkəstrə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "管弦乐队"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w033",
+      "word": "terrible",
+      "sortOrder": 33,
+      "phonetics": {
+        "uk": "/ˈterəbəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "剧烈的；厉害的；非常严重的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w034",
+      "word": "cause",
+      "sortOrder": 34,
+      "phonetics": {
+        "uk": "/kɔːz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "原因，起因"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w035",
+      "word": "introduction",
+      "sortOrder": 35,
+      "phonetics": {
+        "uk": "/ˌɪntrəˈdʌkʃən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "引言，序言，导言；开场白"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w036",
+      "word": "video",
+      "sortOrder": 36,
+      "phonetics": {
+        "uk": "/ˈvɪdiəʊ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "视频"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w037",
+      "word": "tsunami",
+      "sortOrder": 37,
+      "phonetics": {
+        "uk": "/tsuˈnɑːmi/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "海啸"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w038",
+      "word": "iron",
+      "sortOrder": 38,
+      "phonetics": {
+        "uk": "/ˈaɪən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "极坚强的"
+        },
+        {
+          "partOfSpeech": "n.",
+          "zh": "铁"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w039",
+      "word": "fashion",
+      "sortOrder": 39,
+      "phonetics": {
+        "uk": "/ˈfæʃən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "时装业"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w040",
+      "word": "slim",
+      "sortOrder": 40,
+      "phonetics": {
+        "uk": "/slɪm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "苗条的，修长的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w041",
+      "word": "bleed",
+      "sortOrder": 41,
+      "phonetics": {
+        "uk": "/bliːd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "流血，出血"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w042",
+      "word": "uncomfortable",
+      "sortOrder": 42,
+      "phonetics": {
+        "uk": "/ʌnˈkʌmftəbəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "不舒服的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w043",
+      "word": "jeans",
+      "sortOrder": 43,
+      "phonetics": {
+        "uk": "/dʒiːnz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "牛仔裤"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w044",
+      "word": "shadow",
+      "sortOrder": 44,
+      "phonetics": {
+        "uk": "/ˈʃædəʊ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "阴影，阴暗处"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w045",
+      "word": "encouraging",
+      "sortOrder": 45,
+      "phonetics": {
+        "uk": "/ɪnˈkʌrədʒɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "令人鼓舞的，振奋人心的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w046",
+      "word": "complete",
+      "sortOrder": 46,
+      "phonetics": {
+        "uk": "/kəmˈpliːt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "（尤指经历长时间之后）结束，完成"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w047",
+      "word": "herself",
+      "sortOrder": 47,
+      "phonetics": {
+        "uk": "/həˈself/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "她自己"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w048",
+      "word": "survivor",
+      "sortOrder": 48,
+      "phonetics": {
+        "uk": "/səˈvaɪvə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "生还者，幸存者"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w049",
+      "word": "forward",
+      "sortOrder": 49,
+      "phonetics": {
+        "uk": "/ˈfɔːwəd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "向将来"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w050",
+      "word": "torch",
+      "sortOrder": 50,
+      "phonetics": {
+        "uk": "/tɔːtʃ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "火炬"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w051",
+      "word": "honour",
+      "sortOrder": 51,
+      "phonetics": {
+        "uk": "/ˈɒnə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "荣幸，光荣"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w052",
+      "word": "brave",
+      "sortOrder": 52,
+      "phonetics": {
+        "uk": "/breɪv/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "勇敢的，无畏的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w053",
+      "word": "wound",
+      "sortOrder": 53,
+      "phonetics": {
+        "uk": "/wuːnd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "伤痛，伤害"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w054",
+      "word": "pain",
+      "sortOrder": 54,
+      "phonetics": {
+        "uk": "/peɪn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "疼，痛，疼痛"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w055",
+      "word": "heroine",
+      "sortOrder": 55,
+      "phonetics": {
+        "uk": "/ˈherəʊɪn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "女主角，女主人公"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u06-w056",
+      "word": "victim",
+      "sortOrder": 56,
+      "phonetics": {
+        "uk": "/ˈvɪktɪm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "受害者"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6-2.jpg"
+      }
+    }
+  ]
+}

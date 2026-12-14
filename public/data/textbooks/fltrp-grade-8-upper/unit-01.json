@@ -1,0 +1,1084 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fltrp-g8a-u01",
+  "words": [
+    {
+      "id": "fltrp-g8a-u01-w001",
+      "word": "suppose",
+      "sortOrder": 1,
+      "phonetics": {
+        "uk": "/səˈpəʊz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "想，认为"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w002",
+      "word": "birthmark",
+      "sortOrder": 2,
+      "phonetics": {
+        "uk": "/ˈbɜːθmɑːk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "胎记，胎痣"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w003",
+      "word": "strawberry",
+      "sortOrder": 3,
+      "phonetics": {
+        "uk": "/ˈstrɔːbəri/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "草莓"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w004",
+      "word": "away",
+      "sortOrder": 4,
+      "phonetics": {
+        "uk": "/əˈweɪ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "朝另一个方向"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w005",
+      "word": "crowded",
+      "sortOrder": 5,
+      "phonetics": {
+        "uk": "/ˈkraʊdɪd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "挤满人（物）的；拥挤的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w006",
+      "word": "just",
+      "sortOrder": 6,
+      "phonetics": {
+        "uk": "/dʒʌst/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "正好，恰好"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w007",
+      "word": "disaster",
+      "sortOrder": 7,
+      "phonetics": {
+        "uk": "/dɪˈzɑːstə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "灾难，不幸"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w008",
+      "word": "therefore",
+      "sortOrder": 8,
+      "phonetics": {
+        "uk": "/ˈðeəfɔː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "因此，由此，所以"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w009",
+      "word": "cover",
+      "sortOrder": 9,
+      "phonetics": {
+        "uk": "/ˈkʌvə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "遮盖"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w010",
+      "word": "until",
+      "sortOrder": 10,
+      "phonetics": {
+        "uk": "/ʌnˈtɪl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "prep.",
+          "zh": "直到……为止"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w011",
+      "word": "instead",
+      "sortOrder": 11,
+      "phonetics": {
+        "uk": "/ɪnˈsted/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "代替；而不是"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w012",
+      "word": "instead of",
+      "sortOrder": 12,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "代替……；而不是……"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w013",
+      "word": "although",
+      "sortOrder": 13,
+      "phonetics": {
+        "uk": "/ɔːlˈðəʊ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "conj.",
+          "zh": "虽然，尽管"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w014",
+      "word": "bathroom",
+      "sortOrder": 14,
+      "phonetics": {
+        "uk": "/ˈbɑːθrʊm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "浴室，卫生间"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w015",
+      "word": "truly",
+      "sortOrder": 15,
+      "phonetics": {
+        "uk": "/ˈtruːli/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "真实地，确实地"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w016",
+      "word": "paint",
+      "sortOrder": 16,
+      "phonetics": {
+        "uk": "/peɪnt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "（用颜料）画，绘"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w017",
+      "word": "own",
+      "sortOrder": 17,
+      "phonetics": {
+        "uk": "/əʊn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "自己的，属于自己的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w018",
+      "word": "yet",
+      "sortOrder": 18,
+      "phonetics": {
+        "uk": "/jet/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "（用于否定句）还，尚"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w019",
+      "word": "anyway",
+      "sortOrder": 19,
+      "phonetics": {
+        "uk": "/ˈeniweɪ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "总之"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w020",
+      "word": "already",
+      "sortOrder": 20,
+      "phonetics": {
+        "uk": "/ɔːlˈredi/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "已经"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w021",
+      "word": "special",
+      "sortOrder": 21,
+      "phonetics": {
+        "uk": "/ˈspeʃəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "特殊的，特别的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w022",
+      "word": "difference",
+      "sortOrder": 22,
+      "phonetics": {
+        "uk": "/ˈdɪfərəns/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "差别，差异"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w023",
+      "word": "hate",
+      "sortOrder": 23,
+      "phonetics": {
+        "uk": "/heɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "讨厌，不喜欢"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w024",
+      "word": "opinion",
+      "sortOrder": 24,
+      "phonetics": {
+        "uk": "/əˈpɪnjən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "意见，看法，主张"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w025",
+      "word": "row",
+      "sortOrder": 25,
+      "phonetics": {
+        "uk": "/rəʊ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "一排，一行"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w026",
+      "word": "thing",
+      "sortOrder": 26,
+      "phonetics": {
+        "uk": "/θɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "东西，物"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w027",
+      "word": "height",
+      "sortOrder": 27,
+      "phonetics": {
+        "uk": "/haɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "身高；高，高度"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w028",
+      "word": "friendship",
+      "sortOrder": 28,
+      "phonetics": {
+        "uk": "/ˈfrendʃɪp/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "友谊"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w029",
+      "word": "among",
+      "sortOrder": 29,
+      "phonetics": {
+        "uk": "/əˈmʌŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "prep.",
+          "zh": "在……当中"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w030",
+      "word": "wizard",
+      "sortOrder": 30,
+      "phonetics": {
+        "uk": "/ˈwɪzəd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "男巫"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w031",
+      "word": "brain",
+      "sortOrder": 31,
+      "phonetics": {
+        "uk": "/breɪn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "脑，大脑"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w032",
+      "word": "value",
+      "sortOrder": 32,
+      "phonetics": {
+        "uk": "/ˈvæljuː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "价值观"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w033",
+      "word": "quality",
+      "sortOrder": 33,
+      "phonetics": {
+        "uk": "/ˈkwɒləti/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "素质；品德，品性"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w034",
+      "word": "ourselves",
+      "sortOrder": 34,
+      "phonetics": {
+        "uk": "/aʊəˈselvz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "我们自己"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w035",
+      "word": "impossible",
+      "sortOrder": 35,
+      "phonetics": {
+        "uk": "/ɪmˈpɒsəbəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "不可能发生的；办不到的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w036",
+      "word": "possible",
+      "sortOrder": 36,
+      "phonetics": {
+        "uk": "/ˈpɒsəbəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "可能的，可能做到的，可能实现的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w037",
+      "word": "nothing",
+      "sortOrder": 37,
+      "phonetics": {
+        "uk": "/ˈnʌθɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "没有任何东西；没有事"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w038",
+      "word": "British",
+      "sortOrder": 38,
+      "phonetics": {
+        "uk": "/ˈbrɪtɪʃ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "英国的；英国人的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w039",
+      "word": "silver",
+      "sortOrder": 39,
+      "phonetics": {
+        "uk": "/ˈsɪlvə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "银制的，银质的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w040",
+      "word": "the silver screen",
+      "sortOrder": 40,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "电影业"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w041",
+      "word": "doubt",
+      "sortOrder": 41,
+      "phonetics": {
+        "uk": "/daʊt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "不确定，怀疑"
+        },
+        {
+          "partOfSpeech": "v.",
+          "zh": "怀疑，不相信，不信任"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w042",
+      "word": "fear",
+      "sortOrder": 42,
+      "phonetics": {
+        "uk": "/fɪə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "害怕，恐惧；担忧"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w043",
+      "word": "succeed",
+      "sortOrder": 43,
+      "phonetics": {
+        "uk": "/səkˈsiːd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "成功，达成"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w044",
+      "word": "excellent",
+      "sortOrder": 44,
+      "phonetics": {
+        "uk": "/ˈeksələnt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "卓越的；极好的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w045",
+      "word": "ever",
+      "sortOrder": 45,
+      "phonetics": {
+        "uk": "/ˈevə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "在（以前）任何时候；从来"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w046",
+      "word": "second",
+      "sortOrder": 46,
+      "phonetics": {
+        "uk": "/ˈsekənd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "秒"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w047",
+      "word": "satisfied",
+      "sortOrder": 47,
+      "phonetics": {
+        "uk": "/ˈsætəsfaɪd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "满意的，满足的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w048",
+      "word": "risky",
+      "sortOrder": 48,
+      "phonetics": {
+        "uk": "/ˈrɪski/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "有危险的，有风险的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w049",
+      "word": "zero",
+      "sortOrder": 49,
+      "phonetics": {
+        "uk": "/ˈzɪərəʊ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "num.",
+          "zh": "零"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w050",
+      "word": "such",
+      "sortOrder": 50,
+      "phonetics": {
+        "uk": "/sʌtʃ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "det.",
+          "zh": "这样的；这种的；如此的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w051",
+      "word": "Olympics",
+      "sortOrder": 51,
+      "phonetics": {
+        "uk": "/əˈlɪmpɪks/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "奥林匹克运动会，奥运会"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w052",
+      "word": "athlete",
+      "sortOrder": 52,
+      "phonetics": {
+        "uk": "/ˈæθliːt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "运动员；田径运动员"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w053",
+      "word": "Olympic",
+      "sortOrder": 53,
+      "phonetics": {
+        "uk": "/əˈlɪmpɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "奥林匹克运动会的，奥运会的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w054",
+      "word": "youngster",
+      "sortOrder": 54,
+      "phonetics": {
+        "uk": "/ˈjʌŋstə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "年轻人"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w055",
+      "word": "stick",
+      "sortOrder": 55,
+      "phonetics": {
+        "uk": "/stɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "粘，贴"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w056",
+      "word": "stick to",
+      "sortOrder": 56,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "坚持"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u01-w057",
+      "word": "superman",
+      "sortOrder": 57,
+      "phonetics": {
+        "uk": "/ˈsuːpəmæn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "超人"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    }
+  ]
+}

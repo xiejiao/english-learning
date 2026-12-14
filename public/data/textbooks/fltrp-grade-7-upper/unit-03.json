@@ -1,0 +1,767 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fltrp-g7a-u03",
+  "words": [
+    {
+      "id": "fltrp-g7a-u03-w001",
+      "word": "silent",
+      "sortOrder": 1,
+      "phonetics": {
+        "uk": "/ˈsaɪlənt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "不作声的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w002",
+      "word": "along",
+      "sortOrder": 2,
+      "phonetics": {
+        "uk": "/əˈlɒŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "prep.",
+          "zh": "顺着，沿着"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w003",
+      "word": "mountain",
+      "sortOrder": 3,
+      "phonetics": {
+        "uk": "/ˈmaʊntɪn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "高山，山岳"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w004",
+      "word": "road",
+      "sortOrder": 4,
+      "phonetics": {
+        "uk": "/rəʊd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "路，道路，公路"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w005",
+      "word": "handsome",
+      "sortOrder": 5,
+      "phonetics": {
+        "uk": "/ˈhænsəm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "（男子）英俊的，漂亮的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w006",
+      "word": "strict",
+      "sortOrder": 6,
+      "phonetics": {
+        "uk": "/strɪkt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "严格的，严厉的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w007",
+      "word": "follow",
+      "sortOrder": 7,
+      "phonetics": {
+        "uk": "/ˈfɒləʊ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "跟着，跟随"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w008",
+      "word": "postman",
+      "sortOrder": 8,
+      "phonetics": {
+        "uk": "/ˈpəʊstmən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "邮递员，邮差"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w009",
+      "word": "touching",
+      "sortOrder": 9,
+      "phonetics": {
+        "uk": "/ˈtʌtʃɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "感人的，动人的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w010",
+      "word": "son",
+      "sortOrder": 10,
+      "phonetics": {
+        "uk": "/sʌn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "儿子"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w011",
+      "word": "serve",
+      "sortOrder": 11,
+      "phonetics": {
+        "uk": "/sɜːv/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "为……工作；供职"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w012",
+      "word": "area",
+      "sortOrder": 12,
+      "phonetics": {
+        "uk": "/ˈeəriə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（国家、市镇等的）地区，区域"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w013",
+      "word": "absent",
+      "sortOrder": 13,
+      "phonetics": {
+        "uk": "/ˈæbsənt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "不在的，缺席的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w014",
+      "word": "seldom",
+      "sortOrder": 14,
+      "phonetics": {
+        "uk": "/ˈseldəm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "很少，罕见，不常"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w015",
+      "word": "position",
+      "sortOrder": 15,
+      "phonetics": {
+        "uk": "/pəˈzɪʃən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "职位，职务"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w016",
+      "word": "carry",
+      "sortOrder": 16,
+      "phonetics": {
+        "uk": "/ˈkæri/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "把（某物或某人）带至（新的地点或位置）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w017",
+      "word": "across",
+      "sortOrder": 17,
+      "phonetics": {
+        "uk": "/əˈkrɒs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "prep.",
+          "zh": "从一边到另一边；穿过"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w018",
+      "word": "memory",
+      "sortOrder": 18,
+      "phonetics": {
+        "uk": "/ˈmeməri/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "记忆，回忆"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w019",
+      "word": "tear",
+      "sortOrder": 19,
+      "phonetics": {
+        "uk": "/tɪə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "眼泪，泪水"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w020",
+      "word": "growth",
+      "sortOrder": 20,
+      "phonetics": {
+        "uk": "/ɡrəʊθ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（性格、智力或情感的）发展，成长"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w021",
+      "word": "hide",
+      "sortOrder": 21,
+      "phonetics": {
+        "uk": "/haɪd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "把……藏起来，隐藏"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w022",
+      "word": "care",
+      "sortOrder": 22,
+      "phonetics": {
+        "uk": "/keə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "关心"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w023",
+      "word": "hug",
+      "sortOrder": 23,
+      "phonetics": {
+        "uk": "/hʌɡ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "拥抱"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w024",
+      "word": "kiss",
+      "sortOrder": 24,
+      "phonetics": {
+        "uk": "/kɪs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "吻"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w025",
+      "word": "marry",
+      "sortOrder": 25,
+      "phonetics": {
+        "uk": "/ˈmæri/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "结婚；娶；嫁"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w026",
+      "word": "queen",
+      "sortOrder": 26,
+      "phonetics": {
+        "uk": "/kwiːn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "女王"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w027",
+      "word": "pick up",
+      "sortOrder": 27,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "搭载，接载"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w028",
+      "word": "actress",
+      "sortOrder": 28,
+      "phonetics": {
+        "uk": "/ˈæktrɪs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "女演员"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w029",
+      "word": "change",
+      "sortOrder": 29,
+      "phonetics": {
+        "uk": "/tʃeɪndʒ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "换（衣服）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w030",
+      "word": "race",
+      "sortOrder": 30,
+      "phonetics": {
+        "uk": "/reɪs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "比赛"
+        },
+        {
+          "partOfSpeech": "n.",
+          "zh": "比赛"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w031",
+      "word": "serious",
+      "sortOrder": 31,
+      "phonetics": {
+        "uk": "/ˈsɪəriəs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "严重的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w032",
+      "word": "disease",
+      "sortOrder": 32,
+      "phonetics": {
+        "uk": "/dɪˈziːz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "疾病，病"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w033",
+      "word": "stay",
+      "sortOrder": 33,
+      "phonetics": {
+        "uk": "/steɪ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "停留，逗留，留下"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w034",
+      "word": "trailer",
+      "sortOrder": 34,
+      "phonetics": {
+        "uk": "/ˈtreɪlə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "拖车，挂车"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w035",
+      "word": "pull",
+      "sortOrder": 35,
+      "phonetics": {
+        "uk": "/pʊl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "拉；扯；拖"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w036",
+      "word": "bright",
+      "sortOrder": 36,
+      "phonetics": {
+        "uk": "/braɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "欢快的；充满生气的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w037",
+      "word": "refuse",
+      "sortOrder": 37,
+      "phonetics": {
+        "uk": "/rɪˈfjuːz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "拒绝，回绝"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w038",
+      "word": "result",
+      "sortOrder": 38,
+      "phonetics": {
+        "uk": "/rɪˈzʌlt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "结果，后果"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w039",
+      "word": "matter",
+      "sortOrder": 39,
+      "phonetics": {
+        "uk": "/ˈmætə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "（尤指对某人自己或对发生之事）重要，要紧，有关系"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u03-w040",
+      "word": "power",
+      "sortOrder": 40,
+      "phonetics": {
+        "uk": "/ˈpaʊə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "给（车辆或机器）提供动力"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    }
+  ]
+}

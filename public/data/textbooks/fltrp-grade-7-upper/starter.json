@@ -1,0 +1,593 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fltrp-g7a-starter",
+  "words": [
+    {
+      "id": "fltrp-g7a-starter-w001",
+      "word": "ready",
+      "sortOrder": 1,
+      "phonetics": {
+        "uk": "/ˈredi/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "准备好（做某事）的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w002",
+      "word": "textbook",
+      "sortOrder": 2,
+      "phonetics": {
+        "uk": "/ˈtekstbʊk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "教科书，教材，课本"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w003",
+      "word": "eraser",
+      "sortOrder": 3,
+      "phonetics": {
+        "uk": "/ɪˈreɪzə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "橡皮"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w004",
+      "word": "junior high",
+      "sortOrder": 4,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "初级中学"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w005",
+      "word": "geography",
+      "sortOrder": 5,
+      "phonetics": {
+        "uk": "/dʒiˈɒɡrəfi/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "地理"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w006",
+      "word": "biology",
+      "sortOrder": 6,
+      "phonetics": {
+        "uk": "/baɪˈɒlədʒi/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "生物"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w007",
+      "word": "history",
+      "sortOrder": 7,
+      "phonetics": {
+        "uk": "/ˈhɪstəri/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "历史"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w008",
+      "word": "grey",
+      "sortOrder": 8,
+      "phonetics": {
+        "uk": "/ɡreɪ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "灰色的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w009",
+      "word": "jacket",
+      "sortOrder": 9,
+      "phonetics": {
+        "uk": "/ˈdʒækɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "夹克，短上衣"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w010",
+      "word": "red scarf",
+      "sortOrder": 10,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "红领巾"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w011",
+      "word": "T-shirt",
+      "sortOrder": 11,
+      "phonetics": {
+        "uk": "/ˈtiː ʃɜːt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "T恤衫，短袖运动衫"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w012",
+      "word": "uniform",
+      "sortOrder": 12,
+      "phonetics": {
+        "uk": "/ˈjuːnəfɔːm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "制服"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w013",
+      "word": "school uniform",
+      "sortOrder": 13,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "校服"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w014",
+      "word": "of course",
+      "sortOrder": 14,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "当然"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w015",
+      "word": "forget",
+      "sortOrder": 15,
+      "phonetics": {
+        "uk": "/fəˈɡet/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "忘记，遗忘"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w016",
+      "word": "teaching building",
+      "sortOrder": 16,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "教学楼"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w017",
+      "word": "dining hall",
+      "sortOrder": 17,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "食堂"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w018",
+      "word": "together",
+      "sortOrder": 18,
+      "phonetics": {
+        "uk": "/təˈɡeðə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "一起，共同，一齐，一块儿"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w019",
+      "word": "lab",
+      "sortOrder": 19,
+      "phonetics": {
+        "uk": "/læb/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "实验室"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w020",
+      "word": "start",
+      "sortOrder": 20,
+      "phonetics": {
+        "uk": "/stɑːt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "开始"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w021",
+      "word": "each other",
+      "sortOrder": 21,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "互相，彼此"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w022",
+      "word": "everyone",
+      "sortOrder": 22,
+      "phonetics": {
+        "uk": "/ˈevriwʌn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "每个人，人人"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w023",
+      "word": "explore",
+      "sortOrder": 23,
+      "phonetics": {
+        "uk": "/ɪkˈsplɔː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "探索；探讨，探究"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w024",
+      "word": "fun",
+      "sortOrder": 24,
+      "phonetics": {
+        "uk": "/fʌn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "乐趣"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w025",
+      "word": "introduce",
+      "sortOrder": 25,
+      "phonetics": {
+        "uk": "/ˌɪntrəˈdjuːs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "介绍"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w026",
+      "word": "yourself",
+      "sortOrder": 26,
+      "phonetics": {
+        "uk": "/jɔːˈself/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "你自己"
+        }
+      ],
+      "wordForms": [
+        {
+          "type": "plural",
+          "word": "yourselves"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w027",
+      "word": "hobby",
+      "sortOrder": 27,
+      "phonetics": {
+        "uk": "/ˈhɒbi/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "业余爱好，嗜好"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w028",
+      "word": "a bit",
+      "sortOrder": 28,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "有点儿，稍微"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w029",
+      "word": "nervous",
+      "sortOrder": 29,
+      "phonetics": {
+        "uk": "/ˈnɜːvəs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "神经紧张的；焦虑不安的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w030",
+      "word": "join",
+      "sortOrder": 30,
+      "phonetics": {
+        "uk": "/dʒɔɪn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "成为……的一员，加入"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w031",
+      "word": "team",
+      "sortOrder": 31,
+      "phonetics": {
+        "uk": "/tiːm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（游戏或体育比赛的）队"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-starter-w032",
+      "word": "take part in",
+      "sortOrder": 32,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "参加，参与"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    }
+  ]
+}

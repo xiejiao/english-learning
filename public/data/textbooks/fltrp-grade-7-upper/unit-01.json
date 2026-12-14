@@ -1,0 +1,662 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fltrp-g7a-u01",
+  "words": [
+    {
+      "id": "fltrp-g7a-u01-w001",
+      "word": "without",
+      "sortOrder": 1,
+      "phonetics": {
+        "uk": "/wɪðˈaʊt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "prep.",
+          "zh": "缺乏，没有"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w002",
+      "word": "sentence",
+      "sortOrder": 2,
+      "phonetics": {
+        "uk": "/ˈsentəns/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "句子"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w003",
+      "word": "point out",
+      "sortOrder": 3,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "指出，指明"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w004",
+      "word": "mistake",
+      "sortOrder": 4,
+      "phonetics": {
+        "uk": "/məˈsteɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "错误"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w005",
+      "word": "polite",
+      "sortOrder": 5,
+      "phonetics": {
+        "uk": "/pəˈlaɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "有礼貌的，客气的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w006",
+      "word": "mind",
+      "sortOrder": 6,
+      "phonetics": {
+        "uk": "/maɪnd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "头脑；思想，思维"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w007",
+      "word": "hers",
+      "sortOrder": 7,
+      "phonetics": {
+        "uk": "/hɜːz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "她的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w008",
+      "word": "dry",
+      "sortOrder": 8,
+      "phonetics": {
+        "uk": "/draɪ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "干的，干燥的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w009",
+      "word": "meaning",
+      "sortOrder": 9,
+      "phonetics": {
+        "uk": "/ˈmiːnɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "意义，意思，含义"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w010",
+      "word": "fact",
+      "sortOrder": 10,
+      "phonetics": {
+        "uk": "/fækt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "事实；真相"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w011",
+      "word": "in fact",
+      "sortOrder": 11,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "事实上"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w012",
+      "word": "need",
+      "sortOrder": 12,
+      "phonetics": {
+        "uk": "/niːd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "需要"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w013",
+      "word": "remember",
+      "sortOrder": 13,
+      "phonetics": {
+        "uk": "/rɪˈmembə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "记住，记得"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w014",
+      "word": "really",
+      "sortOrder": 14,
+      "phonetics": {
+        "uk": "/ˈrɪəli/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "确实地，的确"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w015",
+      "word": "important",
+      "sortOrder": 15,
+      "phonetics": {
+        "uk": "/ɪmˈpɔːtənt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "重要的，重大的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w016",
+      "word": "plan",
+      "sortOrder": 16,
+      "phonetics": {
+        "uk": "/plæn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "计划"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w017",
+      "word": "problem",
+      "sortOrder": 17,
+      "phonetics": {
+        "uk": "/ˈprɒbləm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "问题，难题；困难"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w018",
+      "word": "homework",
+      "sortOrder": 18,
+      "phonetics": {
+        "uk": "/ˈhəʊmwɜːk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "家庭作业，功课"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w019",
+      "word": "task",
+      "sortOrder": 19,
+      "phonetics": {
+        "uk": "/tɑːsk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "工作，任务"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w020",
+      "word": "project",
+      "sortOrder": 20,
+      "phonetics": {
+        "uk": "/ˈprɒdʒekt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（学校的）课题，研究项目"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w021",
+      "word": "advice",
+      "sortOrder": 21,
+      "phonetics": {
+        "uk": "/ədˈvaɪs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "意见，建议；忠告，劝告"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w022",
+      "word": "journey",
+      "sortOrder": 22,
+      "phonetics": {
+        "uk": "/ˈdʒɜːni/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "旅行，旅程；历程，过程"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w023",
+      "word": "something",
+      "sortOrder": 23,
+      "phonetics": {
+        "uk": "/ˈsʌmθɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "某物；某事；某些东西"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w024",
+      "word": "thought",
+      "sortOrder": 24,
+      "phonetics": {
+        "uk": "/θɔːt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "意见，主意，观点"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w025",
+      "word": "life",
+      "sortOrder": 25,
+      "phonetics": {
+        "uk": "/laɪf/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "生活"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w026",
+      "word": "primary school",
+      "sortOrder": 26,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "小学"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w027",
+      "word": "pool",
+      "sortOrder": 27,
+      "phonetics": {
+        "uk": "/puːl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "水塘，水洼"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w028",
+      "word": "protect",
+      "sortOrder": 28,
+      "phonetics": {
+        "uk": "/prəˈtekt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "保护；防护"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w029",
+      "word": "wind",
+      "sortOrder": 29,
+      "phonetics": {
+        "uk": "/wɪnd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "风"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w030",
+      "word": "wide",
+      "sortOrder": 30,
+      "phonetics": {
+        "uk": "/waɪd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "宽的，宽阔的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w031",
+      "word": "sail",
+      "sortOrder": 31,
+      "phonetics": {
+        "uk": "/seɪl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "驾驶（船只）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w032",
+      "word": "through",
+      "sortOrder": 32,
+      "phonetics": {
+        "uk": "/θruː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "prep.",
+          "zh": "从一端至另一端，穿过，通过"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w033",
+      "word": "storm",
+      "sortOrder": 33,
+      "phonetics": {
+        "uk": "/stɔːm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "暴风雨（雪）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w034",
+      "word": "towards",
+      "sortOrder": 34,
+      "phonetics": {
+        "uk": "/təˈwɔːdz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "prep.",
+          "zh": "向着，朝着（某个方向）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u01-w035",
+      "word": "hope",
+      "sortOrder": 35,
+      "phonetics": {
+        "uk": "/həʊp/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "希望，期望，指望"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    }
+  ]
+}

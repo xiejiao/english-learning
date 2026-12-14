@@ -1,0 +1,1065 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fltrp-g8a-u04",
+  "words": [
+    {
+      "id": "fltrp-g8a-u04-w001",
+      "word": "digital",
+      "sortOrder": 1,
+      "phonetics": {
+        "uk": "/ˈdɪdʒɪtl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "数字的，数码的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w002",
+      "word": "shock",
+      "sortOrder": 2,
+      "phonetics": {
+        "uk": "/ʃɒk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "令人震惊的事"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w003",
+      "word": "century",
+      "sortOrder": 3,
+      "phonetics": {
+        "uk": "/ˈsentʃəri/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "世纪"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w004",
+      "word": "ride",
+      "sortOrder": 4,
+      "phonetics": {
+        "uk": "/raɪd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "骑，骑自行车"
+        },
+        {
+          "partOfSpeech": "n.",
+          "zh": "骑车旅行"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w005",
+      "word": "shared bike",
+      "sortOrder": 5,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "共享单车"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w006",
+      "word": "forever",
+      "sortOrder": 6,
+      "phonetics": {
+        "uk": "/fərˈevə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "极长的一段时间"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w007",
+      "word": "pound",
+      "sortOrder": 7,
+      "phonetics": {
+        "uk": "/paʊnd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "英镑"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w008",
+      "word": "quickly",
+      "sortOrder": 8,
+      "phonetics": {
+        "uk": "/ˈkwɪkli/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "很快，马上"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w009",
+      "word": "pay",
+      "sortOrder": 9,
+      "phonetics": {
+        "uk": "/peɪ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "付款"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w010",
+      "word": "smartphone",
+      "sortOrder": 10,
+      "phonetics": {
+        "uk": "/ˈsmɑːtfəʊn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "智能手机"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w011",
+      "word": "shopkeeper",
+      "sortOrder": 11,
+      "phonetics": {
+        "uk": "/ˈʃɒpˌkiːpə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "店主"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w012",
+      "word": "wallet",
+      "sortOrder": 12,
+      "phonetics": {
+        "uk": "/ˈwɒlɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "钱包"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w013",
+      "word": "payment",
+      "sortOrder": 13,
+      "phonetics": {
+        "uk": "/ˈpeɪmənt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "支付，付款"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w014",
+      "word": "system",
+      "sortOrder": 14,
+      "phonetics": {
+        "uk": "/ˈsɪstɪm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "系统"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w015",
+      "word": "cash",
+      "sortOrder": 15,
+      "phonetics": {
+        "uk": "/kæʃ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "现款，现金"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w016",
+      "word": "as",
+      "sortOrder": 16,
+      "phonetics": {
+        "uk": "/əz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "conj.",
+          "zh": "因为，由于"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w017",
+      "word": "order",
+      "sortOrder": 17,
+      "phonetics": {
+        "uk": "/ˈɔːdə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "点，要（食物或饮料）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w018",
+      "word": "app",
+      "sortOrder": 18,
+      "phonetics": {
+        "uk": "/æp/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "应用程序，应用软件"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w019",
+      "word": "delivery",
+      "sortOrder": 19,
+      "phonetics": {
+        "uk": "/dɪˈlɪvəri/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "递送"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w020",
+      "word": "later",
+      "sortOrder": 20,
+      "phonetics": {
+        "uk": "/ˈleɪtə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "后来，随后，之后"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w021",
+      "word": "heat",
+      "sortOrder": 21,
+      "phonetics": {
+        "uk": "/hiːt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "加热，使变热"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w022",
+      "word": "oven",
+      "sortOrder": 22,
+      "phonetics": {
+        "uk": "/ˈʌvən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "烤箱，烤炉"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w023",
+      "word": "except",
+      "sortOrder": 23,
+      "phonetics": {
+        "uk": "/ɪkˈsept/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "prep.",
+          "zh": "除……之外"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w024",
+      "word": "technology",
+      "sortOrder": 24,
+      "phonetics": {
+        "uk": "/tekˈnɒlədʒi/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "科技"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w025",
+      "word": "more",
+      "sortOrder": 25,
+      "phonetics": {
+        "uk": "/mɔː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "更，更加，较为"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w026",
+      "word": "convenient",
+      "sortOrder": 26,
+      "phonetics": {
+        "uk": "/kənˈviːniənt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "方便的，便利的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w027",
+      "word": "mobile",
+      "sortOrder": 27,
+      "phonetics": {
+        "uk": "/ˈməʊbaɪl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "非固定的，移动式的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w028",
+      "word": "online",
+      "sortOrder": 28,
+      "phonetics": {
+        "uk": "/ˈɒnlaɪn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "在线的，联网的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w029",
+      "word": "education",
+      "sortOrder": 29,
+      "phonetics": {
+        "uk": "/ˌedjʊˈkeɪʃən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "教育"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w030",
+      "word": "anytime",
+      "sortOrder": 30,
+      "phonetics": {
+        "uk": "/ˈenitaɪm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "任何时候"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w031",
+      "word": "anywhere",
+      "sortOrder": 31,
+      "phonetics": {
+        "uk": "/ˈeniweə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "任何地方，无论何处，随便哪里"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w032",
+      "word": "check",
+      "sortOrder": 32,
+      "phonetics": {
+        "uk": "/tʃek/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "检查，核查"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w033",
+      "word": "a great deal",
+      "sortOrder": 33,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "充裕，丰富"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w034",
+      "word": "via",
+      "sortOrder": 34,
+      "phonetics": {
+        "uk": "/ˈvaɪə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "prep.",
+          "zh": "通过"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w035",
+      "word": "course",
+      "sortOrder": 35,
+      "phonetics": {
+        "uk": "/kɔːs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "课程"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w036",
+      "word": "teach",
+      "sortOrder": 36,
+      "phonetics": {
+        "uk": "/tiːtʃ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "教"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w037",
+      "word": "step",
+      "sortOrder": 37,
+      "phonetics": {
+        "uk": "/step/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "步骤，措施"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w038",
+      "word": "even",
+      "sortOrder": 38,
+      "phonetics": {
+        "uk": "/ˈiːvən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "甚至"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w039",
+      "word": "progress",
+      "sortOrder": 39,
+      "phonetics": {
+        "uk": "/ˈprəʊɡres/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "进步；进展"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w040",
+      "word": "activity",
+      "sortOrder": 40,
+      "phonetics": {
+        "uk": "/ækˈtɪvəti/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "活动"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w041",
+      "word": "offline",
+      "sortOrder": 41,
+      "phonetics": {
+        "uk": "/ˌɒfˈlaɪn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "未联网的，不在线的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w042",
+      "word": "advantage",
+      "sortOrder": 42,
+      "phonetics": {
+        "uk": "/ədˈvɑːntɪdʒ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "好处，优点"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w043",
+      "word": "effect",
+      "sortOrder": 43,
+      "phonetics": {
+        "uk": "/ɪˈfekt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "效应；影响；结果"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w044",
+      "word": "be glued to sth",
+      "sortOrder": 44,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "盯着某物看"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w045",
+      "word": "charge",
+      "sortOrder": 45,
+      "phonetics": {
+        "uk": "/tʃɑːdʒ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "（使）充电"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w046",
+      "word": "real",
+      "sortOrder": 46,
+      "phonetics": {
+        "uk": "/rɪəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "实际存在的，非想象的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w047",
+      "word": "strange",
+      "sortOrder": 47,
+      "phonetics": {
+        "uk": "/streɪndʒ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "奇怪的，不寻常的；不可思议的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w048",
+      "word": "still",
+      "sortOrder": 48,
+      "phonetics": {
+        "uk": "/stɪl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "静止的；不动的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w049",
+      "word": "just",
+      "sortOrder": 49,
+      "phonetics": {
+        "uk": "/dʒʌst/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "只不过，只是"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w050",
+      "word": "away",
+      "sortOrder": 50,
+      "phonetics": {
+        "uk": "/əˈweɪ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "消失；移走"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w051",
+      "word": "million",
+      "sortOrder": 51,
+      "phonetics": {
+        "uk": "/ˈmɪljən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "num.",
+          "zh": "极其庞大的数目；许多，无数"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w052",
+      "word": "would",
+      "sortOrder": 52,
+      "phonetics": {
+        "uk": "/wʊd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "会"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w053",
+      "word": "anyone",
+      "sortOrder": 53,
+      "phonetics": {
+        "uk": "/ˈeniwʌn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "有人，任何人"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w054",
+      "word": "person",
+      "sortOrder": 54,
+      "phonetics": {
+        "uk": "/ˈpɜːsən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "人"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w055",
+      "word": "bedroom",
+      "sortOrder": 55,
+      "phonetics": {
+        "uk": "/ˈbedrʊm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "卧室"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u04-w056",
+      "word": "neighbourhood",
+      "sortOrder": 56,
+      "phonetics": {
+        "uk": "/ˈneɪbəhʊd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "社区，住宅小区"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    }
+  ]
+}

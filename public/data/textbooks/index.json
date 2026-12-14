@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "defaultTextbookId": "fltrp-grade-8-upper",
+  "textbooks": [
+    { "id": "fltrp-grade-7-upper", "grade": "七年级", "title": "外研社英语七年级上册" },
+    { "id": "fltrp-grade-7-lower", "grade": "七年级", "title": "外研社英语七年级下册" },
+    { "id": "fltrp-grade-8-upper", "grade": "八年级", "title": "外研社英语八年级上册" }
+  ]
+}

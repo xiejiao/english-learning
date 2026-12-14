@@ -1,0 +1,1137 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fltrp-g8a-u02",
+  "words": [
+    {
+      "id": "fltrp-g8a-u02-w001",
+      "word": "selfish",
+      "sortOrder": 1,
+      "phonetics": {
+        "uk": "/ˈselfɪʃ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "自私的，自私自利的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w002",
+      "word": "giant",
+      "sortOrder": 2,
+      "phonetics": {
+        "uk": "/ˈdʒaɪənt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（儿童故事中的）巨人"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w003",
+      "word": "shout",
+      "sortOrder": 3,
+      "phonetics": {
+        "uk": "/ʃaʊt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "大声说，喊叫，呼喊"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w004",
+      "word": "gate",
+      "sortOrder": 4,
+      "phonetics": {
+        "uk": "/ɡeɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "大门"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w005",
+      "word": "build",
+      "sortOrder": 5,
+      "phonetics": {
+        "uk": "/bɪld/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "建造，盖；造"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w006",
+      "word": "since",
+      "sortOrder": 6,
+      "phonetics": {
+        "uk": "/sɪns/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "prep.",
+          "zh": "自从……以来，自从……之后"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w007",
+      "word": "nor",
+      "sortOrder": 7,
+      "phonetics": {
+        "uk": "/nɔː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "conj.",
+          "zh": "也不"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w008",
+      "word": "hole",
+      "sortOrder": 8,
+      "phonetics": {
+        "uk": "/həʊl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "洞，孔"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w009",
+      "word": "glad",
+      "sortOrder": 9,
+      "phonetics": {
+        "uk": "/ɡlæd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "高兴的，开心的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w010",
+      "word": "knock",
+      "sortOrder": 10,
+      "phonetics": {
+        "uk": "/nɒk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "碰撞；碰倒，撞倒"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w011",
+      "word": "knock down",
+      "sortOrder": 11,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "摧毁，拆毁"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w012",
+      "word": "afraid",
+      "sortOrder": 12,
+      "phonetics": {
+        "uk": "/əˈfreɪd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "害怕的，恐惧的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w013",
+      "word": "fear",
+      "sortOrder": 13,
+      "phonetics": {
+        "uk": "/fɪə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "害怕，恐惧；担心"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w014",
+      "word": "double",
+      "sortOrder": 14,
+      "phonetics": {
+        "uk": "/ˈdʌbəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "双倍的，两倍的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w015",
+      "word": "similar",
+      "sortOrder": 15,
+      "phonetics": {
+        "uk": "/ˈsɪmələ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "相似的，近似的，类似的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w016",
+      "word": "message",
+      "sortOrder": 16,
+      "phonetics": {
+        "uk": "/ˈmesɪdʒ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（电影、书籍、讲话等的）要旨，主题思想，寓意"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w017",
+      "word": "action",
+      "sortOrder": 17,
+      "phonetics": {
+        "uk": "/ˈækʃən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "情节"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w018",
+      "word": "climax",
+      "sortOrder": 18,
+      "phonetics": {
+        "uk": "/ˈklaɪmæks/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "高潮"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w019",
+      "word": "return",
+      "sortOrder": 19,
+      "phonetics": {
+        "uk": "/rɪˈtɜːn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "返回，回来，回去"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w020",
+      "word": "lively",
+      "sortOrder": 20,
+      "phonetics": {
+        "uk": "/ˈlaɪvli/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "充满活力的，生气勃勃的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w021",
+      "word": "theirs",
+      "sortOrder": 21,
+      "phonetics": {
+        "uk": "/ðeəz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "他们的，她们的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w022",
+      "word": "grade",
+      "sortOrder": 22,
+      "phonetics": {
+        "uk": "/ɡreɪd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "年级"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w023",
+      "word": "priceless",
+      "sortOrder": 23,
+      "phonetics": {
+        "uk": "/ˈpraɪsləs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "极其贵重的；无价的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w024",
+      "word": "past",
+      "sortOrder": 24,
+      "phonetics": {
+        "uk": "/pɑːst/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "以前的，过去的，曾经的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w025",
+      "word": "offer",
+      "sortOrder": 25,
+      "phonetics": {
+        "uk": "/ˈɒfə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "提供，给予"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w026",
+      "word": "quite",
+      "sortOrder": 26,
+      "phonetics": {
+        "uk": "/kwaɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "很；较为"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w027",
+      "word": "stressed",
+      "sortOrder": 27,
+      "phonetics": {
+        "uk": "/strest/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "焦虑的，紧张的，无法放松的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w028",
+      "word": "recently",
+      "sortOrder": 28,
+      "phonetics": {
+        "uk": "/ˈriːsəntli/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "最近，近来，不久前"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w029",
+      "word": "online",
+      "sortOrder": 29,
+      "phonetics": {
+        "uk": "/ˈɒnlaɪn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "从网上，在网上"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w030",
+      "word": "discuss",
+      "sortOrder": 30,
+      "phonetics": {
+        "uk": "/dɪˈskʌs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "商讨，谈论，讨论"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w031",
+      "word": "ticket",
+      "sortOrder": 31,
+      "phonetics": {
+        "uk": "/ˈtɪkɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "票，入场券"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w032",
+      "word": "guess",
+      "sortOrder": 32,
+      "phonetics": {
+        "uk": "/ɡes/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "猜，猜测"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w033",
+      "word": "I guess",
+      "sortOrder": 33,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "我想，我认为"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w034",
+      "word": "suggestion",
+      "sortOrder": 34,
+      "phonetics": {
+        "uk": "/səˈdʒestʃən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "建议，提议"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w035",
+      "word": "explain",
+      "sortOrder": 35,
+      "phonetics": {
+        "uk": "/ɪkˈspleɪn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "解释，说明"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w036",
+      "word": "true",
+      "sortOrder": 36,
+      "phonetics": {
+        "uk": "/truː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "真正的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w037",
+      "word": "respect",
+      "sortOrder": 37,
+      "phonetics": {
+        "uk": "/rɪˈspekt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "尊重，顾及"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w038",
+      "word": "narrow",
+      "sortOrder": 38,
+      "phonetics": {
+        "uk": "/ˈnærəʊ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "狭窄的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w039",
+      "word": "lane",
+      "sortOrder": 39,
+      "phonetics": {
+        "uk": "/leɪn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "……巷（常用于路名中）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w040",
+      "word": "common",
+      "sortOrder": 40,
+      "phonetics": {
+        "uk": "/ˈkɒmən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "常见的，普遍的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w041",
+      "word": "unit",
+      "sortOrder": 41,
+      "phonetics": {
+        "uk": "/ˈjuːnɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（计量用的）单位"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w042",
+      "word": "perhaps",
+      "sortOrder": 42,
+      "phonetics": {
+        "uk": "/pəˈhæps/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "可能，大概，也许"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w043",
+      "word": "argue",
+      "sortOrder": 43,
+      "phonetics": {
+        "uk": "/ˈɑːɡjuː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "争论，争吵"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w044",
+      "word": "divide",
+      "sortOrder": 44,
+      "phonetics": {
+        "uk": "/dɪˈvaɪd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "（把……）分开"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w045",
+      "word": "dividing line",
+      "sortOrder": 45,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "分界线，界限"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w046",
+      "word": "reach",
+      "sortOrder": 46,
+      "phonetics": {
+        "uk": "/riːtʃ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "实现，达成"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w047",
+      "word": "agreement",
+      "sortOrder": 47,
+      "phonetics": {
+        "uk": "/əˈɡriːmənt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（意见的）一致，相合"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w048",
+      "word": "relative",
+      "sortOrder": 48,
+      "phonetics": {
+        "uk": "/ˈrelətɪv/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "家人；亲戚"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w049",
+      "word": "government",
+      "sortOrder": 49,
+      "phonetics": {
+        "uk": "/ˈɡʌvəmənt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "政府"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w050",
+      "word": "poem",
+      "sortOrder": 50,
+      "phonetics": {
+        "uk": "/ˈpəʊɪm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "诗；韵文"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w051",
+      "word": "inside",
+      "sortOrder": 51,
+      "phonetics": {
+        "uk": "/ɪnˈsaɪd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "在（容器或其他封闭的空间）里面"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w052",
+      "word": "neighbour",
+      "sortOrder": 52,
+      "phonetics": {
+        "uk": "/ˈneɪbə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "邻居，邻人"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w053",
+      "word": "drift",
+      "sortOrder": 53,
+      "phonetics": {
+        "uk": "/drɪft/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "不知不觉地转变"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w054",
+      "word": "ashamed",
+      "sortOrder": 54,
+      "phonetics": {
+        "uk": "/əˈʃeɪmd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "羞耻的，内疚的，惭愧的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w055",
+      "word": "step",
+      "sortOrder": 55,
+      "phonetics": {
+        "uk": "/step/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "跨步，迈步"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w056",
+      "word": "act",
+      "sortOrder": 56,
+      "phonetics": {
+        "uk": "/ækt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "行为，行动，动作，举动"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w057",
+      "word": "same",
+      "sortOrder": 57,
+      "phonetics": {
+        "uk": "/seɪm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "相同的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w058",
+      "word": "another",
+      "sortOrder": 58,
+      "phonetics": {
+        "uk": "/əˈnʌðə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "det.",
+          "zh": "另一，又一"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w059",
+      "word": "pass",
+      "sortOrder": 59,
+      "phonetics": {
+        "uk": "/pɑːs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "过去，流逝"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u02-w060",
+      "word": "whenever",
+      "sortOrder": 60,
+      "phonetics": {
+        "uk": "/wenˈevə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "conj.",
+          "zh": "每当"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U3.jpg"
+      }
+    }
+  ]
+}

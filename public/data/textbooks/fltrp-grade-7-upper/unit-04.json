@@ -1,0 +1,855 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fltrp-g7a-u04",
+  "words": [
+    {
+      "id": "fltrp-g7a-u04-w001",
+      "word": "unusual",
+      "sortOrder": 1,
+      "phonetics": {
+        "uk": "/ʌnˈjuːʒuəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "不平常的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w002",
+      "word": "university",
+      "sortOrder": 2,
+      "phonetics": {
+        "uk": "/ˌjuːnəˈvɜːsəti/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "大学"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w003",
+      "word": "treat",
+      "sortOrder": 3,
+      "phonetics": {
+        "uk": "/triːt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "请客，款待，招待"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w004",
+      "word": "realise",
+      "sortOrder": 4,
+      "phonetics": {
+        "uk": "/ˈrɪəlaɪz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "知道；明白；认识到"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w005",
+      "word": "dumpling",
+      "sortOrder": 5,
+      "phonetics": {
+        "uk": "/ˈdʌmplɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "水饺"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w006",
+      "word": "whole",
+      "sortOrder": 6,
+      "phonetics": {
+        "uk": "/həʊl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "整个的，全部的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w007",
+      "word": "cucumber",
+      "sortOrder": 7,
+      "phonetics": {
+        "uk": "/ˈkjuːkʌmbə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "黄瓜"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w008",
+      "word": "hang",
+      "sortOrder": 8,
+      "phonetics": {
+        "uk": "/hæŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "悬挂"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w009",
+      "word": "balloon",
+      "sortOrder": 9,
+      "phonetics": {
+        "uk": "/bəˈluːn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "气球"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w010",
+      "word": "lantern",
+      "sortOrder": 10,
+      "phonetics": {
+        "uk": "/ˈlæntən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "灯笼；提灯"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w011",
+      "word": "dish",
+      "sortOrder": 11,
+      "phonetics": {
+        "uk": "/dɪʃ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（烹制好的）菜肴，一道菜"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w012",
+      "word": "joke",
+      "sortOrder": 12,
+      "phonetics": {
+        "uk": "/dʒəʊk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "说笑话；开玩笑"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w013",
+      "word": "against the law",
+      "sortOrder": 13,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "违法"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w014",
+      "word": "shocked",
+      "sortOrder": 14,
+      "phonetics": {
+        "uk": "/ʃɒkt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "吃惊的，震惊的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w015",
+      "word": "laugh",
+      "sortOrder": 15,
+      "phonetics": {
+        "uk": "/lɑːf/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "发出笑声，（大）笑"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w016",
+      "word": "pork",
+      "sortOrder": 16,
+      "phonetics": {
+        "uk": "/pɔːk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "猪肉"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w017",
+      "word": "round",
+      "sortOrder": 17,
+      "phonetics": {
+        "uk": "/raʊnd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "圆形的，环形的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w018",
+      "word": "shape",
+      "sortOrder": 18,
+      "phonetics": {
+        "uk": "/ʃeɪp/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "形，形状，外形"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w019",
+      "word": "reunion",
+      "sortOrder": 19,
+      "phonetics": {
+        "uk": "/riːˈjuːnjən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "团圆，团聚"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w020",
+      "word": "piece",
+      "sortOrder": 20,
+      "phonetics": {
+        "uk": "/piːs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "块；片；段；截"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w021",
+      "word": "knife",
+      "sortOrder": 21,
+      "phonetics": {
+        "uk": "/naɪf/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "刀"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w022",
+      "word": "smell",
+      "sortOrder": 22,
+      "phonetics": {
+        "uk": "/smel/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "气味"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w023",
+      "word": "fill",
+      "sortOrder": 23,
+      "phonetics": {
+        "uk": "/fɪl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "弥漫，充满"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w024",
+      "word": "Christmas",
+      "sortOrder": 24,
+      "phonetics": {
+        "uk": "/ˈkrɪsməs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "圣诞节（期间）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w025",
+      "word": "waste",
+      "sortOrder": 25,
+      "phonetics": {
+        "uk": "/weɪst/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "废料，废弃物"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w026",
+      "word": "throw away",
+      "sortOrder": 26,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "扔掉，丢弃"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w027",
+      "word": "pollution",
+      "sortOrder": 27,
+      "phonetics": {
+        "uk": "/pəˈluːʃən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "污染"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w028",
+      "word": "plastic",
+      "sortOrder": 28,
+      "phonetics": {
+        "uk": "/ˈplæstɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "塑料制的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w029",
+      "word": "celebrate",
+      "sortOrder": 29,
+      "phonetics": {
+        "uk": "/ˈseləbreɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "庆祝"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w030",
+      "word": "meal",
+      "sortOrder": 30,
+      "phonetics": {
+        "uk": "/miːl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "一餐；饭"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w031",
+      "word": "duty",
+      "sortOrder": 31,
+      "phonetics": {
+        "uk": "/ˈdjuːti/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "职责，义务"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w032",
+      "word": "shine",
+      "sortOrder": 32,
+      "phonetics": {
+        "uk": "/ʃaɪn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "发光，发亮"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w033",
+      "word": "usually",
+      "sortOrder": 33,
+      "phonetics": {
+        "uk": "/ˈjuːʒuəli/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "通常地；惯常地"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w034",
+      "word": "break",
+      "sortOrder": 34,
+      "phonetics": {
+        "uk": "/breɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "中断，暂停"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w035",
+      "word": "emergency",
+      "sortOrder": 35,
+      "phonetics": {
+        "uk": "/ɪˈmɜːdʒənsi/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "紧急情况，不测事件"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w036",
+      "word": "miss",
+      "sortOrder": 36,
+      "phonetics": {
+        "uk": "/mɪs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "错过"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w037",
+      "word": "thirsty",
+      "sortOrder": 37,
+      "phonetics": {
+        "uk": "/ˈθɜːsti/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "渴的，口渴的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w038",
+      "word": "challenge",
+      "sortOrder": 38,
+      "phonetics": {
+        "uk": "/ˈtʃæləndʒ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "挑战，具有挑战性的事物"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w039",
+      "word": "patient",
+      "sortOrder": 39,
+      "phonetics": {
+        "uk": "/ˈpeɪʃənt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "病人，患者"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w040",
+      "word": "situation",
+      "sortOrder": 40,
+      "phonetics": {
+        "uk": "/ˌsɪtʃuˈeɪʃən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "形势，情况，状况，局面"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w041",
+      "word": "regret",
+      "sortOrder": 41,
+      "phonetics": {
+        "uk": "/rɪˈɡret/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "后悔（做了某事）；对……感到遗憾"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w042",
+      "word": "decision",
+      "sortOrder": 42,
+      "phonetics": {
+        "uk": "/dɪˈsɪʒən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "决定，抉择"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w043",
+      "word": "support",
+      "sortOrder": 43,
+      "phonetics": {
+        "uk": "/səˈpɔːt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "支持"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w044",
+      "word": "medical",
+      "sortOrder": 44,
+      "phonetics": {
+        "uk": "/ˈmedɪkəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "医学的；医疗的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u04-w045",
+      "word": "firework",
+      "sortOrder": 45,
+      "phonetics": {
+        "uk": "/ˈfaɪəwɜːk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "烟火，烟花"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    }
+  ]
+}

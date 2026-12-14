@@ -1,0 +1,1115 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fltrp-g8a-u05",
+  "words": [
+    {
+      "id": "fltrp-g8a-u05-w001",
+      "word": "rule",
+      "sortOrder": 1,
+      "phonetics": {
+        "uk": "/ruːl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "规则"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w002",
+      "word": "opposite",
+      "sortOrder": 2,
+      "phonetics": {
+        "uk": "/ˈɒpəzət/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "prep.",
+          "zh": "在……的对面"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w003",
+      "word": "packet",
+      "sortOrder": 3,
+      "phonetics": {
+        "uk": "/ˈpækɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "小包，小盒，小袋"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w004",
+      "word": "picnic",
+      "sortOrder": 4,
+      "phonetics": {
+        "uk": "/ˈpɪknɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "野餐"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w005",
+      "word": "smelly",
+      "sortOrder": 5,
+      "phonetics": {
+        "uk": "/ˈsmeli/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "有臭味的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w006",
+      "word": "cheese",
+      "sortOrder": 6,
+      "phonetics": {
+        "uk": "/tʃiːz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "干酪，奶酪"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w007",
+      "word": "block",
+      "sortOrder": 7,
+      "phonetics": {
+        "uk": "/blɒk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "阻挡"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w008",
+      "word": "noise",
+      "sortOrder": 8,
+      "phonetics": {
+        "uk": "/nɔɪz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "噪声；嘈杂声"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w009",
+      "word": "reduce",
+      "sortOrder": 9,
+      "phonetics": {
+        "uk": "/rɪˈdjuːs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "减少；缩小；降低"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w010",
+      "word": "kick",
+      "sortOrder": 10,
+      "phonetics": {
+        "uk": "/kɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "踢"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w011",
+      "word": "seat",
+      "sortOrder": 11,
+      "phonetics": {
+        "uk": "/siːt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "座，座位"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w012",
+      "word": "passenger",
+      "sortOrder": 12,
+      "phonetics": {
+        "uk": "/ˈpæsɪndʒə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "乘客，旅客"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w013",
+      "word": "anything",
+      "sortOrder": 13,
+      "phonetics": {
+        "uk": "/ˈeniθɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "任何事物都（没有）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w014",
+      "word": "fool",
+      "sortOrder": 14,
+      "phonetics": {
+        "uk": "/fuːl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "蠢人，傻子，笨蛋"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w015",
+      "word": "sign",
+      "sortOrder": 15,
+      "phonetics": {
+        "uk": "/saɪn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "标记；指示牌，标牌"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w016",
+      "word": "clear",
+      "sortOrder": 16,
+      "phonetics": {
+        "uk": "/klɪə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "清除；清理"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w017",
+      "word": "throat",
+      "sortOrder": 17,
+      "phonetics": {
+        "uk": "/θrəʊt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "喉咙，咽喉"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w018",
+      "word": "clear sb’s throat",
+      "sortOrder": 18,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "（尤指说话前或为引人注意而）清清嗓子"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w019",
+      "word": "responsibility",
+      "sortOrder": 19,
+      "phonetics": {
+        "uk": "/rɪˌspɒnsəˈbɪləti/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "责任"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w020",
+      "word": "behaviour",
+      "sortOrder": 20,
+      "phonetics": {
+        "uk": "/bɪˈheɪvjə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "行为，举止"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w021",
+      "word": "belt",
+      "sortOrder": 21,
+      "phonetics": {
+        "uk": "/belt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "腰带，皮带"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w022",
+      "word": "seat belt",
+      "sortOrder": 22,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "安全带"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w023",
+      "word": "station",
+      "sortOrder": 23,
+      "phonetics": {
+        "uk": "/ˈsteɪʃən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "车站"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w024",
+      "word": "flowerpot",
+      "sortOrder": 24,
+      "phonetics": {
+        "uk": "/ˈflaʊəpɒt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "花盆"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w025",
+      "word": "mess",
+      "sortOrder": 25,
+      "phonetics": {
+        "uk": "/mes/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "脏乱；凌乱"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w026",
+      "word": "note",
+      "sortOrder": 26,
+      "phonetics": {
+        "uk": "/nəʊt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "短笺，便条"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w027",
+      "word": "honesty",
+      "sortOrder": 27,
+      "phonetics": {
+        "uk": "/ˈɒnəsti/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "诚实，正直；坦诚"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w028",
+      "word": "spread",
+      "sortOrder": 28,
+      "phonetics": {
+        "uk": "/spred/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "传播"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w029",
+      "word": "society",
+      "sortOrder": 29,
+      "phonetics": {
+        "uk": "/səˈsaɪəti/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "社会"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w030",
+      "word": "lawyer",
+      "sortOrder": 30,
+      "phonetics": {
+        "uk": "/ˈlɔːjə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "律师"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w031",
+      "word": "cause",
+      "sortOrder": 31,
+      "phonetics": {
+        "uk": "/kɔːz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "导致，引起，使发生"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w032",
+      "word": "accident",
+      "sortOrder": 32,
+      "phonetics": {
+        "uk": "/ˈæksɪdənt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "交通事故；车祸"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w033",
+      "word": "urgent",
+      "sortOrder": 33,
+      "phonetics": {
+        "uk": "/ˈɜːdʒənt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "紧急的，急迫的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w034",
+      "word": "nowadays",
+      "sortOrder": 34,
+      "phonetics": {
+        "uk": "/ˈnaʊədeɪz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "现今，现时"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w035",
+      "word": "a piece of cake",
+      "sortOrder": 35,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "很容易的事情"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w036",
+      "word": "netizen",
+      "sortOrder": 36,
+      "phonetics": {
+        "uk": "/ˈnetɪzən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "网民"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w037",
+      "word": "citizen",
+      "sortOrder": 37,
+      "phonetics": {
+        "uk": "/ˈsɪtɪzən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "公民；市民，城镇居民"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w038",
+      "word": "get in touch with",
+      "sortOrder": 38,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "（与某人）取得联系"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w039",
+      "word": "click",
+      "sortOrder": 39,
+      "phonetics": {
+        "uk": "/klɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "点击（鼠标）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w040",
+      "word": "risk",
+      "sortOrder": 40,
+      "phonetics": {
+        "uk": "/rɪsk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "危险（性），风险"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w041",
+      "word": "basic",
+      "sortOrder": 41,
+      "phonetics": {
+        "uk": "/ˈbeɪsɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "基础的，基本的，根本的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w042",
+      "word": "personal",
+      "sortOrder": 42,
+      "phonetics": {
+        "uk": "/ˈpɜːsənəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "个人的，私人的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w043",
+      "word": "private",
+      "sortOrder": 43,
+      "phonetics": {
+        "uk": "/ˈpraɪvət/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "个人的，秘密的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w044",
+      "word": "avoid",
+      "sortOrder": 44,
+      "phonetics": {
+        "uk": "/əˈvɔɪd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "避免"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w045",
+      "word": "address",
+      "sortOrder": 45,
+      "phonetics": {
+        "uk": "/əˈdres/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "地址"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w046",
+      "word": "ID",
+      "sortOrder": 46,
+      "phonetics": {
+        "uk": "/ˌaɪ ˈdiː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "身份证明（文件）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w047",
+      "word": "passport",
+      "sortOrder": 47,
+      "phonetics": {
+        "uk": "/ˈpɑːspɔːt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "护照"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w048",
+      "word": "limit",
+      "sortOrder": 48,
+      "phonetics": {
+        "uk": "/ˈlɪmɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "限制，限定"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w049",
+      "word": "password",
+      "sortOrder": 49,
+      "phonetics": {
+        "uk": "/ˈpɑːswɜːd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "密码"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w050",
+      "word": "account",
+      "sortOrder": 50,
+      "phonetics": {
+        "uk": "/əˈkaʊnt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "账户"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w051",
+      "word": "careless",
+      "sortOrder": 51,
+      "phonetics": {
+        "uk": "/ˈkeələs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "不小心的，粗心的，疏忽的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w052",
+      "word": "aware",
+      "sortOrder": 52,
+      "phonetics": {
+        "uk": "/əˈweə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "注意到的，察觉到的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w053",
+      "word": "stranger",
+      "sortOrder": 53,
+      "phonetics": {
+        "uk": "/ˈstreɪndʒə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "陌生人"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w054",
+      "word": "cheat",
+      "sortOrder": 54,
+      "phonetics": {
+        "uk": "/tʃiːt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "欺诈，欺骗"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w055",
+      "word": "trust",
+      "sortOrder": 55,
+      "phonetics": {
+        "uk": "/trʌst/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "信任，信赖，相信"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w056",
+      "word": "enemy",
+      "sortOrder": 56,
+      "phonetics": {
+        "uk": "/ˈenəmi/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "敌人"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w057",
+      "word": "behave",
+      "sortOrder": 57,
+      "phonetics": {
+        "uk": "/bɪˈheɪv/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "表现"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w058",
+      "word": "cost",
+      "sortOrder": 58,
+      "phonetics": {
+        "uk": "/kɒst/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "代价"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g8a-u05-w059",
+      "word": "cyberbullying",
+      "sortOrder": 59,
+      "phonetics": {
+        "uk": "/ˈsaɪbəˌbʊliɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "网络霸凌（欺凌）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "U6.jpg"
+      }
+    }
+  ]
+}

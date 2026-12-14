@@ -1,0 +1,945 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fltrp-g7b-u03",
+  "words": [
+    {
+      "id": "fltrp-g7b-u03-w001",
+      "word": "delicious",
+      "sortOrder": 1,
+      "phonetics": {
+        "uk": "/dɪˈlɪʃəs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "令人愉快的；美味的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w002",
+      "word": "taste",
+      "sortOrder": 2,
+      "phonetics": {
+        "uk": "/teɪst/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "味道"
+        },
+        {
+          "partOfSpeech": "v.",
+          "zh": "有……的味道"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w003",
+      "word": "beef",
+      "sortOrder": 3,
+      "phonetics": {
+        "uk": "/biːf/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "牛肉"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w004",
+      "word": "carrot",
+      "sortOrder": 4,
+      "phonetics": {
+        "uk": "/ˈkærət/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "胡萝卜"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w005",
+      "word": "mutton",
+      "sortOrder": 5,
+      "phonetics": {
+        "uk": "/ˈmʌtn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "羊肉"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w006",
+      "word": "fat",
+      "sortOrder": 6,
+      "phonetics": {
+        "uk": "/fæt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "肥胖的"
+        },
+        {
+          "partOfSpeech": "n.",
+          "zh": "脂肪"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w007",
+      "word": "hen",
+      "sortOrder": 7,
+      "phonetics": {
+        "uk": "/hen/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "母鸡"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w008",
+      "word": "pot",
+      "sortOrder": 8,
+      "phonetics": {
+        "uk": "/pɒt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（通常为金属制成的圆而深的）锅"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w009",
+      "word": "onion",
+      "sortOrder": 9,
+      "phonetics": {
+        "uk": "/ˈʌnjən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "洋葱（头）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w010",
+      "word": "pancake",
+      "sortOrder": 10,
+      "phonetics": {
+        "uk": "/ˈpænkeɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "薄煎（烤、烙）饼"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w011",
+      "word": "porridge",
+      "sortOrder": 11,
+      "phonetics": {
+        "uk": "/ˈpɒrɪdʒ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "粥"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w012",
+      "word": "plain",
+      "sortOrder": 12,
+      "phonetics": {
+        "uk": "/pleɪn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "无装饰的，简单的，朴素的，单纯的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w013",
+      "word": "menu",
+      "sortOrder": 13,
+      "phonetics": {
+        "uk": "/ˈmenjuː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（尤指餐馆的）菜单"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w014",
+      "word": "medicine",
+      "sortOrder": 14,
+      "phonetics": {
+        "uk": "/ˈmedsən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "药，药物（尤指口服的药水）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w015",
+      "word": "pill",
+      "sortOrder": 15,
+      "phonetics": {
+        "uk": "/pɪl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "药丸，药片"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w016",
+      "word": "remain",
+      "sortOrder": 16,
+      "phonetics": {
+        "uk": "/rɪˈmeɪn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "继续，依然（保持某种状态）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w017",
+      "word": "sandwich",
+      "sortOrder": 17,
+      "phonetics": {
+        "uk": "/ˈsænwɪdʒ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "三明治，夹心面包"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w018",
+      "word": "pie",
+      "sortOrder": 18,
+      "phonetics": {
+        "uk": "/paɪ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "水果馅饼，派"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w019",
+      "word": "pepper",
+      "sortOrder": 19,
+      "phonetics": {
+        "uk": "/ˈpepə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "胡椒粉"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w020",
+      "word": "slice",
+      "sortOrder": 20,
+      "phonetics": {
+        "uk": "/slaɪs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "片，薄片，切片"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w021",
+      "word": "beat",
+      "sortOrder": 21,
+      "phonetics": {
+        "uk": "/biːt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "搅拌，搅打"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w022",
+      "word": "salt",
+      "sortOrder": 22,
+      "phonetics": {
+        "uk": "/sɔːlt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "盐，食盐"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w023",
+      "word": "oil",
+      "sortOrder": 23,
+      "phonetics": {
+        "uk": "/ɔɪl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "植物油，动物油"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w024",
+      "word": "pan",
+      "sortOrder": 24,
+      "phonetics": {
+        "uk": "/pæn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（长柄有盖的）锅，平底锅"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "3.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w025",
+      "word": "mixture",
+      "sortOrder": 25,
+      "phonetics": {
+        "uk": "/ˈmɪkstʃə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（尤指烹饪中的）混合液，混合料"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w026",
+      "word": "stir",
+      "sortOrder": 26,
+      "phonetics": {
+        "uk": "/stɜː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "搅，搅拌，搅动"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w027",
+      "word": "plate",
+      "sortOrder": 27,
+      "phonetics": {
+        "uk": "/pleɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "盘，碟"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w028",
+      "word": "firm",
+      "sortOrder": 28,
+      "phonetics": {
+        "uk": "/fɜːm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "结实的，坚实的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w029",
+      "word": "recipe",
+      "sortOrder": 29,
+      "phonetics": {
+        "uk": "/ˈresəpi/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "烹饪法；食谱"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w030",
+      "word": "ingredient",
+      "sortOrder": 30,
+      "phonetics": {
+        "uk": "/ɪnˈɡriːdiənt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（烹调用的）成分，食材"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w031",
+      "word": "diet",
+      "sortOrder": 31,
+      "phonetics": {
+        "uk": "/ˈdaɪət/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "日常饮食，日常食物"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w032",
+      "word": "salad",
+      "sortOrder": 32,
+      "phonetics": {
+        "uk": "/ˈsæləd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "蔬菜沙拉"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w033",
+      "word": "hamburger",
+      "sortOrder": 33,
+      "phonetics": {
+        "uk": "/ˈhæmbɜːɡə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "汉堡包"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w034",
+      "word": "snack",
+      "sortOrder": 34,
+      "phonetics": {
+        "uk": "/snæk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（正餐以外的）小吃，点心"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w035",
+      "word": "chip",
+      "sortOrder": 35,
+      "phonetics": {
+        "uk": "/tʃɪp/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "炸马铃薯条"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w036",
+      "word": "dangerous",
+      "sortOrder": 36,
+      "phonetics": {
+        "uk": "/ˈdeɪndʒərəs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "危险的，有危害的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w037",
+      "word": "border",
+      "sortOrder": 37,
+      "phonetics": {
+        "uk": "/ˈbɔːdə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "边界；边境"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w038",
+      "word": "Western",
+      "sortOrder": 38,
+      "phonetics": {
+        "uk": "/ˈwestən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "（观念或方式）西方的，欧美的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w039",
+      "word": "dessert",
+      "sortOrder": 39,
+      "phonetics": {
+        "uk": "/dɪˈzɜːt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（饭后的）甜点，甜食，甜品"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w040",
+      "word": "dynasty",
+      "sortOrder": 40,
+      "phonetics": {
+        "uk": "/ˈdɪnəsti/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "朝代"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w041",
+      "word": "store",
+      "sortOrder": 41,
+      "phonetics": {
+        "uk": "/stɔː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "贮藏，贮存，积蓄"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w042",
+      "word": "folk",
+      "sortOrder": 42,
+      "phonetics": {
+        "uk": "/fəʊk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "民间的，民俗的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w043",
+      "word": "tale",
+      "sortOrder": 43,
+      "phonetics": {
+        "uk": "/teɪl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "故事"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w044",
+      "word": "emperor",
+      "sortOrder": 44,
+      "phonetics": {
+        "uk": "/ˈempərə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "皇帝"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w045",
+      "word": "stomach",
+      "sortOrder": 45,
+      "phonetics": {
+        "uk": "/ˈstʌmək/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "胃"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w046",
+      "word": "Iranian",
+      "sortOrder": 46,
+      "phonetics": {
+        "uk": "/ɪˈreɪniən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "伊朗人"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w047",
+      "word": "flat",
+      "sortOrder": 47,
+      "phonetics": {
+        "uk": "/flæt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "平的，平坦的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w048",
+      "word": "twin",
+      "sortOrder": 48,
+      "phonetics": {
+        "uk": "/twɪn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "双胞胎之一的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u03-w049",
+      "word": "bridge",
+      "sortOrder": 49,
+      "phonetics": {
+        "uk": "/brɪdʒ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（事物之间的）桥梁，纽带；桥"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    }
+  ]
+}

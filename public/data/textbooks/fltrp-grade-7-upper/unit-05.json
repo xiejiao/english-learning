@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fltrp-g7a-u05",
+  "words": [
+    {
+      "id": "fltrp-g7a-u05-w001",
+      "word": "within",
+      "sortOrder": 1,
+      "phonetics": {
+        "uk": "/wɪðˈɪn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "prep.",
+          "zh": "在（建筑或地区）里"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w002",
+      "word": "quarter",
+      "sortOrder": 2,
+      "phonetics": {
+        "uk": "/ˈkwɔːtə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "一刻钟，十五分钟"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w003",
+      "word": "workshop",
+      "sortOrder": 3,
+      "phonetics": {
+        "uk": "/ˈwɜːkʃɒp/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "车间，工场"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w004",
+      "word": "leaf",
+      "sortOrder": 4,
+      "phonetics": {
+        "uk": "/liːf/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "叶，叶子"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w005",
+      "word": "each",
+      "sortOrder": 5,
+      "phonetics": {
+        "uk": "/iːtʃ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "det.",
+          "zh": "（两个或两个以上物或人中的）每个，各"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w006",
+      "word": "collect",
+      "sortOrder": 6,
+      "phonetics": {
+        "uk": "/kəˈlekt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "收集，采集；使集中"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w007",
+      "word": "root",
+      "sortOrder": 7,
+      "phonetics": {
+        "uk": "/ruːt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "根"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w008",
+      "word": "send",
+      "sortOrder": 8,
+      "phonetics": {
+        "uk": "/send/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "送出，发出"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w009",
+      "word": "rise",
+      "sortOrder": 9,
+      "phonetics": {
+        "uk": "/raɪz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "升高，上升"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w010",
+      "word": "stem",
+      "sortOrder": 10,
+      "phonetics": {
+        "uk": "/stem/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（植物的）茎，梗，柄"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w011",
+      "word": "mix",
+      "sortOrder": 11,
+      "phonetics": {
+        "uk": "/mɪks/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "（使）混合"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w012",
+      "word": "produce",
+      "sortOrder": 12,
+      "phonetics": {
+        "uk": "/prəˈdjuːs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "（自然地）生产，产生，出产"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w013",
+      "word": "sugar",
+      "sortOrder": 13,
+      "phonetics": {
+        "uk": "/ˈʃʊɡə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "糖"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w014",
+      "word": "product",
+      "sortOrder": 14,
+      "phonetics": {
+        "uk": "/ˈprɒdʌkt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（自然过程或化学反应的）生成物"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w015",
+      "word": "oxygen",
+      "sortOrder": 15,
+      "phonetics": {
+        "uk": "/ˈɒksɪdʒən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "氧"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w016",
+      "word": "human",
+      "sortOrder": 16,
+      "phonetics": {
+        "uk": "/ˈhjuːmən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "人类；人"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w017",
+      "word": "though",
+      "sortOrder": 17,
+      "phonetics": {
+        "uk": "/ðəʊ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "可是，不过，然而"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w018",
+      "word": "breathe",
+      "sortOrder": 18,
+      "phonetics": {
+        "uk": "/briːð/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "呼吸"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w019",
+      "word": "soon",
+      "sortOrder": 19,
+      "phonetics": {
+        "uk": "/suːn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "不久，即刻，很快"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w020",
+      "word": "dark",
+      "sortOrder": 20,
+      "phonetics": {
+        "uk": "/dɑːk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "昏暗的；黑暗的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w021",
+      "word": "rest",
+      "sortOrder": 21,
+      "phonetics": {
+        "uk": "/rest/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "休息（时间）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w022",
+      "word": "natural",
+      "sortOrder": 22,
+      "phonetics": {
+        "uk": "/ˈnætʃərəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "自然的，天然的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w023",
+      "word": "seed",
+      "sortOrder": 23,
+      "phonetics": {
+        "uk": "/siːd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "种子，籽"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w024",
+      "word": "grow",
+      "sortOrder": 24,
+      "phonetics": {
+        "uk": "/ɡrəʊ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "生长"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w025",
+      "word": "part",
+      "sortOrder": 25,
+      "phonetics": {
+        "uk": "/pɑːt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "部分"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w026",
+      "word": "rainforest",
+      "sortOrder": 26,
+      "phonetics": {
+        "uk": "/ˈreɪnfɒrɪst/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（热带）雨林"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w027",
+      "word": "culture",
+      "sortOrder": 27,
+      "phonetics": {
+        "uk": "/ˈkʌltʃə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "文化"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w028",
+      "word": "corn silk",
+      "sortOrder": 28,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "玉米须"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w029",
+      "word": "health",
+      "sortOrder": 29,
+      "phonetics": {
+        "uk": "/helθ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "健康（状况）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w030",
+      "word": "rose",
+      "sortOrder": 30,
+      "phonetics": {
+        "uk": "/rəʊz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "玫瑰；蔷薇"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w031",
+      "word": "cotton",
+      "sortOrder": 31,
+      "phonetics": {
+        "uk": "/ˈkɒtn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "棉花"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w032",
+      "word": "bamboo",
+      "sortOrder": 32,
+      "phonetics": {
+        "uk": "/ˌbæmˈbuː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "竹，竹子"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w033",
+      "word": "popular",
+      "sortOrder": 33,
+      "phonetics": {
+        "uk": "/ˈpɒpjələ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "受大众喜爱的，受欢迎的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w034",
+      "word": "key",
+      "sortOrder": 34,
+      "phonetics": {
+        "uk": "/kiː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "至关重要的；必不可少的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w035",
+      "word": "news",
+      "sortOrder": 35,
+      "phonetics": {
+        "uk": "/njuːz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "消息"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w036",
+      "word": "prefer",
+      "sortOrder": 36,
+      "phonetics": {
+        "uk": "/prɪˈfɜː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "更喜欢"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w037",
+      "word": "coffee",
+      "sortOrder": 37,
+      "phonetics": {
+        "uk": "/ˈkɒfi/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "咖啡"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "6.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w038",
+      "word": "secret",
+      "sortOrder": 38,
+      "phonetics": {
+        "uk": "/ˈsiːkrɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "秘密"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w039",
+      "word": "husband",
+      "sortOrder": 39,
+      "phonetics": {
+        "uk": "/ˈhʌzbənd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "丈夫"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w040",
+      "word": "adult",
+      "sortOrder": 40,
+      "phonetics": {
+        "uk": "/ˈædʌlt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "成人，成年人"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w041",
+      "word": "weekend",
+      "sortOrder": 41,
+      "phonetics": {
+        "uk": "/ˌwiːkˈend/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "周末"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w042",
+      "word": "chat",
+      "sortOrder": 42,
+      "phonetics": {
+        "uk": "/tʃæt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "闲聊，闲谈，聊天"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w043",
+      "word": "relax",
+      "sortOrder": 43,
+      "phonetics": {
+        "uk": "/rɪˈlæks/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "放松，休息"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w044",
+      "word": "yard",
+      "sortOrder": 44,
+      "phonetics": {
+        "uk": "/jɑːd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "庭院"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w045",
+      "word": "biscuit",
+      "sortOrder": 45,
+      "phonetics": {
+        "uk": "/ˈbɪskɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "饼干"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7a-u05-w046",
+      "word": "connect",
+      "sortOrder": 46,
+      "phonetics": {
+        "uk": "/kəˈnekt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "沟通；连接"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "7.jpg"
+      }
+    }
+  ]
+}

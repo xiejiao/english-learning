@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "textbook": {
+    "id": "fltrp-grade-7-lower",
+    "publisher": "外语教学与研究出版社",
+    "title": "外研社英语七年级下册",
+    "grade": "七年级",
+    "term": "下册",
+    "edition": "待确认",
+    "isDemo": false
+  },
+  "units": [
+    {
+      "id": "fltrp-g7b-u01",
+      "title": "Unit 1",
+      "description": "",
+      "wordFile": "unit-01.json",
+      "sortOrder": 1
+    },
+    {
+      "id": "fltrp-g7b-u02",
+      "title": "Unit 2",
+      "description": "",
+      "wordFile": "unit-02.json",
+      "sortOrder": 2
+    },
+    {
+      "id": "fltrp-g7b-u03",
+      "title": "Unit 3",
+      "description": "",
+      "wordFile": "unit-03.json",
+      "sortOrder": 3
+    },
+    {
+      "id": "fltrp-g7b-u04",
+      "title": "Unit 4",
+      "description": "",
+      "wordFile": "unit-04.json",
+      "sortOrder": 4
+    },
+    {
+      "id": "fltrp-g7b-u05",
+      "title": "Unit 5",
+      "description": "",
+      "wordFile": "unit-05.json",
+      "sortOrder": 5
+    },
+    {
+      "id": "fltrp-g7b-u06",
+      "title": "Unit 6",
+      "description": "",
+      "wordFile": "unit-06.json",
+      "sortOrder": 6
+    }
+  ]
+}

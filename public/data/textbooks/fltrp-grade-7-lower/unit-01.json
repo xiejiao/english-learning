@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fltrp-g7b-u01",
+  "words": [
+    {
+      "id": "fltrp-g7b-u01-w001",
+      "word": "chocolate",
+      "sortOrder": 1,
+      "phonetics": {
+        "uk": "/ˈtʃɒklɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "巧克力，朱古力"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w002",
+      "word": "factory",
+      "sortOrder": 2,
+      "phonetics": {
+        "uk": "/ˈfæktəri/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "工厂，制造厂"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w003",
+      "word": "exciting",
+      "sortOrder": 3,
+      "phonetics": {
+        "uk": "/ɪkˈsaɪtɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "令人兴奋的；使人激动的；刺激的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w004",
+      "word": "magical",
+      "sortOrder": 4,
+      "phonetics": {
+        "uk": "/ˈmædʒɪkəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "奇异的，美妙的，迷人的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w005",
+      "word": "town",
+      "sortOrder": 5,
+      "phonetics": {
+        "uk": "/taʊn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "镇，城镇，市镇"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w006",
+      "word": "poor",
+      "sortOrder": 6,
+      "phonetics": {
+        "uk": "/pɔː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "贫穷的，贫困的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w007",
+      "word": "watery",
+      "sortOrder": 7,
+      "phonetics": {
+        "uk": "/ˈwɔːtəri/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "（食物）稀薄的，含水太多的；（饮料）味淡的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w008",
+      "word": "cabbage",
+      "sortOrder": 8,
+      "phonetics": {
+        "uk": "/ˈkæbɪdʒ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "卷心菜，洋白菜，甘蓝"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w009",
+      "word": "freezing",
+      "sortOrder": 9,
+      "phonetics": {
+        "uk": "/ˈfriːzɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "极冷的，严寒的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w010",
+      "word": "become",
+      "sortOrder": 10,
+      "phonetics": {
+        "uk": "/bɪˈkʌm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "变成，变得"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w011",
+      "word": "touch",
+      "sortOrder": 11,
+      "phonetics": {
+        "uk": "/tʌtʃ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "感动，触动，打动"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w012",
+      "word": "sunless",
+      "sortOrder": 12,
+      "phonetics": {
+        "uk": "/ˈsʌnləs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "无阳（日）光的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w013",
+      "word": "reason",
+      "sortOrder": 13,
+      "phonetics": {
+        "uk": "/ˈriːzən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "原因，理由"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w014",
+      "word": "everything",
+      "sortOrder": 14,
+      "phonetics": {
+        "uk": "/ˈevriθɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "每件事物；所有事物"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w015",
+      "word": "rich",
+      "sortOrder": 15,
+      "phonetics": {
+        "uk": "/rɪtʃ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "有钱的，富有的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w016",
+      "word": "chess",
+      "sortOrder": 16,
+      "phonetics": {
+        "uk": "/tʃes/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "国际象棋"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w017",
+      "word": "bath",
+      "sortOrder": 17,
+      "phonetics": {
+        "uk": "/bɑːθ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "给……洗澡"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w018",
+      "word": "basket",
+      "sortOrder": 18,
+      "phonetics": {
+        "uk": "/ˈbɑːskɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "篮子；篓子；筐子"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w019",
+      "word": "princess",
+      "sortOrder": 19,
+      "phonetics": {
+        "uk": "/prɪnˈses/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "公主"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w020",
+      "word": "example",
+      "sortOrder": 20,
+      "phonetics": {
+        "uk": "/ɪɡˈzɑːmpəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "例子"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w021",
+      "word": "experience",
+      "sortOrder": 21,
+      "phonetics": {
+        "uk": "/ɪkˈspɪəriəns/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "经验；经历"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w022",
+      "word": "believe",
+      "sortOrder": 22,
+      "phonetics": {
+        "uk": "/bɪˈliːv/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "认为"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w023",
+      "word": "survey",
+      "sortOrder": 23,
+      "phonetics": {
+        "uk": "/ˈsɜːveɪ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "调查"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w024",
+      "word": "instruction",
+      "sortOrder": 24,
+      "phonetics": {
+        "uk": "/ɪnˈstrʌkʃən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "命令，指示"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w025",
+      "word": "empty",
+      "sortOrder": 25,
+      "phonetics": {
+        "uk": "/ˈempti/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "空的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w026",
+      "word": "happen",
+      "sortOrder": 26,
+      "phonetics": {
+        "uk": "/ˈhæpən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "发生"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w027",
+      "word": "presentation",
+      "sortOrder": 27,
+      "phonetics": {
+        "uk": "/ˌprezənˈteɪʃən/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "报告"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w028",
+      "word": "hat",
+      "sortOrder": 28,
+      "phonetics": {
+        "uk": "/hæt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "帽子"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w029",
+      "word": "blow",
+      "sortOrder": 29,
+      "phonetics": {
+        "uk": "/bləʊ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "吹动；刮动"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w030",
+      "word": "wave",
+      "sortOrder": 30,
+      "phonetics": {
+        "uk": "/weɪv/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "挥动，摆动（某物）；（某物）上下起伏，左右摇晃"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w031",
+      "word": "voice",
+      "sortOrder": 31,
+      "phonetics": {
+        "uk": "/vɔɪs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "说话声，嗓音；发声能力"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w032",
+      "word": "himself",
+      "sortOrder": 32,
+      "phonetics": {
+        "uk": "/hɪmˈself/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "他自己"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w033",
+      "word": "shame",
+      "sortOrder": 33,
+      "phonetics": {
+        "uk": "/ʃeɪm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "羞愧，羞耻，惭愧"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w034",
+      "word": "finally",
+      "sortOrder": 34,
+      "phonetics": {
+        "uk": "/ˈfaɪnəl-i/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "最后，终于"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w035",
+      "word": "barber",
+      "sortOrder": 35,
+      "phonetics": {
+        "uk": "/ˈbɑːbə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "男理发师"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w036",
+      "word": "fall",
+      "sortOrder": 36,
+      "phonetics": {
+        "uk": "/fɔːl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "落下，降落，跌落"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w037",
+      "word": "shoulder",
+      "sortOrder": 37,
+      "phonetics": {
+        "uk": "/ˈʃəʊldə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "肩膀"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w038",
+      "word": "customer",
+      "sortOrder": 38,
+      "phonetics": {
+        "uk": "/ˈkʌstəmə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "顾客，客户"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w039",
+      "word": "surprised",
+      "sortOrder": 39,
+      "phonetics": {
+        "uk": "/səˈpraɪzd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "吃惊的，惊奇的，惊讶的，诧异的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w040",
+      "word": "scissors",
+      "sortOrder": 40,
+      "phonetics": {
+        "uk": "/ˈsɪzəz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "剪刀"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w041",
+      "word": "office",
+      "sortOrder": 41,
+      "phonetics": {
+        "uk": "/ˈɒfɪs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "办公楼，办事处，公司"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w042",
+      "word": "post office",
+      "sortOrder": 42,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "邮政局"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "1.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w043",
+      "word": "receive",
+      "sortOrder": 43,
+      "phonetics": {
+        "uk": "/rɪˈsiːv/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "得到，收到"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w044",
+      "word": "cancer",
+      "sortOrder": 44,
+      "phonetics": {
+        "uk": "/ˈkænsə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "癌（症）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w045",
+      "word": "wig",
+      "sortOrder": 45,
+      "phonetics": {
+        "uk": "/wɪɡ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "假发"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u01-w046",
+      "word": "smart",
+      "sortOrder": 46,
+      "phonetics": {
+        "uk": "/smɑːt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "聪颖的，机灵的；明智的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "2.jpg"
+      }
+    }
+  ]
+}

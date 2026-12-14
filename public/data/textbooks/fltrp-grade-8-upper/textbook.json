@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "textbook": {
+    "id": "fltrp-grade-8-upper",
+    "publisher": "外语教学与研究出版社",
+    "title": "外研社英语八年级上册",
+    "grade": "八年级",
+    "term": "上册",
+    "edition": "待确认",
+    "isDemo": false
+  },
+  "units": [
+    {
+      "id": "fltrp-g8a-u01",
+      "title": "Unit 1",
+      "description": "",
+      "wordFile": "unit-01.json",
+      "sortOrder": 1
+    },
+    {
+      "id": "fltrp-g8a-u02",
+      "title": "Unit 2",
+      "description": "",
+      "wordFile": "unit-02.json",
+      "sortOrder": 2
+    },
+    {
+      "id": "fltrp-g8a-u03",
+      "title": "Unit 3",
+      "description": "",
+      "wordFile": "unit-03.json",
+      "sortOrder": 3
+    },
+    {
+      "id": "fltrp-g8a-u04",
+      "title": "Unit 4",
+      "description": "",
+      "wordFile": "unit-04.json",
+      "sortOrder": 4
+    },
+    {
+      "id": "fltrp-g8a-u05",
+      "title": "Unit 5",
+      "description": "",
+      "wordFile": "unit-05.json",
+      "sortOrder": 5
+    },
+    {
+      "id": "fltrp-g8a-u06",
+      "title": "Unit 6",
+      "description": "",
+      "wordFile": "unit-06.json",
+      "sortOrder": 6
+    }
+  ]
+}

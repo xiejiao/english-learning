@@ -1,0 +1,941 @@
+{
+  "schemaVersion": 1,
+  "unitId": "fltrp-g7b-u04",
+  "words": [
+    {
+      "id": "fltrp-g7b-u04-w001",
+      "word": "dull",
+      "sortOrder": 1,
+      "phonetics": {
+        "uk": "/dʌl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "愚笨的，迟钝的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w002",
+      "word": "imagine",
+      "sortOrder": 2,
+      "phonetics": {
+        "uk": "/ɪˈmædʒɪn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "想象"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w003",
+      "word": "alone",
+      "sortOrder": 3,
+      "phonetics": {
+        "uk": "/əˈləʊn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adv.",
+          "zh": "单独，独自"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w004",
+      "word": "might",
+      "sortOrder": 4,
+      "phonetics": {
+        "uk": "/maɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "也许，可能，大概"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w005",
+      "word": "tool",
+      "sortOrder": 5,
+      "phonetics": {
+        "uk": "/tuːl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "工具"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w006",
+      "word": "list",
+      "sortOrder": 6,
+      "phonetics": {
+        "uk": "/lɪst/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "名单，清单，目录"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w007",
+      "word": "choose",
+      "sortOrder": 7,
+      "phonetics": {
+        "uk": "/tʃuːz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "挑选，选择"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w008",
+      "word": "novel",
+      "sortOrder": 8,
+      "phonetics": {
+        "uk": "/ˈnɒvəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "（长篇）小说"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w009",
+      "word": "magazine",
+      "sortOrder": 9,
+      "phonetics": {
+        "uk": "/ˌmæɡəˈziːn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "杂志，期刊"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w010",
+      "word": "solar",
+      "sortOrder": 10,
+      "phonetics": {
+        "uk": "/ˈsəʊlə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "利用太阳能的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w011",
+      "word": "media",
+      "sortOrder": 11,
+      "phonetics": {
+        "uk": "/ˈmiːdiə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "媒体；传媒"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w012",
+      "word": "bored",
+      "sortOrder": 12,
+      "phonetics": {
+        "uk": "/bɔːd/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "厌烦的，不感兴趣的；烦闷的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w013",
+      "word": "feeling",
+      "sortOrder": 13,
+      "phonetics": {
+        "uk": "/ˈfiːlɪŋ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "感觉"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w014",
+      "word": "lift",
+      "sortOrder": 14,
+      "phonetics": {
+        "uk": "/lɪft/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "使（情况）改善；使（某人）更快乐"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w015",
+      "word": "lift sb’s spirits",
+      "sortOrder": 15,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "使某人开心起来"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w016",
+      "word": "funny",
+      "sortOrder": 16,
+      "phonetics": {
+        "uk": "/ˈfʌni/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "使人发笑的，有趣的；滑稽的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w017",
+      "word": "moment",
+      "sortOrder": 17,
+      "phonetics": {
+        "uk": "/ˈməʊmənt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "某一时刻"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w018",
+      "word": "youthful",
+      "sortOrder": 18,
+      "phonetics": {
+        "uk": "/ˈjuːθfəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "年轻的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w019",
+      "word": "invite",
+      "sortOrder": 19,
+      "phonetics": {
+        "uk": "/ɪnˈvaɪt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "邀请"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w020",
+      "word": "number",
+      "sortOrder": 20,
+      "phonetics": {
+        "uk": "/ˈnʌmbə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "数目；数量"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "4.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w021",
+      "word": "a number of",
+      "sortOrder": 21,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "一些"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w022",
+      "word": "able",
+      "sortOrder": 22,
+      "phonetics": {
+        "uk": "/ˈeɪbəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "有能力做……的，会做……的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w023",
+      "word": "daily",
+      "sortOrder": 23,
+      "phonetics": {
+        "uk": "/ˈdeɪli/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "每日的，每天的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w024",
+      "word": "daily life",
+      "sortOrder": 24,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "日常生活"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w025",
+      "word": "housework",
+      "sortOrder": 25,
+      "phonetics": {
+        "uk": "/ˈhaʊswɜːk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "家务（劳动）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w026",
+      "word": "unforgettable",
+      "sortOrder": 26,
+      "phonetics": {
+        "uk": "/ˌʌnfəˈɡetəbəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "难以忘怀的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w027",
+      "word": "insect",
+      "sortOrder": 27,
+      "phonetics": {
+        "uk": "/ˈɪnsekt/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "昆虫"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w028",
+      "word": "large",
+      "sortOrder": 28,
+      "phonetics": {
+        "uk": "/lɑːdʒ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "巨大的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w029",
+      "word": "mosquito",
+      "sortOrder": 29,
+      "phonetics": {
+        "uk": "/məˈskiːtəʊ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "蚊子"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w030",
+      "word": "set",
+      "sortOrder": 30,
+      "phonetics": {
+        "uk": "/set/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "确立"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w031",
+      "word": "interest",
+      "sortOrder": 31,
+      "phonetics": {
+        "uk": "/ˈɪntrɪst/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "兴趣"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w032",
+      "word": "butterfly",
+      "sortOrder": 32,
+      "phonetics": {
+        "uk": "/ˈbʌtəflaɪ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "蝴蝶"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w033",
+      "word": "prince",
+      "sortOrder": 33,
+      "phonetics": {
+        "uk": "/prɪns/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "王子"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w034",
+      "word": "monster",
+      "sortOrder": 34,
+      "phonetics": {
+        "uk": "/ˈmɒnstə/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "妖怪；怪兽，怪物"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w035",
+      "word": "notice",
+      "sortOrder": 35,
+      "phonetics": {
+        "uk": "/ˈnəʊtɪs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "看到；听到；感觉到；注意到"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w036",
+      "word": "form",
+      "sortOrder": 36,
+      "phonetics": {
+        "uk": "/fɔːm/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "形式，方式"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w037",
+      "word": "social",
+      "sortOrder": 37,
+      "phonetics": {
+        "uk": "/ˈsəʊʃəl/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "社交的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w038",
+      "word": "screen",
+      "sortOrder": 38,
+      "phonetics": {
+        "uk": "/skriːn/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "屏幕"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w039",
+      "word": "couch",
+      "sortOrder": 39,
+      "phonetics": {
+        "uk": "/kaʊtʃ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "长沙发"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w040",
+      "word": "couch potato",
+      "sortOrder": 40,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "老泡在电视机前的人"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w041",
+      "word": "sore",
+      "sortOrder": 41,
+      "phonetics": {
+        "uk": "/sɔː/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "疼痛的；酸痛的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w042",
+      "word": "neck",
+      "sortOrder": 42,
+      "phonetics": {
+        "uk": "/nek/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "颈，脖子"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w043",
+      "word": "deaf",
+      "sortOrder": 43,
+      "phonetics": {
+        "uk": "/def/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "耳聋的，失聪的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w044",
+      "word": "be deaf to sth",
+      "sortOrder": 44,
+      "kind": "expression",
+      "meanings": [
+        {
+          "zh": "不愿听某事，不肯听取某事"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w045",
+      "word": "balanced",
+      "sortOrder": 45,
+      "phonetics": {
+        "uk": "/ˈbælənst/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "均衡的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w046",
+      "word": "jog",
+      "sortOrder": 46,
+      "phonetics": {
+        "uk": "/dʒɒɡ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "慢跑"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w047",
+      "word": "fresh",
+      "sortOrder": 47,
+      "phonetics": {
+        "uk": "/freʃ/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "adj.",
+          "zh": "新鲜的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w048",
+      "word": "tennis",
+      "sortOrder": 48,
+      "phonetics": {
+        "uk": "/ˈtenɪs/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "n.",
+          "zh": "网球（运动）"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w049",
+      "word": "hike",
+      "sortOrder": 49,
+      "phonetics": {
+        "uk": "/haɪk/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "v.",
+          "zh": "（在……）徒步旅行，远足"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    },
+    {
+      "id": "fltrp-g7b-u04-w050",
+      "word": "ours",
+      "sortOrder": 50,
+      "phonetics": {
+        "uk": "/aʊəz/"
+      },
+      "meanings": [
+        {
+          "partOfSpeech": "pron.",
+          "zh": "（属于）我们的"
+        }
+      ],
+      "source": {
+        "type": "textbook-photo",
+        "reviewStatus": "transcribed",
+        "photo": "5.jpg"
+      }
+    }
+  ]
+}
