@@ -3,6 +3,7 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/en/',
   plugins: [vue()],
   server: {
     host: '127.0.0.1',
