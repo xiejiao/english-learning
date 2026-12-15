@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import ActionLink from '../../shared/components/ActionLink.vue'
 import { computed, nextTick, ref, shallowRef, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { withPartOfSpeech } from '../../services/textbook/part-of-speech'
@@ -11,6 +12,8 @@ const route = useRoute()
 const sheet = shallowRef<{ bookId: string; bookTitle: string; unit: Unit }>()
 const error = ref('')
 const loading = ref(true)
+const printing = ref(false)
+const printError = ref('')
 const retry = ref(0)
 const questions = computed(() => sheet.value?.unit.words.map(({ id, meanings }) => ({
   id,
@@ -63,6 +66,7 @@ watch([() => route.params.unitId, () => route.query.book, retry], async ([unitId
   sheet.value = undefined
   loading.value = true
   error.value = ''
+  printError.value = ''
 
   try {
     const index = await directory.load()
@@ -88,23 +92,35 @@ watch([() => route.params.unitId, () => route.query.book, retry], async ([unitId
 }, { immediate: true })
 
 async function printSheet() {
-  await document.fonts.ready
-  paginate()
-  await nextTick()
-  if (pages.value.length) window.print()
+  if (printing.value || !pages.value.length) return
+  const currentSheet = sheet.value
+  printing.value = true
+  printError.value = ''
+  try {
+    await document.fonts.ready
+    if (!ruler.value || sheet.value !== currentSheet) return
+    paginate()
+    await nextTick()
+    if (ruler.value && sheet.value === currentSheet && pages.value.length) window.print()
+  } catch {
+    printError.value = '暂时无法打开打印预览，请重试。'
+  } finally {
+    printing.value = false
+  }
 }
 </script>
 
 <template>
   <div class="dictation-view">
     <div class="dictation-toolbar">
-      <RouterLink class="button secondary" :to="backRoute">
+      <ActionLink class="button secondary" :to="backRoute">
         <AppIcon name="back" :size="17" /> {{ sheet ? '返回单元词表' : '返回教材词表' }}
-      </RouterLink>
-      <button class="button primary" type="button" :disabled="!pages.length" @click="printSheet">
-        打印默写卷
+      </ActionLink>
+      <button class="button primary" type="button" :disabled="printing || !pages.length" :aria-busy="printing || undefined" @click="printSheet">
+        {{ printing ? '正在准备打印…' : '打印默写卷' }}
       </button>
     </div>
+    <p v-if="printError" class="card state dictation-message" role="alert">{{ printError }}</p>
     <p v-if="loading" class="card state dictation-message" role="status">正在生成默写卷…</p>
     <div v-else-if="error" class="card state dictation-message" role="alert">
       <p>{{ error }}</p>

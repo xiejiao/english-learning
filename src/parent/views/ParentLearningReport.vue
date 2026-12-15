@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import ActionLink from '../../shared/components/ActionLink.vue'
 import { computed, ref, shallowRef, watch } from 'vue'
 import { questionLabels } from '../../services/assessment/questions'
 import { buildLearningReport, reportDimensions, reportSourceLabels, summarizeReport } from '../../services/learning/report'
@@ -58,7 +59,9 @@ function accuracy(value?: number) {
   <header class="page-heading">
     <div class="metric-row">
       <h1>学习报告</h1>
-      <button v-if="family.managedStudent" class="button secondary" type="button" :disabled="loading" @click="refresh++">刷新报告</button>
+      <button v-if="family.managedStudent" class="button secondary" type="button" :disabled="loading" :aria-busy="loading || undefined" @click="refresh++">
+        {{ loading ? '正在读取…' : '刷新报告' }}
+      </button>
     </div>
     <p v-if="family.managedStudent">{{ family.managedStudent.name }}<span v-if="report"> · 截至 {{ reportTime.format(report.now) }}</span></p>
   </header>
@@ -178,10 +181,10 @@ function accuracy(value?: number) {
                 <p v-else class="muted">暂无释义。</p>
                 <p v-if="row.mismatch">该维度自评为「记得」后，至少两天首次作答答错。</p>
                 <p v-if="row.dueAt !== undefined">到期日 {{ fullDate.format(row.dueAt) }}</p>
-                <RouterLink v-if="row.word.bookTitle" class="button secondary"
-                  :to="{ name: 'parent-vocabulary-unit', params: { unitId: row.word.unitId }, query: { book: row.word.textbookId, word: row.word.wordId } }">打开教材词条</RouterLink>
-                <RouterLink v-else-if="row.word.personalQuery" class="button secondary"
-                  :to="{ name: 'parent-personal-vocabulary', query: { word: row.word.personalQuery } }">打开生词详情</RouterLink>
+                <ActionLink v-if="row.word.bookTitle" class="button secondary"
+                  :to="{ name: 'parent-vocabulary-unit', params: { unitId: row.word.unitId }, query: { book: row.word.textbookId, word: row.word.wordId } }">打开教材词条</ActionLink>
+                <ActionLink v-else-if="row.word.personalQuery" class="button secondary"
+                  :to="{ name: 'parent-personal-vocabulary', query: { word: row.word.personalQuery } }">打开生词详情</ActionLink>
               </div>
             </details>
           </li>
@@ -200,7 +203,7 @@ function accuracy(value?: number) {
               <thead><tr><th scope="col">单元</th><th scope="col">已开始学习</th><th scope="col">词义掌握</th><th scope="col">拼写掌握</th><th scope="col">两项均掌握</th></tr></thead>
               <tbody>
                 <tr v-for="unit in book.units.filter(({ key }) => !unitKey || key === unitKey)" :key="unit.key">
-                  <th scope="row"><RouterLink :to="{ name: 'parent-vocabulary-unit', params: { unitId: unit.id }, query: { book: book.id } }">{{ unit.title }}</RouterLink></th>
+                  <th scope="row"><ActionLink :to="{ name: 'parent-vocabulary-unit', params: { unitId: unit.id }, query: { book: book.id } }">{{ unit.title }}</ActionLink></th>
                   <td>{{ unit.total ? `${unit.started} / ${unit.total}` : '暂无词条' }}</td><td>{{ unit.meaning }}</td><td>{{ unit.spelling }}</td><td>{{ unit.both }}</td>
                 </tr>
               </tbody>

@@ -93,7 +93,7 @@ async function start() {
         : '这个范围暂无可以用于出题的词条。'
       return
     }
-    await router.push({ name: 'student-practice', params: { sessionId: session.id } })
+    await router.push({ name: 'student-practice', params: { sessionId: session.id } }).catch(() => {})
   } catch {
     startError.value = '练习创建失败，请检查浏览器的本地存储后重试。'
   } finally {
@@ -133,7 +133,7 @@ async function start() {
             <label for="practice-count">练习题量（1–{{ available }}）</label>
             <input id="practice-count" ref="countInput" v-model.number="count" type="number" inputmode="numeric" min="1" :max="available" step="1" required />
             <div class="actions">
-              <button class="button primary" type="submit" :disabled="starting || !canStart">
+              <button class="button primary" type="submit" :disabled="starting || !canStart" :aria-busy="starting || undefined">
                 {{ starting ? '正在准备题目…' : unfinished ? '开始新一轮' : '开始练习' }}
               </button>
             </div>

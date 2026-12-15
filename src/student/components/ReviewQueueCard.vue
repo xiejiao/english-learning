@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
+import ActionLink from '../../shared/components/ActionLink.vue'
 import AppIcon from '../../shared/components/AppIcon.vue'
 import { reviewSettings } from '../../services/review/review-scheduler'
 import { useReviewStore } from '../../stores/review'
@@ -22,7 +23,7 @@ async function start() {
   error.value = ''
   try {
     const session = await review.start()
-    if (session) await router.push({ name: 'student-review-session', params: { sessionId: session.id } })
+    if (session) await router.push({ name: 'student-review-session', params: { sessionId: session.id } }).catch(() => {})
     else await review.refresh()
   } catch {
     error.value = '复习无法开始，请重试。'
@@ -78,10 +79,11 @@ async function start() {
         </details>
       </template>
       <div class="actions">
-        <RouterLink v-if="!props.detailed" class="button game-button" :to="{ name: 'student-review' }">
+        <ActionLink v-if="!props.detailed" class="button game-button" :to="{ name: 'student-review' }">
           {{ review.overview.activeId ? '继续复习' : '查看今日复习' }}
-        </RouterLink>
-        <button v-else-if="review.overview.activeId || review.overview.ready" class="button primary" type="button" :disabled="starting" @click="start">
+        </ActionLink>
+        <button v-else-if="review.overview.activeId || review.overview.ready" class="button primary" type="button"
+          :disabled="starting" :aria-busy="starting || undefined" @click="start">
           {{ starting ? '正在准备…' : review.overview.activeId ? '继续复习' : '开始复习' }}
         </button>
         <RouterLink v-else class="button secondary" :to="{ name: 'student-learn', params: { unitId: '' } }">学习新词</RouterLink>

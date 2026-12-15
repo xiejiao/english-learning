@@ -141,7 +141,11 @@ async function next() {
           <label for="review-spelling">英文拼写</label>
           <input id="review-spelling" ref="spellingInput" v-model="spelling" lang="en" autocomplete="off" autocapitalize="off"
             autocorrect="off" :spellcheck="false" :readonly="busy" />
-          <div class="actions"><button class="button primary" type="submit" :disabled="busy || !spelling.trim()">提交拼写</button></div>
+          <div class="actions">
+            <button class="button primary" type="submit" :disabled="busy || !spelling.trim()" :aria-busy="busy || undefined">
+              {{ busy ? '正在保存…' : '提交拼写' }}
+            </button>
+          </div>
         </form>
       </template>
       <StudyFeedback v-if="feedback" :key="feedback.id"

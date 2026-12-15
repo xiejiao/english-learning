@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import ActionLink from '../../shared/components/ActionLink.vue'
 import { computed, nextTick, ref } from 'vue'
 import MemberAvatar from '../../shared/components/MemberAvatar.vue'
 import { useFamilyStore } from '../../stores/family'
@@ -64,7 +65,7 @@ async function save() {
             <small v-if="student.id === family.managedStudent?.id" class="muted">当前查看</small>
           </div>
           <div class="actions">
-            <RouterLink class="button secondary" :to="{ name: 'parent-home' }" @click="family.selectManagedStudent(student.id)">学习概况</RouterLink>
+            <ActionLink class="button secondary" :to="{ name: 'parent-home' }" @activate="family.selectManagedStudent(student.id)">学习概况</ActionLink>
             <button class="button secondary" type="button" :disabled="busy" @click="edit(student)">编辑资料</button>
           </div>
         </li>
@@ -81,7 +82,7 @@ async function save() {
         <option value="blue">蓝色</option><option value="violet">紫色</option><option value="green">绿色</option>
       </select>
       <div class="actions">
-        <button type="submit" class="button primary" :disabled="busy || !name.trim()">{{ busy ? '保存中…' : '保存' }}</button>
+        <button type="submit" class="button primary" :disabled="busy || !name.trim()" :aria-busy="busy || undefined">{{ busy ? '保存中…' : '保存' }}</button>
         <button type="button" class="button secondary" :disabled="busy" @click="editingId = undefined">取消</button>
       </div>
       <p v-if="error" class="assessment-error" role="alert">{{ error }}</p>

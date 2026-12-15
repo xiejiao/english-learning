@@ -1,21 +1,17 @@
 <script setup lang="ts">
+import ActionLink from '../shared/components/ActionLink.vue'
 import AppBrand from '../shared/components/AppBrand.vue'
 import AppIcon from '../shared/components/AppIcon.vue'
 import { useFamilyStore } from '../stores/family'
 
 const family = useFamilyStore()
-const inApp = navigator.userAgent.includes(' EnglishLearningApp/1')
 </script>
 
 <template>
   <div class="parent-shell" :class="{ 'is-dictation-print': $route.name === 'parent-vocabulary-dictation' }">
     <header class="site-header">
       <div class="container header-row">
-        <RouterLink class="brand-link" :to="{ name: 'parent-home' }"><AppBrand /></RouterLink>
-        <RouterLink v-if="!inApp" class="profile-link" :to="{ name: 'family' }">
-          <AppIcon name="users" />
-          学生端
-        </RouterLink>
+        <ActionLink class="brand-link" :to="{ name: 'parent-home' }"><AppBrand /></ActionLink>
       </div>
     </header>
     <div class="container parent-body">
@@ -27,31 +23,31 @@ const inApp = navigator.userAgent.includes(' EnglishLearningApp/1')
             <option v-for="student in family.students" :key="student.id" :value="student.id">{{ student.name }}</option>
           </select>
         </label>
-        <RouterLink class="parent-nav-item" :to="{ name: 'parent-home' }">
+        <ActionLink class="parent-nav-item" :to="{ name: 'parent-home' }">
           <AppIcon name="home" /> 学习概况
-        </RouterLink>
-        <RouterLink class="parent-nav-item" :to="{ name: 'parent-learning-report' }">
+        </ActionLink>
+        <ActionLink class="parent-nav-item" :to="{ name: 'parent-learning-report' }">
           <AppIcon name="layers" /> 学习报告
-        </RouterLink>
-        <RouterLink class="parent-nav-item" :to="{ name: 'parent-students' }">
+        </ActionLink>
+        <ActionLink class="parent-nav-item" :to="{ name: 'parent-students' }">
           <AppIcon name="users" /> 学生管理
-        </RouterLink>
-        <RouterLink class="parent-nav-item" :to="{ name: 'parent-goals' }">
+        </ActionLink>
+        <ActionLink class="parent-nav-item" :to="{ name: 'parent-goals' }">
           <AppIcon name="target" /> 学习目标与计划
-        </RouterLink>
-        <RouterLink
+        </ActionLink>
+        <ActionLink
           class="parent-nav-item"
           :class="{ 'is-section-active': $route.name === 'parent-vocabulary-unit' || $route.name === 'parent-vocabulary-dictation' || $route.name === 'parent-vocabulary-maintenance' }"
           :to="{ name: 'parent-vocabulary' }"
         >
           <AppIcon name="book" /> 教材词表
-        </RouterLink>
-        <RouterLink class="parent-nav-item" :to="{ name: 'parent-personal-vocabulary' }">
+        </ActionLink>
+        <ActionLink class="parent-nav-item" :to="{ name: 'parent-personal-vocabulary' }">
           <AppIcon name="book" /> 学生生词本
-        </RouterLink>
-        <RouterLink class="parent-nav-item" :to="{ name: 'parent-backup' }">
+        </ActionLink>
+        <ActionLink class="parent-nav-item" :to="{ name: 'parent-backup' }">
           <AppIcon name="layers" /> 备份与恢复
-        </RouterLink>
+        </ActionLink>
       </nav>
       <main class="parent-main"><RouterView /></main>
     </div>

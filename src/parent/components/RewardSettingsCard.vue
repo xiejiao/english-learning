@@ -71,7 +71,7 @@ async function save() {
       <label>每日计入奖励的复习卡片上限 <input v-model.number="draft.dailyReviewGoal" type="number" min="1" step="1" required :disabled="saving" /></label>
       <label>复习压力阈值 <input v-model.number="draft.highPressure" type="number" min="1" step="1" required :disabled="saving" /></label>
       <p class="muted">到期卡片达到阈值时，新词目标减半，暂停自动加入个人生词。达到两倍时，暂停每日新词。</p>
-      <button class="button primary" type="submit" :disabled="saving">{{ saving ? '保存中…' : '保存设置' }}</button>
+      <button class="button primary" type="submit" :disabled="saving" :aria-busy="saving || undefined">{{ saving ? '保存中…' : '保存设置' }}</button>
     </form>
     <p v-if="feedback" role="status">{{ feedback }}</p>
     <p v-if="error" role="alert">{{ error }}</p>

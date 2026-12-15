@@ -2,6 +2,7 @@ import { createRouter, createWebHashHistory } from 'vue-router'
 import { pinia } from '../app/pinia'
 import { useFamilyStore } from '../stores/family'
 import type { Role } from '../types/family'
+import { trackNavigation } from './navigation-feedback'
 
 declare module 'vue-router' {
   interface RouteMeta {
@@ -62,6 +63,8 @@ export const router = createRouter({
     { path: '/:pathMatch(.*)*', redirect: { name: 'family' } },
   ],
 })
+
+export const navigationFeedback = trackNavigation(router)
 
 router.beforeEach(async (to) => {
   const family = useFamilyStore(pinia)

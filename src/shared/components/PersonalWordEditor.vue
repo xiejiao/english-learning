@@ -2,7 +2,7 @@
 import { onMounted, ref } from 'vue'
 import { PERSONAL_SCOPE, sourceLabels, type PersonalEntry, type PersonalSource, type PersonalWordDetails } from '../../types/personal-vocabulary'
 
-const props = defineProps<{ entry?: PersonalEntry; busy: boolean }>()
+const props = defineProps<{ entry?: PersonalEntry; busy: boolean; saving?: boolean }>()
 const emit = defineEmits<{
   add: [word: string, source: PersonalSource]
   save: [details: PersonalWordDetails, sources: PersonalSource[]]
@@ -86,7 +86,9 @@ function submit() {
       </fieldset>
     </template>
     <div class="actions">
-      <button class="button primary" type="submit" :disabled="busy">{{ entry ? '保存修改' : '添加到生词本' }}</button>
+      <button class="button primary" type="submit" :disabled="busy" :aria-busy="saving || undefined">
+        {{ saving ? '正在保存…' : entry ? '保存修改' : '添加到生词本' }}
+      </button>
       <button class="button secondary" type="button" :disabled="busy" @click="emit('cancel')">取消</button>
     </div>
   </form>

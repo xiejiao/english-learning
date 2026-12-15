@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, nextTick, ref } from 'vue'
+import ActionLink from '../../shared/components/ActionLink.vue'
 import AppIcon from '../../shared/components/AppIcon.vue'
 import { isDailyWordGoal } from '../../services/learning/new-words'
 import { studyMinutes } from '../../services/rewards/config'
@@ -74,14 +75,14 @@ defineExpose({ focusHeading })
     </header>
     <div class="quest-paper">
       <div class="actions quest-actions">
-        <RouterLink v-if="reviewFirst || canLearn" class="button game-button primary"
+        <ActionLink v-if="reviewFirst || canLearn" class="button game-button primary"
           :to="reviewFirst ? { name: 'student-review' } : { name: 'student-learn', params: { unitId: '' } }">
           <AppIcon name="player" :size="16" />
           {{ reviewFirst ? '开始今日复习' : learning.activeSession ? '继续学习' : '开始今日学习' }}
-        </RouterLink>
-        <RouterLink class="button game-button" :to="{ name: 'student-assessment', params: { unitId: '' }, query: { scope: 'today' } }">
+        </ActionLink>
+        <ActionLink class="button game-button" :to="{ name: 'student-assessment', params: { unitId: '' }, query: { scope: 'today' } }">
           练习今日新词
-        </RouterLink>
+        </ActionLink>
       </div>
 
       <ul v-if="objectives.length" class="quest-objectives">

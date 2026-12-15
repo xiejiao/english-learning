@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import ActionLink from '../../shared/components/ActionLink.vue'
 import { onMounted, ref, shallowRef, watch } from 'vue'
 import { ElCard } from 'element-plus'
 import 'element-plus/es/components/card/style/css'
@@ -71,7 +72,7 @@ onMounted(loadDirectory)
         </div>
         <p v-else-if="family.managedStudent && !summary" class="muted" role="status">正在读取学习概况…</p>
         <template v-else-if="summary">
-          <RouterLink class="summary-book" :to="{ name: 'parent-vocabulary', query: { book: summary.textbook.id } }">{{ summary.textbook.title }}</RouterLink>
+          <ActionLink class="summary-book" :to="{ name: 'parent-vocabulary', query: { book: summary.textbook.id } }">{{ summary.textbook.title }}</ActionLink>
           <p v-if="summary.currentUnit" class="muted">当前单元 {{ summary.currentUnit }}</p>
           <dl class="stat-grid">
             <div><dt>本册已学习</dt><dd>{{ summary.started }} / {{ summary.total }}</dd></div>
@@ -79,10 +80,10 @@ onMounted(loadDirectory)
           </dl>
         </template>
         <div class="actions">
-          <RouterLink v-if="family.managedStudent" class="button primary" :to="{ name: 'parent-learning-report' }">查看学习报告</RouterLink>
-          <RouterLink class="button secondary" :to="{ name: 'parent-students' }">学生管理</RouterLink>
-          <RouterLink class="button secondary" :to="{ name: 'parent-goals' }">学习目标与计划</RouterLink>
-          <RouterLink v-if="family.managedStudent" class="button secondary" :to="{ name: 'parent-personal-vocabulary' }">查看生词本</RouterLink>
+          <ActionLink v-if="family.managedStudent" class="button primary" :to="{ name: 'parent-learning-report' }">查看学习报告</ActionLink>
+          <ActionLink class="button secondary" :to="{ name: 'parent-students' }">学生管理</ActionLink>
+          <ActionLink class="button secondary" :to="{ name: 'parent-goals' }">学习目标与计划</ActionLink>
+          <ActionLink v-if="family.managedStudent" class="button secondary" :to="{ name: 'parent-personal-vocabulary' }">查看生词本</ActionLink>
         </div>
       </div>
     </ElCard>
@@ -94,10 +95,10 @@ onMounted(loadDirectory)
       </div>
       <p v-else-if="!directory.directory" role="status">正在读取教材目录…</p>
       <div v-else class="parent-textbook">
-        <RouterLink v-for="book in directory.directory.textbooks" :key="book.id" class="button secondary"
+        <ActionLink v-for="book in directory.directory.textbooks" :key="book.id" class="button secondary"
           :to="{ name: 'parent-vocabulary', query: { book: book.id } }">
           {{ book.title }}
-        </RouterLink>
+        </ActionLink>
       </div>
     </ElCard>
   </div>

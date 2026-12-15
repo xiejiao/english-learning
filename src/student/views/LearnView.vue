@@ -55,6 +55,7 @@ const spellingRevealed = ref(false)
 const spellingChecked = ref(false)
 const spellingInput = ref<HTMLInputElement>()
 const busy = ref(false)
+const pendingAction = ref<'start' | 'finish'>()
 const startedHere = ref(false)
 const actionError = ref('')
 const audioError = ref('')
@@ -158,9 +159,10 @@ async function toggleEnglish() {
   spellingInput.value?.focus()
 }
 
-async function save(action: () => Promise<StudySession | undefined>) {
+async function save(action: () => Promise<StudySession | undefined>, kind?: 'start' | 'finish') {
   if (busy.value) return
   busy.value = true
+  pendingAction.value = kind
   actionError.value = ''
   const path = route.path
   const previous = session.value
@@ -173,7 +175,7 @@ async function save(action: () => Promise<StudySession | undefined>) {
     }
     savedSession.value = next
     if (next.status === 'completed') {
-      await router.replace({ name: 'student-learning-result', params: { sessionId: next.id } })
+      await router.replace({ name: 'student-learning-result', params: { sessionId: next.id } }).catch(() => {})
     } else if (previous?.id !== next.id || previous.position !== next.position) {
       await nextTick()
       if (!spellingInput.value || spellingInput.value.readOnly) wordHeading.value?.focus()
@@ -182,6 +184,7 @@ async function save(action: () => Promise<StudySession | undefined>) {
   } catch {
     actionError.value = '学习进度保存失败，请重试。'
   } finally {
+    pendingAction.value = undefined
     busy.value = false
   }
 }
@@ -191,7 +194,7 @@ function start() {
     const next = await learning.start(requestedId || undefined, personal ? 'personal' : overview ? 'overview' : 'new')
     startedHere.value = !!next && next.items.every((entry) => !hasStudyRating(entry)) && next.position === 0
     return next
-  })
+  }, 'start')
 }
 
 function move(offset: -1 | 1) {
@@ -218,7 +221,7 @@ async function rate(rating: SelfRating, autoAdvance = true) {
 function finish() {
   cancelAutoAdvance()
   const current = session.value
-  if (current && canFinish.value) void save(() => learning.finish(current.id))
+  if (current && canFinish.value) void save(() => learning.finish(current.id), 'finish')
 }
 
 function ratingText(rating?: SelfRating) {
@@ -352,8 +355,8 @@ function ratingText(rating?: SelfRating) {
           </div>
         </section>
         <div v-if="canFinish" class="learn-actions">
-          <button type="button" class="button primary" :disabled="busy" @click="finish">
-            {{ overview ? '完成浏览' : '完成本组' }}
+          <button type="button" class="button primary" :disabled="busy" :aria-busy="pendingAction === 'finish' || undefined" @click="finish">
+            {{ pendingAction === 'finish' ? '正在保存…' : overview ? '完成浏览' : '完成本组' }}
           </button>
         </div>
       </template>
@@ -388,8 +391,8 @@ function ratingText(rating?: SelfRating) {
           <p v-else-if="!requestedId && !learning.quest" role="status">正在安排今日任务…</p>
           <p v-else>{{ overview ? '本单元暂无可浏览的词条。' : requestedUnit ? '这个单元暂无新词可学。' : '今日暂无可安排的新词。' }}</p>
           <div class="actions">
-            <button v-if="canStart" class="button primary" type="button" :disabled="busy" @click="start">
-              {{ busy ? '正在保存…' : overview ? '开始整单元浏览' : '开始新一组' }}
+            <button v-if="canStart" class="button primary" type="button" :disabled="busy" :aria-busy="pendingAction === 'start' || undefined" @click="start">
+              {{ pendingAction === 'start' ? '正在准备…' : overview ? '开始整单元浏览' : '开始新一组' }}
             </button>
             <RouterLink v-if="!personal" class="button secondary" :to="{ name: 'student-units' }">选择单元</RouterLink>
             <RouterLink v-if="!personal && learning.latestCompleted" class="button secondary"

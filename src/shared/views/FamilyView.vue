@@ -15,15 +15,19 @@ const tone = ref<AvatarTone>('blue')
 const nameInput = ref<HTMLInputElement>()
 const addButton = ref<HTMLButtonElement>()
 const busy = ref(false)
+const enteringId = ref('')
 const saveError = ref('')
 
 async function enter(member: FamilyMember) {
   if (busy.value) return
   busy.value = true
+  enteringId.value = member.id
   try {
     await family.select(member)
-    await router.push({ name: 'student-home' })
+    // Route load failures are displayed by the app shell.
+    await router.push({ name: 'student-home' }).catch(() => {})
   } finally {
+    enteringId.value = ''
     busy.value = false
   }
 }
@@ -75,10 +79,11 @@ async function save() {
     </div>
 
     <div class="family-grid" aria-label="学生">
-      <button v-for="member in family.students" :key="member.id" class="card member-card" type="button" :disabled="busy" @click="enter(member)">
+      <button v-for="member in family.students" :key="member.id" class="card member-card" type="button"
+        :disabled="busy" :aria-busy="enteringId === member.id || undefined" @click="enter(member)">
         <MemberAvatar :member="member" />
         <strong>{{ member.name }}</strong>
-        <span>进入学生端</span>
+        <span>{{ enteringId === member.id ? '正在进入…' : '进入学生端' }}</span>
       </button>
       <button v-if="!showForm" ref="addButton" class="card member-card add-member" type="button" :disabled="busy" @click="openForm">
         <span class="avatar"><AppIcon name="plus" :size="26" /></span>

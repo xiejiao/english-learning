@@ -27,6 +27,7 @@ import {
   type PersonalSourceType, type PersonalWordDetails,
 } from '../../types/personal-vocabulary'
 import type { ReviewCard, ReviewDimension } from '../../types/review'
+import ActionLink from '../components/ActionLink.vue'
 import PersonalWordEditor from '../components/PersonalWordEditor.vue'
 
 const family = useFamilyStore()
@@ -47,7 +48,8 @@ const assessments = shallowRef<AssessmentSession[]>([])
 const parentBook = ref<string>()
 const preferredBook = computed(() => isParent.value ? parentBook.value : catalog.textbook?.id)
 const loadedStudent = ref('')
-const busy = ref(false)
+const pending = ref<'add' | 'save' | 'archive' | 'limit' | 'export' | 'read' | 'import'>()
+const busy = computed(() => !!pending.value)
 const loading = ref(false)
 const loadError = ref('')
 const error = ref('')
@@ -184,10 +186,10 @@ watch(searchInput, (input) => {
   if (!isParent.value || typeof route.query.word !== 'string') input.focus()
 }, { flush: 'post' })
 
-async function run(action: (userId: string) => Promise<void>, changed = true) {
+async function run(operation: NonNullable<typeof pending.value>, action: (userId: string) => Promise<void>, changed = true) {
   const userId = student.value?.id
   if (!userId || busy.value || loading.value || loadedStudent.value !== userId) return
-  busy.value = true
+  pending.value = operation
   error.value = ''
   message.value = ''
   try {
@@ -206,12 +208,12 @@ async function run(action: (userId: string) => Promise<void>, changed = true) {
         : cause instanceof Error ? cause.message : '操作失败，请重试。'
     }
   } finally {
-    busy.value = false
+    pending.value = undefined
   }
 }
 
 function add(word: string, source: PersonalSource) {
-  void run(async (userId) => {
+  void run('add', async (userId) => {
     const created = await addPersonalWord(userId, word, source, books.value, preferredBook.value)
     if (student.value?.id !== userId) return
     showAdd.value = false
@@ -240,7 +242,7 @@ watch([() => route.query.word, currentEntries], ([word, rows]) => {
 function save(details: PersonalWordDetails, sources: PersonalSource[]) {
   const key = selected.value?.entry.normalized
   if (!key) return
-  void run(async (userId) => {
+  void run('save', async (userId) => {
     await updatePersonalEntry(userId, key, details, sources)
     if (student.value?.id !== userId) return
     editing.value = false
@@ -249,7 +251,7 @@ function save(details: PersonalWordDetails, sources: PersonalSource[]) {
 }
 
 function archive(entry: PersonalEntry) {
-  void run(async (userId) => {
+  void run('archive', async (userId) => {
     await archivePersonalEntry(userId, entry.normalized, !entry.archivedAt)
     if (student.value?.id !== userId) return
     message.value = entry.archivedAt ? '已恢复到生词本。' : '已归档，可以在归档列表恢复。'
@@ -259,7 +261,7 @@ function archive(entry: PersonalEntry) {
 function saveLimit() {
   if (limit.value === '' || !isPersonalDailyLimit(limit.value)) return
   const value = limit.value
-  void run(async (userId) => {
+  void run('limit', async (userId) => {
     await savePersonalDailyLimit(userId, value)
     if (student.value?.id !== userId) return
     message.value = '已保存每日个人生词上限。'
@@ -267,7 +269,7 @@ function saveLimit() {
 }
 
 function exportWords() {
-  void run(async (userId) => {
+  void run('export', async (userId) => {
     const exportedAt = new Date().toISOString()
     const words = (await listPersonalEntries(userId)).map((record) => {
       const { userId: _, ...entry } = record
@@ -276,6 +278,7 @@ function exportWords() {
     })
     downloadJson({ format: personalFileFormat, schemaVersion: 1, exportedAt, sourceStudentId: userId, entries: words },
       `personal-vocabulary-${userId}-${exportedAt.slice(0, 10)}.json`)
+    if (student.value?.id === userId) message.value = '已发起生词本下载。'
   }, false)
 }
 
@@ -285,7 +288,7 @@ function previewFile(event: Event) {
   input.value = ''
   preview.value = undefined
   if (!file) return
-  void run(async (userId) => {
+  void run('read', async (userId) => {
     const raw = await file.text()
     if (student.value?.id !== userId) return
     preview.value = readPersonalFile(raw, books.value)
@@ -296,7 +299,7 @@ function previewFile(event: Event) {
 function confirmImport() {
   const proposed = preview.value
   if (!proposed?.entries.length || proposed.issues.length) return
-  void run(async (userId) => {
+  void run('import', async (userId) => {
     const result = await importPersonalEntries(userId, proposed.entries, strategy.value, books.value, preferredBook.value)
     if (student.value?.id !== userId) return
     preview.value = undefined
@@ -342,7 +345,7 @@ function confirmImport() {
       </section>
       <section v-if="showAdd" class="card personal-panel">
         <h2>添加生词</h2>
-        <PersonalWordEditor :busy="busy" @add="add" @cancel="showAdd = false" />
+        <PersonalWordEditor :busy="busy" :saving="pending === 'add'" @add="add" @cancel="showAdd = false" />
       </section>
       <section v-if="selected" class="card personal-panel" aria-label="生词详情">
         <header class="metric-row">
@@ -374,12 +377,12 @@ function confirmImport() {
             <p v-if="item.note">{{ item.note }}</p>
           </li>
         </ul>
-        <PersonalWordEditor v-if="editing" :key="selected.entry.normalized" :entry="selected.entry" :busy="busy"
+        <PersonalWordEditor v-if="editing" :key="selected.entry.normalized" :entry="selected.entry" :busy="busy" :saving="pending === 'save'"
           @save="save" @cancel="editing = false" />
         <div v-else class="actions">
           <button class="button secondary" type="button" :disabled="busy" @click="editing = true">编辑</button>
-          <button class="button secondary" type="button" :disabled="busy" @click="archive(selected.entry)">
-            {{ selected.entry.archivedAt ? '恢复到生词本' : '归档' }}
+          <button class="button secondary" type="button" :disabled="busy" :aria-busy="pending === 'archive' || undefined" @click="archive(selected.entry)">
+            {{ pending === 'archive' ? '正在保存…' : selected.entry.archivedAt ? '恢复到生词本' : '归档' }}
           </button>
         </div>
       </section>
@@ -414,9 +417,12 @@ function confirmImport() {
         <h2>导入与导出</h2>
         <p class="muted">个人 JSON 保存词条、资料与来源。音频仅保存地址或资源引用，可用浏览器发音。</p>
         <div class="actions">
-          <button class="button secondary" type="button" :disabled="busy" @click="exportWords">导出生词本</button>
+          <button class="button secondary" type="button" :disabled="busy" :aria-busy="pending === 'export' || undefined" @click="exportWords">
+            {{ pending === 'export' ? '正在导出…' : '导出生词本' }}
+          </button>
           <label>读取生词本 JSON <input type="file" accept=".json,application/json" :disabled="busy" @change="previewFile" /></label>
         </div>
+        <p v-if="pending === 'read'" class="muted" role="status">正在读取生词本文件…</p>
         <div v-if="preview" class="personal-panel">
           <h3>导入预览 · {{ student.name }}</h3>
           <p>总计 {{ preview.total }} · 新增 {{ preview.entries.length - duplicates }} · 重复 {{ duplicates }} · 异常 {{ preview.issues.length }}</p>
@@ -429,17 +435,21 @@ function confirmImport() {
           </label>
           <div class="actions">
             <button class="button primary" type="button" :disabled="busy || !!preview.issues.length || !preview.entries.length"
-              @click="confirmImport">确认导入到 {{ student.name }}</button>
+              :aria-busy="pending === 'import' || undefined" @click="confirmImport">
+              {{ pending === 'import' ? '正在导入…' : `确认导入到 ${student.name}` }}
+            </button>
             <button class="button secondary" type="button" :disabled="busy" @click="preview = undefined">取消导入</button>
           </div>
         </div>
       </section>
       <section class="card personal-panel">
         <h2>每日个人生词</h2>
-        <RouterLink v-if="isParent" class="button secondary" :to="{ name: 'parent-goals' }">设置每日自动加入上限</RouterLink>
+        <ActionLink v-if="isParent" class="button secondary" :to="{ name: 'parent-goals' }">设置每日自动加入上限</ActionLink>
         <form v-else class="actions" @submit.prevent="saveLimit">
           <label>每日自动加入上限 <input v-model.number="limit" type="number" min="0" step="1" required /></label>
-          <button class="button secondary" type="submit" :disabled="busy">保存</button>
+          <button class="button secondary" type="submit" :disabled="busy" :aria-busy="pending === 'limit' || undefined">
+            {{ pending === 'limit' ? '保存中…' : '保存' }}
+          </button>
         </form>
         <p class="muted">设为 0 后仍可从生词本手动开始学习。</p>
       </section>

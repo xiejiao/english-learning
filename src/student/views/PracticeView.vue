@@ -4,6 +4,7 @@ import { assessmentAnswerLabel, asWrittenTranslation, questionLabels } from '../
 import { assessmentScope, assessmentSetupRoute, assessmentTitle } from '../../services/assessment/session'
 import { createPronunciationPlayer } from '../../services/textbook/pronunciation'
 import { withPartOfSpeech } from '../../services/textbook/part-of-speech'
+import ActionLink from '../../shared/components/ActionLink.vue'
 import AppIcon from '../../shared/components/AppIcon.vue'
 import type { SkipReason } from '../../types/assessment'
 import { useAssessmentSession } from '../assessment/use-session'
@@ -24,6 +25,7 @@ const promptHeading = ref<HTMLElement>()
 const spellingInput = ref<HTMLInputElement>()
 const nextButton = ref<HTMLButtonElement>()
 const response = computed(() => session.value?.answers[index.value])
+const savingLabel = computed(() => index.value + 1 === session.value?.questions.length ? '正在交卷…' : '正在保存…')
 const canAdvance = computed(() => !!response.value && !saving.value && !session.value?.completedAt
   && !!session.value?.questions[index.value + 1])
 const question = computed(() => {
@@ -187,14 +189,15 @@ async function next() {
         <p v-if="saveError" class="assessment-error" role="alert">{{ saveError }}</p>
         <div class="actions">
           <template v-if="!response">
-            <button v-if="question.kind === 'spelling'" class="button primary" type="submit" :disabled="saving || !answer.trim()">
-              {{ saving ? '正在保存…' : '提交答案' }}
+            <button v-if="question.kind === 'spelling'" class="button primary" type="submit"
+              :disabled="saving || !answer.trim()" :aria-busy="saving || undefined">
+              {{ saving ? savingLabel : '提交答案' }}
             </button>
-            <p v-else-if="saving" class="muted" role="status">正在保存…</p>
+            <p v-else-if="saving" class="muted" role="status">{{ savingLabel }}</p>
             <button class="button secondary" type="button" :disabled="saving"
               @click="submit('', audioError ? 'audio-unavailable' : 'student-skipped')">跳过本题</button>
           </template>
-          <RouterLink v-else-if="session.completedAt" class="button primary" :to="resultRoute">查看成绩</RouterLink>
+          <ActionLink v-else-if="session.completedAt" class="button primary" :to="resultRoute">查看成绩</ActionLink>
           <button v-else ref="nextButton" type="button" class="button primary" :disabled="!canAdvance" @click="next">下一题</button>
         </div>
       </form>

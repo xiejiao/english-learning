@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import ActionLink from '../shared/components/ActionLink.vue'
+import { onBeforeUnmount, onMounted, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import AppIcon from '../shared/components/AppIcon.vue'
 import { localReviewDay } from '../services/review/review-queue'
@@ -17,7 +18,6 @@ const catalog = useTextbookStore()
 const learning = useLearningStore()
 const review = useReviewStore()
 const route = useRoute()
-const settings = ref<HTMLDetailsElement>()
 let reviewTimer: number | undefined
 const navigation = [
   { label: '家园', icon: 'home', name: 'student-home', to: { name: 'student-home' } },
@@ -29,7 +29,6 @@ watch(() => family.activeId, () => void catalog.load(), { immediate: true })
 watch([() => family.activeId, () => catalog.textbook?.id], () => void learning.load(), { immediate: true })
 watch(() => review.scope, () => void review.refresh(), { immediate: true })
 watch(() => route.fullPath, () => {
-  closeSettings()
   if (route.name === 'student-home' || route.name === 'student-review') refreshToday()
 })
 watch(() => review.overview?.nextDueAt, () => scheduleRefresh())
@@ -53,35 +52,13 @@ function syncVisiblePage() {
   if (!document.hidden) refreshToday()
 }
 
-function closeSettings() {
-  if (settings.value) settings.value.open = false
-}
-
-function closeSettingsOutside(target: EventTarget | null) {
-  if (!(target instanceof Node) || !settings.value?.contains(target)) closeSettings()
-}
-
-function onOutsidePointer(event: PointerEvent) {
-  closeSettingsOutside(event.target)
-}
-
-function onSettingsEscape(event: KeyboardEvent) {
-  if (!settings.value?.open) return
-  event.preventDefault()
-  event.stopPropagation()
-  closeSettings()
-  settings.value.querySelector('summary')?.focus()
-}
-
 onMounted(() => {
-  document.addEventListener('pointerdown', onOutsidePointer)
   document.addEventListener('visibilitychange', syncVisiblePage)
   window.addEventListener('focus', syncVisiblePage)
   scheduleRefresh()
 })
 onBeforeUnmount(() => {
   window.clearTimeout(reviewTimer)
-  document.removeEventListener('pointerdown', onOutsidePointer)
   document.removeEventListener('visibilitychange', syncVisiblePage)
   window.removeEventListener('focus', syncVisiblePage)
 })
@@ -95,17 +72,10 @@ onBeforeUnmount(() => {
           <span class="game-brand-mark" aria-hidden="true"></span>词汇课间
         </RouterLink>
         <nav class="student-nav game-nav" aria-label="学生端导航">
-          <RouterLink v-for="item in navigation" :key="item.name" :to="item.to" :class="{ 'is-active': route.name === item.name }">
+          <ActionLink v-for="item in navigation" :key="item.name" :to="item.to" :class="{ 'is-active': route.name === item.name }">
             <AppIcon :name="item.icon" /> {{ item.label }}
-          </RouterLink>
+          </ActionLink>
         </nav>
-        <details v-if="family.activeMember" ref="settings" class="student-settings"
-          @keydown.esc="onSettingsEscape" @focusout="closeSettingsOutside($event.relatedTarget)">
-          <summary class="student-settings-toggle" aria-label="设置" title="设置">
-            <AppIcon name="settings" :size="21" />
-          </summary>
-          <RouterLink class="student-settings-dropdown" :to="{ name: 'family' }" @click="closeSettings">切换成员</RouterLink>
-        </details>
       </div>
     </header>
     <main class="container student-main"><RouterView :key="`${family.activeId ?? ''}:${route.path}`" /></main>

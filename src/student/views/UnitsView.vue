@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
+import ActionLink from '../../shared/components/ActionLink.vue'
 import AppIcon from '../../shared/components/AppIcon.vue'
 import CatalogState from '../../shared/components/CatalogState.vue'
 import { useLearningStore } from '../../stores/learning'
@@ -40,15 +41,15 @@ const units = computed(() => catalog.units.map((unit) => ({
                 :value="learned" :max="unit.words.length" :aria-label="`${unit.title}学习进度`"></progress>
             </div>
             <div v-if="unit.words.length" class="unit-entry-actions">
-              <RouterLink class="button primary" :to="{ name: 'student-learn', params: { unitId: unit.id } }">
+              <ActionLink class="button primary" :to="{ name: 'student-learn', params: { unitId: unit.id } }">
                 {{ learning.activeForUnit(unit.id)?.items.some((item) => item.unitId === unit.id) ? '继续学习' : '学习本单元' }}
-              </RouterLink>
-              <RouterLink class="button secondary" :to="{ name: 'student-unit-overview', params: { unitId: unit.id } }">
+              </ActionLink>
+              <ActionLink class="button secondary" :to="{ name: 'student-unit-overview', params: { unitId: unit.id } }">
                 {{ learning.overviewForUnit(unit.id) ? '继续整单元浏览' : '整单元浏览' }}
-              </RouterLink>
-              <RouterLink class="button secondary" :to="{ name: 'student-assessment', params: { unitId: unit.id } }">
+              </ActionLink>
+              <ActionLink class="button secondary" :to="{ name: 'student-assessment', params: { unitId: unit.id } }">
                 单元自测
-              </RouterLink>
+              </ActionLink>
             </div>
             <p v-else class="muted">暂无可学习的单词。</p>
           </div>

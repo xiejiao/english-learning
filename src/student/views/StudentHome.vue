@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue'
+import ActionLink from '../../shared/components/ActionLink.vue'
 import AppIcon from '../../shared/components/AppIcon.vue'
 import CatalogState from '../../shared/components/CatalogState.vue'
 import MemberAvatar from '../../shared/components/MemberAvatar.vue'
@@ -89,7 +90,7 @@ watch([() => catalog.status, () => catalog.textbook?.id, () => family.activeId],
             <p v-else class="home-meta">暂无单元。</p>
           </template>
           <div class="actions home-tool-actions">
-            <RouterLink class="button game-button" :to="{ name: 'student-units' }">查看单元</RouterLink>
+            <ActionLink class="button game-button" :to="{ name: 'student-units' }">查看单元</ActionLink>
             <RouterLink v-if="learning.latestCompleted" class="button game-button"
               :to="{ name: 'student-learning-result', params: { sessionId: learning.latestCompleted.id } }">查看上次结果</RouterLink>
           </div>

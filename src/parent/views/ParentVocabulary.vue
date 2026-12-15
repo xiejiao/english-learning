@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import ActionLink from '../../shared/components/ActionLink.vue'
 import { computed, nextTick, onMounted, ref, shallowRef, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { ElInput } from 'element-plus'
@@ -99,8 +100,7 @@ watch([focusedWordId, unitWords], async ([id, words], _, onCleanup) => {
   if (current) document.getElementById(`catalog-word-${id}`)?.focus()
 }, { immediate: true })
 
-function selectMatchingUnit(event: MouseEvent, unitId: string) {
-  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return
+function selectMatchingUnit(unitId: string) {
   if (unitId === unit.value?.id && search.value.trim() === incomingSearch.value) search.value = ''
 }
 
@@ -133,11 +133,11 @@ function clearSearch() {
   <div v-if="directory.directory" class="card vocabulary-books">
     <TextbookPicker label="选择教材" :books="directory.directory.textbooks" :selected-id="selectedBook?.id"
       @select="selectBook" />
-    <RouterLink class="button secondary" :to="{ name: 'parent-vocabulary-maintenance', query: { book: selectedBook?.id } }">词库维护</RouterLink>
+    <ActionLink class="button secondary" :to="{ name: 'parent-vocabulary-maintenance', query: { book: selectedBook?.id } }">词库维护</ActionLink>
   </div>
-  <RouterLink v-if="isUnitView" class="back-link" :to="unitListRoute">
+  <ActionLink v-if="isUnitView" class="back-link" :to="unitListRoute">
     <AppIcon name="back" :size="17" /> 返回单元列表
-  </RouterLink>
+  </ActionLink>
   <header class="page-heading">
     <h1>{{ query ? '搜索结果' : showUnit ? unit?.title ?? '单元词表' : '教材词表' }}</h1>
     <p v-if="selectedBook">{{ selectedBook.title }}</p>
@@ -146,10 +146,10 @@ function clearSearch() {
     </p>
     <span v-if="catalog?.textbook.isDemo" class="demo-tag">演示数据</span>
     <div v-if="showUnit && status === 'ready' && unit?.words.length" class="actions unit-print-actions">
-      <RouterLink class="button primary" :to="{ name: 'parent-vocabulary-dictation', params: { unitId: unit.id },
+      <ActionLink class="button primary" :to="{ name: 'parent-vocabulary-dictation', params: { unitId: unit.id },
         query: { book: selectedBook?.id, q: incomingSearch || undefined } }">
         生成默写卷
-      </RouterLink>
+      </ActionLink>
     </div>
   </header>
 
@@ -166,11 +166,11 @@ function clearSearch() {
       <p v-else-if="!groups.length" class="card state">没有匹配的词条。可以试试输入部分拼写。</p>
       <ul v-else class="unit-links">
         <li v-for="group in groups" :key="group.id">
-          <RouterLink
+          <ActionLink
             class="card unit-link"
             :to="{ name: 'parent-vocabulary-unit', params: { unitId: group.id },
               query: { book: selectedBook?.id, q: query ? search.trim() : undefined } }"
-            @click="selectMatchingUnit($event, group.id)"
+            @activate="selectMatchingUnit(group.id)"
           >
             <AppIcon name="book" />
             <strong>{{ group.title }}</strong>
@@ -178,7 +178,7 @@ function clearSearch() {
             <span v-if="query" class="matches muted" lang="en">
               {{ group.words.slice(0, 4).map((word) => word.word).join(', ') }}{{ group.words.length > 4 ? ' …' : '' }}
             </span>
-          </RouterLink>
+          </ActionLink>
         </li>
       </ul>
     </template>
@@ -187,10 +187,10 @@ function clearSearch() {
     <section v-else class="card vocabulary-unit" :aria-label="`${unit.title} 词表`">
       <header v-if="unitQuery" class="unit-filter">
         <p>「{{ incomingSearch }}」在本单元匹配 {{ unitWords.length }} 条</p>
-        <RouterLink class="button secondary"
+        <ActionLink class="button secondary"
           :to="{ name: 'parent-vocabulary-unit', params: { unitId: unit.id }, query: { book: selectedBook?.id } }">
           查看本单元全部
-        </RouterLink>
+        </ActionLink>
       </header>
       <p v-if="!unitWords.length" class="unit-empty muted">本单元没有匹配的词条。</p>
       <ul v-else class="vocabulary-list">

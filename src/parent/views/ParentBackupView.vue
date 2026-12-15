@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import ActionLink from '../../shared/components/ActionLink.vue'
 import { computed, onMounted, ref, shallowRef } from 'vue'
 import { downloadJson } from '../../services/backup/download'
 import { currentBackupVersion, parseBackup, type BackupFile } from '../../services/backup/format'
@@ -143,7 +144,9 @@ function reload() {
       <h2>家庭备份已恢复</h2>
       <p>本机已自动保存替换前的快照。重新载入后可查看恢复的数据。</p>
       <div class="actions">
-        <button class="button secondary" type="button" :disabled="busy" @click="downloadPrevious">下载恢复前的快照</button>
+        <button class="button secondary" type="button" :disabled="busy" :aria-busy="action === 'download' || undefined" @click="downloadPrevious">
+          {{ action === 'download' ? '正在准备下载…' : '下载恢复前的快照' }}
+        </button>
         <button class="button primary" type="button" :disabled="busy" @click="reload">重新载入</button>
       </div>
     </section>
@@ -154,8 +157,12 @@ function reload() {
         <p>包含成员与设置、两项记忆维度、练习、FSRS、个人生词、任务、奖励、背包、家园和本地教材补充资料。</p>
         <p class="muted">最近发起下载 {{ lastDownload ? dateTime.format(new Date(lastDownload)) : '暂无记录' }}</p>
         <div class="actions">
-          <button class="button primary" type="button" :disabled="busy" @click="exportData">{{ action === 'export' ? '正在生成…' : '下载 JSON 备份' }}</button>
-          <button v-if="previous" class="button secondary" type="button" :disabled="busy" @click="downloadPrevious">下载上次恢复前的快照</button>
+          <button class="button primary" type="button" :disabled="busy" :aria-busy="action === 'export' || undefined" @click="exportData">
+            {{ action === 'export' ? '正在生成…' : '下载 JSON 备份' }}
+          </button>
+          <button v-if="previous" class="button secondary" type="button" :disabled="busy" :aria-busy="action === 'download' || undefined" @click="downloadPrevious">
+            {{ action === 'download' ? '正在准备下载…' : '下载上次恢复前的快照' }}
+          </button>
         </div>
       </section>
 
@@ -204,7 +211,7 @@ function reload() {
               确认用这份备份覆盖本浏览器的全部家庭数据
             </label>
             <div class="actions">
-              <button class="button primary" type="button" :disabled="busy || !canRestore" @click="restore">
+              <button class="button primary" type="button" :disabled="busy || !canRestore" :aria-busy="action === 'restore' || undefined" @click="restore">
                 {{ action === 'restore' ? '正在保存快照并恢复…' : '确认覆盖并恢复' }}
               </button>
               <button class="button secondary" type="button" :disabled="busy" @click="cancelPreview">取消</button>
@@ -217,7 +224,7 @@ function reload() {
         <h2>仅导入个人生词本</h2>
         <p>为指定学生导入生词，可选择只新增或合并来源。家庭数据和其他学生的记录照常保留。</p>
         <div class="actions">
-          <RouterLink class="button secondary" :to="{ name: 'parent-personal-vocabulary' }">前往学生生词本</RouterLink>
+          <ActionLink class="button secondary" :to="{ name: 'parent-personal-vocabulary' }">前往学生生词本</ActionLink>
         </div>
       </section>
     </template>

@@ -95,7 +95,7 @@ async function save() {
       </select>
       <p v-if="plan.goalCompleted" role="status">该学生今天已打卡，今日任务已结算。</p>
       <p v-else class="muted">仅适用于今天。保留已完成的新词、个人生词和复习安排。单元剩余新词不足时，按实际可学的数量安排。</p>
-      <button class="button primary" type="submit" :disabled="saving || plan.goalCompleted || !changed">
+      <button class="button primary" type="submit" :disabled="saving || plan.goalCompleted || !changed" :aria-busy="saving || undefined">
         {{ saving ? '保存中…' : '保存今日单元' }}
       </button>
     </form>

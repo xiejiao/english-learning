@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import ActionLink from '../../shared/components/ActionLink.vue'
 import { computed, ref, shallowRef, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { downloadJson } from '../../services/backup/download'
@@ -21,7 +22,8 @@ const updateExisting = ref(false)
 const confirmedEdition = ref(false)
 const preview = shallowRef<TextbookImportPreview>()
 const audit = shallowRef<VocabularyIssue[]>()
-const busy = ref(false)
+const action = ref<'check' | 'read' | 'import'>()
+const busy = computed(() => !!action.value)
 const loading = ref(true)
 const error = ref('')
 const feedback = ref('')
@@ -82,7 +84,7 @@ async function check() {
   const target = book.value
   const index = directory.directory
   if (!target || !index || busy.value) return
-  busy.value = true
+  action.value = 'check'
   error.value = ''
   audit.value = undefined
   try {
@@ -99,7 +101,7 @@ async function check() {
   } catch {
     error.value = '资料检查未完成，请重试。'
   } finally {
-    busy.value = false
+    action.value = undefined
   }
 }
 
@@ -127,7 +129,7 @@ async function selectFile(event: Event) {
   const file = input.files?.[0]
   input.value = ''
   if (!file || !book.value || busy.value) return
-  busy.value = true
+  action.value = 'read'
   error.value = ''
   feedback.value = ''
   preview.value = undefined
@@ -139,7 +141,7 @@ async function selectFile(event: Event) {
   } catch {
     error.value = '无法读取所选文件，请重试。'
   } finally {
-    busy.value = false
+    action.value = undefined
   }
 }
 
@@ -147,7 +149,7 @@ async function applyImport() {
   const target = book.value
   const plan = preview.value
   if (!target || !plan || !canApply.value || busy.value) return
-  busy.value = true
+  action.value = 'import'
   error.value = ''
   try {
     await saveTextbookImport(target.textbook.id, target.textbook.edition, loaded.value?.override, plan.changes, plan.addedWords)
@@ -157,14 +159,14 @@ async function applyImport() {
   } catch (cause) {
     error.value = cause instanceof Error ? cause.message : '导入失败，原资料已保留。'
   } finally {
-    busy.value = false
+    action.value = undefined
   }
 }
 </script>
 
 <template>
   <header class="page-heading">
-    <RouterLink class="back-link" :to="{ name: 'parent-vocabulary', query: { book: bookId } }">返回教材词表</RouterLink>
+    <ActionLink class="back-link" :to="{ name: 'parent-vocabulary', query: { book: bookId } }">返回教材词表</ActionLink>
     <h1>词库维护</h1>
   </header>
   <div class="vocabulary-maintenance">
@@ -183,7 +185,11 @@ async function applyImport() {
       <section class="card maintenance-panel">
         <h2>检查词库资料</h2>
         <p class="muted">检查 {{ book.textbook.title }} 的词条和全家生词本中相关的教材引用。音频检查只访问本站可验证的文件。</p>
-        <div class="actions"><button class="button primary" type="button" :disabled="busy" @click="check">开始检查</button></div>
+        <div class="actions">
+          <button class="button primary" type="button" :disabled="busy" :aria-busy="action === 'check' || undefined" @click="check">
+            {{ action === 'check' ? '正在检查…' : '开始检查' }}
+          </button>
+        </div>
         <template v-if="audit">
           <p role="status">{{ audit.length ? `发现 ${auditErrors} 项错误、${audit.length - auditErrors} 项资料提示。` : '未发现资料问题。' }}</p>
           <VocabularyIssues :issues="audit" :filename="`${bookId}-检查明细.json`" />
@@ -207,7 +213,7 @@ async function applyImport() {
         <label class="maintenance-check"><input v-model="updateExisting" type="checkbox" :disabled="busy || versionMismatch" /> 更新已有词条资料</label>
         <p class="muted">可先下载单元 JSON，编辑资料后再导入。勾选更新后，可修改释义、词性、音标、音频、词组和例句，保留原 ID、拼写、所属单元和排序。</p>
         <label>选择 JSON 文件<input type="file" accept=".json,application/json" :disabled="busy || versionMismatch" @change="selectFile" /></label>
-        <p v-if="busy" class="muted" role="status">正在处理，请稍候…</p>
+        <p v-if="action === 'read'" class="muted" role="status">正在读取导入文件…</p>
         <template v-if="preview && sourceFile">
           <h3>导入预览</h3>
           <p>{{ sourceFile.name }} · {{ book.textbook.title }} · {{ book.textbook.edition }}</p>
@@ -219,7 +225,9 @@ async function applyImport() {
           </label>
           <p v-if="previewErrors" class="assessment-error">请修正文件中的错误，再重新选择文件。</p>
           <div class="actions">
-            <button class="button primary" type="button" :disabled="busy || !canApply" @click="applyImport">确认导入</button>
+            <button class="button primary" type="button" :disabled="busy || !canApply" :aria-busy="action === 'import' || undefined" @click="applyImport">
+              {{ action === 'import' ? '正在导入…' : '确认导入' }}
+            </button>
             <button class="button secondary" type="button" :disabled="busy" @click="sourceFile = undefined; preview = undefined">取消</button>
           </div>
         </template>
