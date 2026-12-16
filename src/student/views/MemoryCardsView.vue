@@ -70,7 +70,7 @@ onMounted(load)
 </script>
 
 <template>
-  <div class="study-flow">
+  <div class="study-flow memory-page">
     <StudyBanner title="我的记忆词卡" icon="book" />
     <div class="actions"><ActionLink class="button secondary" :to="{ name: 'student-review' }">今日考核</ActionLink></div>
     <p v-if="loading" class="card state" role="status">正在读取词卡…</p>
@@ -123,21 +123,27 @@ onMounted(load)
 </template>
 
 <style scoped>
+.memory-page { grid-template-columns: minmax(0, 1fr); }
 .memory-filters, .memory-list, .memory-detail { display: grid; gap: 10px; }
-.memory-filters { grid-template-columns: repeat(auto-fit, minmax(125px, 1fr)); }
+.memory-filters { grid-template-columns: repeat(auto-fit, minmax(min(100%, 125px), 1fr)); }
 .memory-filters label, .memory-word { display: grid; }
 .memory-filters :is(input, select), .memory-detail input { min-height: 42px; min-width: 0; padding: 5px; }
-.memory-list { margin: 0; padding: 0; list-style: none; }
-.memory-card { padding: 0; }
-.memory-row { width: 100%; min-height: 52px; padding: 8px 12px; border: 0; background: transparent; color: var(--color-text); text-align: left;
-  display: grid; grid-template-columns: minmax(0, 1fr) minmax(8em, auto) minmax(6em, auto); gap: 10px; align-items: center; }
-.memory-word { overflow-wrap: anywhere; }
+.memory-list { grid-template-columns: minmax(0, 1fr); container-type: inline-size; margin: 0; padding: 0; list-style: none; }
+.memory-page .memory-list > .memory-card { padding: 0; }
+.memory-row {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: 'word word' 'status time'; align-items: baseline; gap: 5px 10px;
+  width: 100%; min-width: 0; padding: 10px 12px; border: 0;
+  background: transparent; color: var(--color-text); text-align: left;
+}
+.memory-word { grid-area: word; min-width: 0; gap: 2px; overflow-wrap: anywhere; }
+.memory-word strong { font-size: 1.1rem; }
+.memory-status { grid-area: status; min-width: 0; font-size: .8rem; overflow-wrap: anywhere; }
 .memory-status b { font-size: 1.2em; }
 .waiting { color: #66766e; } .practice { color: #a34b06; } .close { color: #946600; } .stable { color: #166444; }
-.memory-time { font-size: .85rem; }
+.memory-time { grid-area: time; font-size: .8rem; text-align: end; }
 .memory-detail { padding: 0 12px 12px; justify-items: start; }
-@media (max-width: 550px) {
-  .memory-row { grid-template-columns: 1fr auto; }
-  .memory-word { grid-column: 1 / -1; }
+@container (min-width: 620px) {
+  .memory-row { grid-template-columns: minmax(0, 1fr) max-content max-content; grid-template-areas: 'word status time'; }
 }
 </style>
