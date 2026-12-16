@@ -2,7 +2,7 @@ import { achievements } from '../../services/rewards/config'
 import { badgeReceipt, badgeReward } from '../../services/rewards/badges'
 import { checkInStreak, completedCheckInDays, freezeStartKey, monthlyCheckInProgress } from '../../services/rewards/check-in-calendar'
 import { achievementId, rewardDay, rewardTotals, studyStreak, xpLevel } from '../../services/rewards/rules'
-import { hasStudyRating, studyWordKey } from '../../services/learning/new-words'
+import { hasStudiedWord, studyWordKey } from '../../services/learning/new-words'
 import { masteredWords } from '../../services/learning/mastery'
 import type { BookVocabulary } from '../../services/textbook/personal-vocabulary'
 import { db } from '../db'
@@ -11,13 +11,14 @@ import { allRewards, creditBadgeCoins } from './rewards'
 export function readGrowth(userId: string, books: BookVocabulary[], now = Date.now()) {
   return db.transaction('rw', [
     db.rewardEntries, db.rewardAchievements, db.settings, db.studySessions, db.assessments,
-    db.reviewCards, db.reviewLogs, db.personalVocabulary,
+    db.reviewCards, db.reviewLogs, db.personalVocabulary, db.wordProgress,
   ], async () => {
-    const [entries, saved, studies, assessments, cards, logs, personal] = await Promise.all([
+    const [entries, saved, studies, assessments, cards, logs, personal, progress] = await Promise.all([
       allRewards(userId), db.rewardAchievements.where('userId').equals(userId).toArray(),
       db.studySessions.where('userId').equals(userId).toArray(), db.assessments.where('userId').equals(userId).toArray(),
       db.reviewCards.where('userId').equals(userId).toArray(), db.reviewLogs.where('userId').equals(userId).toArray(),
       db.personalVocabulary.where('userId').equals(userId).toArray(),
+      db.wordProgress.where('userId').equals(userId).toArray(),
     ])
     const day = rewardDay(new Date(now))
     const key = freezeStartKey(userId)
@@ -25,9 +26,9 @@ export function readGrowth(userId: string, books: BookVocabulary[], now = Date.n
     const freezeStart = setting?.value ?? day
     if (!setting) await db.settings.put({ key, value: freezeStart })
     const streak = checkInStreak(entries, day, freezeStart).streak
-    const mastered = masteredWords(assessments, logs, cards)
+    const mastered = masteredWords(assessments, logs, cards, progress)
     const finished = new Set(studies.filter(({ status, isDemo }) => status === 'completed' && !isDemo)
-      .flatMap(({ items }) => items.filter(hasStudyRating).map(({ unitId, word }) => studyWordKey(unitId, word.id))))
+      .flatMap(({ items }) => items.filter(hasStudiedWord).map(({ unitId, word }) => studyWordKey(unitId, word.id))))
     const units = books.filter(({ textbook }) => !textbook.isDemo).flatMap(({ units }) => units).filter((unit) => {
       const words = unit.words.filter(({ meanings }) => meanings.some(({ zh }) => zh.trim()))
       return words.length && words.every(({ id }) => finished.has(studyWordKey(unit.id, id)))

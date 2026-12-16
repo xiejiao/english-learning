@@ -37,6 +37,7 @@ export interface DailyQuest {
   textbookId: string
   preferredUnitId?: string
   createdAt: number
+  spellingPlan?: boolean
   pressure: 'normal' | 'high' | 'very-high'
   newLimit: number
   textbookLimit?: number

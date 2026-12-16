@@ -1,12 +1,14 @@
 import { liveQuery } from 'dexie'
 import { newPersonalWords, selectNewWords } from '../../services/learning/new-words'
 import { questId, questProgress, rewardDay, rewardWordKey } from '../../services/rewards/rules'
+import { dailyReviewLimits } from '../../services/rewards/config'
 import type { StudyWord } from '../../types/learning'
 import type { DailyQuest, QuestWord } from '../../types/rewards'
 import type { ReviewDimension } from '../../types/review'
 import type { Unit } from '../../types/textbook'
 import { db } from '../db'
 import { dailyLearnedWords, readRewardSettings, rewardsForDay, rewardWriteTables, settleDailyRewards } from './rewards'
+import { readDailyReviewWork } from './daily-review'
 
 interface DueItem { id: string; dimension: ReviewDimension; dueAt: number }
 
@@ -84,12 +86,13 @@ export function prepareDailyQuest(
         .filter((session) => session.mode !== 'overview' && !session.unitId && !session.dailyAssignment).first(),
       db.settings.get(dailyUnitKey(userId, day, textbookId)),
     ])
-    const ready = due.filter(({ dueAt }) => dueAt <= now)
-    const review = existing?.review ?? ready.slice(0, settings.dailyReviewGoal)
+    const ready = due.filter(({ dueAt, dimension }) => dueAt <= now && dimension === 'spelling')
+    const reviewLimit = dailyReviewLimits(settings.dailyGoal, settings.reviewLimitOverride).max
+    const review = existing?.review ?? ready.slice(0, reviewLimit)
       .map(({ id: cardId, dimension }) => ({ cardId, dimension }))
-    const pressure = existing?.pressure ?? (ready.length >= settings.highPressure * 2 ? 'very-high'
-      : ready.length >= settings.highPressure ? 'high' : 'normal')
-    const baseLimit = pressure === 'very-high' ? 0 : pressure === 'high' ? Math.floor(settings.dailyGoal / 2) : settings.dailyGoal
+    const carry = Math.max(0, ready.length - reviewLimit)
+    const baseLimit = Math.max(0, settings.dailyGoal - carry)
+    const pressure = existing?.pressure ?? (baseLimit === 0 ? 'very-high' : carry ? 'high' : 'normal')
     const textbookLimit = existing ? existing.textbookLimit : settings.separateNewWordGoals ? baseLimit : undefined
     const personalLimit = existing?.personalLimit ?? (pressure !== 'normal' ? 0
       : textbookLimit === undefined ? Math.min(settings.personalLimit, baseLimit) : settings.personalLimit)
@@ -146,6 +149,7 @@ export function prepareDailyQuest(
       }
       quest = {
         id, userId, day, textbookId, createdAt: existing?.createdAt ?? now, pressure, newLimit, personalLimit, words, review,
+        spellingPlan: existing ? existing.spellingPlan : true,
         ...(textbookLimit === undefined ? {} : { textbookLimit }),
         ...(preferredUnitId ? { preferredUnitId } : {}),
       }
@@ -158,7 +162,7 @@ export function prepareDailyQuest(
     const reviewReward = priorEntries.find(({ kind }) => kind === 'daily-review')
     if (reviewReward && !priorEntries.some(({ kind }) => kind === 'daily-goal')) {
       const priorQuest = await db.dailyQuests.get(questId(userId, priorDay))
-      if (priorQuest) {
+      if (priorQuest && !priorQuest.spellingPlan) {
         const priorLearned = await dailyLearnedWords(userId, priorDay, priorEntries, progress)
         const wordKeys = new Set(priorQuest.words.map(identity))
         const at = progress.reduce((last, word) => {
@@ -173,6 +177,7 @@ export function prepareDailyQuest(
     const entries = await rewardsForDay(userId, day)
     return {
       quest, progress: questProgress(quest, entries, learned),
+      reviewWork: quest.spellingPlan ? await readDailyReviewWork(quest, learned, now) : undefined,
       goalCompleted: entries.some(({ kind }) => kind === 'daily-goal'),
     }
   })

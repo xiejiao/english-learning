@@ -26,6 +26,8 @@ export function reviewVocabulary(units: Unit[]) {
       if (word.id && word.word?.trim() && meanings.length) {
         words.set(studyWordKey(unit.id, word.id), {
           word: word.word,
+          audios: word.audios,
+          phonetics: word.phonetics,
           meanings: meanings.map(({ zh, partOfSpeech }) => ({ zh, partOfSpeech })),
         })
       }

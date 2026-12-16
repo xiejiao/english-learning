@@ -38,6 +38,7 @@ export const router = createRouter({
         { path: 'practice/:sessionId', name: 'student-practice', component: () => import('../student/views/PracticeView.vue') },
         { path: 'result/:sessionId', name: 'student-result', component: () => import('../student/views/AssessmentResult.vue') },
         { path: 'review', name: 'student-review', component: () => import('../student/views/ReviewView.vue') },
+        { path: 'memory-cards', name: 'student-memory-cards', component: () => import('../student/views/MemoryCardsView.vue') },
         { path: 'review/session/:sessionId', name: 'student-review-session', component: () => import('../student/views/ReviewSessionView.vue') },
         { path: 'review/result/:sessionId', name: 'student-review-result', component: () => import('../student/views/ReviewResultView.vue') },
       ],

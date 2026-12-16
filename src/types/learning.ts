@@ -8,6 +8,7 @@ export type WordLearningState = 'viewed' | 'learned' | 'pending-practice' | 'pra
 
 export interface StudyWord {
   firstLearned?: boolean
+  studiedAt?: string
   textbookId?: string
   personal?: boolean
   unitId: string

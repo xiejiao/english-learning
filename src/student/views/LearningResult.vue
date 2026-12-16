@@ -18,6 +18,8 @@ const error = ref(false)
 const result = computed(() => session.value ? studyResult(session.value) : undefined)
 const evidenceIds = computed(() => session.value ? [session.value.id] : [])
 const hasPersonal = computed(() => session.value?.items.some((item) => item.personal))
+const hasRatings = computed(() => session.value?.items.some((item) => item.rating || item.ratings?.meaning || item.ratings?.spelling))
+const nextIsReview = computed(() => !!learning.quest?.reviewWork?.pending)
 const nextUnitId = computed(() => {
   const current = catalog.units.find((unit) => unit.id === session.value?.unitId)
   return current && learning.hasNewWords(current) ? current.id : ''
@@ -70,10 +72,10 @@ onMounted(load)
         <p v-if="session.mode === 'overview'">本次浏览 <strong>{{ overviewViewedCount(session) }} / {{ session.items.length }}</strong> 个词条。</p>
         <dl v-if="session.mode !== 'overview' || result.learned" class="stat-grid study-result-grid">
           <div><dt>{{ session.mode === 'overview' ? '本次自评' : '本次学习' }}</dt><dd>{{ result.learned }}</dd></div>
-          <div><dt>两项都记得</dt><dd>{{ result.bothRemembered }}</dd></div>
-          <div><dt>待练习</dt><dd>{{ result.pending }}</dd></div>
+          <div v-if="hasRatings"><dt>两项都记得</dt><dd>{{ result.bothRemembered }}</dd></div>
+          <div v-if="hasRatings"><dt>待练习</dt><dd>{{ result.pending }}</dd></div>
         </dl>
-        <dl v-if="session.mode !== 'overview' || result.learned" class="study-recall-summary">
+        <dl v-if="hasRatings" class="study-recall-summary">
           <div>
             <dt>中文词义</dt>
             <dd>记得 {{ result.meaning.remembered }} · 没记住 {{ result.meaning.forgotten }} · 未评 {{ result.meaning.unrated }}</dd>
@@ -90,7 +92,8 @@ onMounted(load)
           <RouterLink v-if="session.mode === 'overview' && session.unitId" class="button primary"
             :to="{ name: 'student-unit-overview', params: { unitId: session.unitId } }">再浏览一次</RouterLink>
           <RouterLink v-else-if="session.mode === 'personal'" class="button primary" :to="{ name: 'student-personal-vocabulary' }">返回生词本</RouterLink>
-          <RouterLink v-else class="button primary" :to="{ name: 'student-learn', params: { unitId: nextUnitId } }">继续学习</RouterLink>
+          <RouterLink v-else-if="nextIsReview" class="button primary" :to="{ name: 'student-review' }">查看今日考核</RouterLink>
+          <RouterLink v-else-if="nextUnitId || learning.nextWord" class="button primary" :to="{ name: 'student-learn', params: { unitId: nextUnitId } }">继续学习</RouterLink>
           <RouterLink v-if="session.mode === 'overview'" class="button secondary" :to="{ name: 'student-units' }">返回单元</RouterLink>
           <RouterLink class="button secondary" :to="{ name: 'student-home' }">返回首页</RouterLink>
         </div>

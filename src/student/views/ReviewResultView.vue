@@ -52,12 +52,15 @@ onMounted(load)
       <button class="button secondary" type="button" @click="load">重新读取</button>
     </div>
     <p v-else-if="!data" class="card state">当前成员找不到这轮复习。</p>
-    <div v-else-if="data.session.status === 'active'" class="card state">
+    <div v-else-if="data.session.status === 'active' && !data.session.interruptedAt" class="card state">
       <p>这轮复习还没完成。</p>
       <RouterLink class="button primary" :to="{ name: 'student-review-session', params: { sessionId: data.session.id } }">继续复习</RouterLink>
     </div>
     <template v-else>
       <section class="card score-card study-settlement">
+        <p v-if="data.newlyStable.length" class="game-speech" role="status">
+          今天点亮了 {{ data.newlyStable.length }} 个单词 · <strong lang="en">{{ data.newlyStable.join('、') }}</strong>
+        </p>
         <ResultRewards scope="review" :user-id="data.session.userId" :evidence-ids="evidenceIds" />
         <dl class="stat-grid study-result-grid">
           <div><dt>完成卡片</dt><dd>{{ counts.total }}</dd></div>

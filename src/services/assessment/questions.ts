@@ -1,5 +1,5 @@
 import type { AssessmentQuestion, GenerationIssue, PracticeWord, QuestionKind } from '../../types/assessment'
-import type { Accent, Unit, Word } from '../../types/textbook'
+import type { Unit } from '../../types/textbook'
 import { withPartOfSpeech } from '../textbook/part-of-speech'
 import { normalizeSpelling } from '../textbook/spelling'
 
@@ -11,10 +11,12 @@ export const questionLabels: Record<QuestionKind, string> = {
 }
 
 export const questionKinds: QuestionKind[] = ['en-zh', 'zh-en', 'listening', 'spelling']
-const generatedKinds = ['en-zh', 'spelling', 'listening'] as const
 
 export function asWrittenTranslation(question: AssessmentQuestion): AssessmentQuestion {
-  return question.kind === 'zh-en' ? { ...question, kind: 'spelling', options: [] } : question
+  return question.kind === 'spelling' ? question : {
+    ...question, kind: 'spelling', prompt: question.meaning, correctAnswer: question.word, options: [],
+    audio: undefined, optionPartsOfSpeech: undefined,
+  }
 }
 
 export function assessmentAnswerLabel(question: AssessmentQuestion, value: string) {
@@ -50,19 +52,6 @@ export function withLegacyPartsOfSpeech(question: AssessmentQuestion, units: Uni
   return { ...question, partOfSpeech, optionPartsOfSpeech }
 }
 
-function glossParts(word: Word) {
-  return (word.meanings ?? []).flatMap((meaning) => (meaning?.zh ?? '')
-    .replace(/（[^）]*）|\([^)]*\)/g, '')
-    .split(/[，、；,;/]/)
-    .map((part) => part.replace(/[\s.。…]/g, ''))
-    .filter(Boolean))
-}
-
-function hasOverlap(first: string[], second: string[]) {
-  return first.some((left) => second.some((right) => left === right
-    || (Math.min(left.length, right.length) >= 2 && (left.includes(right) || right.includes(left)))))
-}
-
 function shuffle<T>(entries: T[]) {
   const result = [...entries]
   for (let index = result.length - 1; index > 0; index--) {
@@ -78,107 +67,31 @@ export function practiceWordKey(unitId: string, wordId: string) {
   return JSON.stringify([unitId, wordId])
 }
 
-function phoneticKey(word: Word, accent: Accent) {
-  const other = accent === 'uk' ? 'us' : 'uk'
-  return (word.phonetics?.[accent] || word.phonetics?.[other] || '').replace(/[\/ˈˌ.\s]/g, '').toLowerCase()
-}
-
-function containsAnswer(clue: string, answer: string) {
-  const words = normalizeSpelling(clue).split(/[^a-z'-]+/).filter(Boolean).join(' ')
-  return ` ${words} `.includes(` ${answer} `)
-}
-
 export function countPracticeWords(words: PracticeWord[]) {
-  return new Set(words.map(({ word }) => normalizeSpelling(word.word ?? '')).filter(Boolean)).size
+  return words.filter(({ word }) => word.word?.trim() && word.meanings.some(({ zh }) => zh.trim())).length
 }
 
-export function generateQuestions(targets: PracticeWord[], bank: PracticeWord[], requested: number) {
+export function generateQuestions(targets: PracticeWord[], requested: number) {
   const issues: Partial<Record<GenerationIssue, number>> = {}
-  const report = (issue: GenerationIssue) => { issues[issue] = (issues[issue] ?? 0) + 1 }
-  const targetKeys = new Set(targets.map(({ unitId, word }) => practiceWordKey(unitId, word.id)))
-  const entries = shuffle(bank).flatMap(({ unitId, word }) => {
-    const key = practiceWordKey(unitId, word.id)
-    const definition = word.meanings?.find((value) => value?.zh?.trim())
-    const meaning = definition?.zh.trim()
-    if (!word.id || !word.word?.trim() || !meaning) {
-      if (targetKeys.has(key)) report('missing-data')
-      return []
-    }
-    const text = word.word.trim()
-    return [{ key, unitId, word, text, spelling: normalizeSpelling(text), meaning,
-      partOfSpeech: definition?.partOfSpeech?.trim(), glosses: glossParts(word) }]
-  })
-
-  const candidates = entries.filter(({ key }) => targetKeys.has(key)).map((entry) => {
-    const others = entries.filter((candidate) => candidate.key !== entry.key)
-    const meaningOverlap = (candidate: typeof entry) => candidate.meaning === entry.meaning || hasOverlap(entry.glosses, candidate.glosses)
-    const sameSpelling = others.some((candidate) => candidate.spelling === entry.spelling && candidate.meaning !== entry.meaning)
-    const ambiguousClue = containsAnswer(entry.meaning, entry.spelling)
-      || others.some((candidate) => candidate.spelling !== entry.spelling && meaningOverlap(candidate))
-    const accent: Accent = entry.word.audios?.uk || (!entry.word.audios?.us && entry.word.phonetics?.uk) ? 'uk' : 'us'
-    const sound = phoneticKey(entry.word, accent)
-    const ordered = [
-      ...others.filter((candidate) => candidate.unitId === entry.unitId),
-      ...others.filter((candidate) => candidate.unitId !== entry.unitId),
-    ]
-    const translationOptions: typeof entries = []
-    const listeningOptions: typeof entries = []
-    for (const candidate of ordered) {
-      if (candidate.spelling === entry.spelling) continue
-      if (translationOptions.length < 3 && !meaningOverlap(candidate)
-        && !translationOptions.some((chosen) => chosen.spelling === candidate.spelling || chosen.meaning === candidate.meaning
-          || hasOverlap(chosen.glosses, candidate.glosses))) translationOptions.push(candidate)
-      if (listeningOptions.length < 3 && candidate.word.kind !== 'expression'
-        && (!sound || phoneticKey(candidate.word, accent) !== sound)
-        && !listeningOptions.some((chosen) => chosen.spelling === candidate.spelling)) listeningOptions.push(candidate)
-      if (translationOptions.length === 3 && listeningOptions.length === 3) break
-    }
-    if (sameSpelling || ambiguousClue) report('ambiguous')
-    if (!translationOptions.length || (entry.word.kind !== 'expression' && !listeningOptions.length)) report('insufficient-options')
-
-    return { entry, accent, translationOptions, listeningOptions, available: {
-      'en-zh': !sameSpelling && translationOptions.length > 0,
-      listening: entry.word.kind !== 'expression' && listeningOptions.length > 0,
-      spelling: !ambiguousClue && entry.word.kind !== 'expression',
-    } }
-  })
-
   const questions: AssessmentQuestion[] = []
   const used = new Set<string>()
-  for (let index = 0; index < requested; index++) {
-    const desired = index % generatedKinds.length
-    const kinds = [...generatedKinds.slice(desired), ...generatedKinds.slice(0, desired)]
-    const next = kinds
-      .map((kind) => ({ kind, candidate: candidates.find(({ entry, available }) => !used.has(entry.spelling) && available[kind]) }))
-      .find(({ candidate }) => candidate)
-    if (!next?.candidate) break
-    const { kind, candidate: { entry, accent, translationOptions, listeningOptions } } = next
-    const distractors = kind === 'listening' ? listeningOptions : translationOptions
-    const optionValue = (candidate: typeof entry) => kind === 'en-zh' ? candidate.meaning : candidate.text
-    const correctAnswer = optionValue(entry)
-    const choices = kind === 'spelling' ? [] : [entry, ...distractors]
+  for (const { unitId, word } of shuffle(targets)) {
+    if (questions.length >= requested) break
+    const text = word.word?.trim()
+    const definition = word.meanings?.find(({ zh }) => zh.trim())
+    if (!word.id || !text || !definition) {
+      issues['missing-data'] = (issues['missing-data'] ?? 0) + 1
+      continue
+    }
+    const key = practiceWordKey(unitId, word.id)
+    if (used.has(key)) continue
+    used.add(key)
+    const meaning = definition.zh.trim()
     questions.push({
-      wordId: entry.word.id,
-      unitId: entry.unitId,
-      word: entry.text,
-      meaning: entry.meaning,
-      ...(entry.partOfSpeech && { partOfSpeech: entry.partOfSpeech }),
-      ...(choices.length && { optionPartsOfSpeech: Object.fromEntries(choices.flatMap((candidate) =>
-        candidate.partOfSpeech ? [[optionValue(candidate), candidate.partOfSpeech] as const] : [])) }),
-      kind,
-      prompt: kind === 'en-zh' ? entry.text : kind === 'listening' ? '' : entry.meaning,
-      correctAnswer,
-      options: shuffle(choices.map(optionValue)),
-      ...(kind === 'listening' && {
-        audio: {
-          accent,
-          sources: entry.word.audios ? { ...entry.word.audios } : undefined,
-        },
-      }),
+      wordId: word.id, unitId, word: text, meaning, partOfSpeech: definition.partOfSpeech,
+      kind: 'spelling', prompt: meaning, correctAnswer: text, options: [],
     })
-    used.add(entry.spelling)
   }
-
   return { questions, generation: { requested, issues } }
 }
 

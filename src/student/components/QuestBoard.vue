@@ -18,6 +18,14 @@ const savingGoal = ref(false)
 const goalError = ref('')
 const canLearn = computed(() => learning.status === 'ready' && !!(learning.activeSession || learning.nextWord))
 const reviewFirst = computed(() => learning.reviewFirst && !learning.activeSession)
+const work = computed(() => learning.quest?.reviewWork)
+const useReview = computed(() => reviewFirst.value || (!canLearn.value && !!work.value?.pending))
+const reviewWait = computed(() => work.value?.nextAt ? new Intl.DateTimeFormat('zh-CN', { hour: '2-digit', minute: '2-digit' }).format(work.value.nextAt) : '')
+const estimatedMinutes = computed(() => {
+  if (learning.suggestedStudyMinutes) return learning.suggestedStudyMinutes
+  const plan = learning.quest?.quest
+  return plan?.spellingPlan ? Math.ceil(plan.words.length * 1.5 + plan.review.length * 0.5) : studyMinutes
+})
 const objectives = computed(() => {
   const plan = learning.quest
   if (!plan) return []
@@ -26,8 +34,8 @@ const objectives = computed(() => {
   const units = [...new Set(textbook.map(({ title }) => title))].join('、')
   const personal = words.length - textbook.length
   return [
-    { id: 'meaning', icon: 'book', title: '词义复习', subtitle: '', done: plan.progress.meaning, total: review.filter(({ dimension }) => dimension === 'meaning').length },
-    { id: 'spelling', icon: 'target', title: '拼写复习', subtitle: '', done: plan.progress.spelling, total: review.filter(({ dimension }) => dimension === 'spelling').length },
+    ...(!plan.quest.spellingPlan ? [{ id: 'meaning', icon: 'book', title: '词义复习', subtitle: '', done: plan.progress.meaning, total: review.filter(({ dimension }) => dimension === 'meaning').length }] : []),
+    { id: 'spelling', icon: 'target', title: plan.quest.spellingPlan ? '旧词考核' : '拼写复习', subtitle: '', done: plan.progress.spelling, total: review.filter(({ dimension }) => dimension === 'spelling').length },
     { id: 'textbook', icon: 'layers', title: '教材新词', subtitle: units, done: plan.progress.textbook, total: textbook.length },
     ...(personal ? [{ id: 'personal', icon: 'book', title: '个人生词', subtitle: '', done: plan.progress.personal, total: personal }] : []),
   ]
@@ -71,18 +79,16 @@ defineExpose({ focusHeading })
     <header class="quest-board-heading">
       <AppIcon name="target" :size="21" />
       <h2 id="quest-heading" ref="heading" tabindex="-1">今日任务</h2>
-      <span class="quest-time" title="建议学习时长"><AppIcon name="clock" :size="14" /> {{ learning.suggestedStudyMinutes ?? studyMinutes }} 分钟</span>
+      <span v-if="estimatedMinutes" class="quest-time" title="估算的实际学习用时"><AppIcon name="clock" :size="14" /> 约 {{ estimatedMinutes }} 分钟</span>
     </header>
     <div class="quest-paper">
       <div class="actions quest-actions">
-        <ActionLink v-if="reviewFirst || canLearn" class="button game-button primary"
-          :to="reviewFirst ? { name: 'student-review' } : { name: 'student-learn', params: { unitId: '' } }">
+        <ActionLink v-if="useReview || canLearn" class="button game-button primary"
+          :to="useReview ? { name: 'student-review' } : { name: 'student-learn', params: { unitId: '' } }">
           <AppIcon name="player" :size="16" />
-          {{ reviewFirst ? '开始今日复习' : learning.activeSession ? '继续学习' : '开始今日学习' }}
+          {{ useReview ? '查看今日考核' : learning.activeSession ? '继续学习' : '开始今日学习' }}
         </ActionLink>
-        <ActionLink class="button game-button" :to="{ name: 'student-assessment', params: { unitId: '' }, query: { scope: 'today' } }">
-          练习今日新词
-        </ActionLink>
+        <ActionLink class="button game-button" :to="{ name: 'student-memory-cards' }">我的记忆词卡</ActionLink>
       </div>
 
       <ul v-if="objectives.length" class="quest-objectives">
@@ -120,8 +126,13 @@ defineExpose({ focusHeading })
       </form>
 
       <p v-if="learning.quest?.goalCompleted" class="quest-success" role="status"><AppIcon name="check" :size="18" /> 今日目标已达成</p>
-      <p v-else-if="learning.quest?.quest.pressure === 'high'" class="quest-note">复习量较多，今日减少新词，暂缓个人生词。</p>
+      <p v-else-if="learning.quest?.quest.pressure === 'high'" class="quest-note">今天优先处理到期旧词，新词名额已减少。</p>
       <p v-else-if="learning.quest?.quest.pressure === 'very-high'" class="quest-note">复习量较大，今日优先完成复习。</p>
+      <p v-if="work?.initialNew || work?.followUp" class="quest-note" role="status">
+        <span v-if="work.initialNew">新词待首考 {{ work.initialNew }} 个。 </span>
+        <span v-if="work.followUp">今日待巩固 {{ work.followUp }} 个。</span>
+        <span v-if="work.nextAt && !work.ready">最早 {{ reviewWait }} 可做。</span>
+      </p>
       <div v-if="learning.status === 'error'" class="quest-note" role="alert">
         <p>暂时无法读取学习进度。</p>
         <button type="button" class="button game-button" @click="learning.load">重新读取</button>
@@ -134,7 +145,7 @@ defineExpose({ focusHeading })
         <button type="button" class="button game-button" @click="learning.refreshQuest">重新读取</button>
       </div>
       <p v-else-if="!learning.quest && !learning.activeSession" class="quest-note" role="status">正在安排今日任务…</p>
-      <p v-else-if="!canLearn && !reviewFirst && !learning.quest?.goalCompleted" class="quest-note">今日暂无可安排的新词。</p>
+      <p v-else-if="!canLearn && !useReview && !learning.quest?.goalCompleted" class="quest-note">今日暂无可安排的新词。</p>
     </div>
   </section>
 </template>

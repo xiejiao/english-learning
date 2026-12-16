@@ -1,11 +1,15 @@
 <script setup lang="ts">
-import { ref, watch } from 'vue'
+import { computed, ref, watch } from 'vue'
+import { dailyReviewLimits } from '../../services/rewards/config'
 import { readRewardSettings, saveRewardSettings } from '../../storage/repositories/rewards'
 
 const props = defineProps<{ studentId?: string }>()
 const draft = ref<Awaited<ReturnType<typeof readRewardSettings>>>()
 const dailyGoalInput = ref<HTMLInputElement>()
 const suggestedMinutes = ref<number | ''>('')
+const reviewOverride = ref<number | ''>('')
+const limits = computed(() => dailyReviewLimits(Number(draft.value?.dailyGoal) || 1,
+  reviewOverride.value === '' ? undefined : Number(reviewOverride.value)))
 const retry = ref(0)
 const loading = ref(false)
 const saving = ref(false)
@@ -25,6 +29,7 @@ watch([() => props.studentId, retry], async ([id], _, onCleanup) => {
     if (current) {
       draft.value = value
       suggestedMinutes.value = value.suggestedStudyMinutes ?? ''
+      reviewOverride.value = value.reviewLimitOverride ?? ''
     }
   } catch {
     if (current) error.value = '今日任务设置读取失败。'
@@ -40,7 +45,8 @@ async function save() {
   error.value = ''
   feedback.value = ''
   try {
-    await saveRewardSettings(props.studentId, { ...draft.value, suggestedStudyMinutes: suggestedMinutes.value === '' ? undefined : suggestedMinutes.value })
+    await saveRewardSettings(props.studentId, { ...draft.value, suggestedStudyMinutes: suggestedMinutes.value === '' ? undefined : suggestedMinutes.value,
+      reviewLimitOverride: reviewOverride.value === '' ? undefined : reviewOverride.value })
     feedback.value = '已保存。目标和复习策略会在生成下一份每日计划时生效。'
   } catch (cause) {
     error.value = cause instanceof Error ? cause.message : '任务设置保存失败。'
@@ -68,9 +74,9 @@ async function save() {
       <label>每日建议学习时长（分钟，可留空）
         <input v-model.number="suggestedMinutes" type="number" min="1" max="1440" step="1" :disabled="saving" />
       </label>
-      <label>每日计入奖励的复习卡片上限 <input v-model.number="draft.dailyReviewGoal" type="number" min="1" step="1" required :disabled="saving" /></label>
-      <label>复习压力阈值 <input v-model.number="draft.highPressure" type="number" min="1" step="1" required :disabled="saving" /></label>
-      <p class="muted">到期卡片达到阈值时，新词目标减半，暂停自动加入个人生词。达到两倍时，暂停每日新词。</p>
+      <label>单独设定旧词考核上限（可留空）<input v-model.number="reviewOverride" type="number" min="1" step="1" :disabled="saving" /></label>
+      <p class="muted">常规最多 {{ limits.regular }} 个旧词，积压时最多 {{ limits.max }} 个。每顺延 1 个旧词，今日自动减少 1 个新词。</p>
+      <p class="muted">原复习设置为每天 {{ draft.dailyReviewGoal }} 张，压力阈值 {{ draft.highPressure }} 张。需要沿用原上限时，可以填在上方。</p>
       <button class="button primary" type="submit" :disabled="saving" :aria-busy="saving || undefined">{{ saving ? '保存中…' : '保存设置' }}</button>
     </form>
     <p v-if="feedback" role="status">{{ feedback }}</p>

@@ -1,5 +1,6 @@
 import type { Card } from 'ts-fsrs'
 import type { RecallMode } from './learning'
+import type { Word } from './textbook'
 
 export type ReviewDimension = RecallMode
 export type ReviewGrade = 'again' | 'hard' | 'good' | 'easy'
@@ -22,7 +23,7 @@ export interface ReviewCard {
   updatedAt: number
 }
 
-export interface ReviewMaterial {
+export interface ReviewMaterial extends Pick<Word, 'audios' | 'phonetics'> {
   word: string
   meanings: { zh: string; partOfSpeech?: string }[]
 }
@@ -41,6 +42,8 @@ export interface ReviewSession {
   textbookId: string
   isDemo: boolean
   status: 'active' | 'completed'
+  spellingPlan?: boolean
+  interruptedAt?: number
   createdAt: number
   completedAt?: number
   position: number
@@ -70,4 +73,4 @@ export interface ReviewLog {
 
 export type ReviewResponse =
   | { dimension: 'meaning'; grade: ReviewGrade }
-  | { dimension: 'spelling'; spelling: string }
+  | { dimension: 'spelling'; spelling: string; forgot?: boolean }

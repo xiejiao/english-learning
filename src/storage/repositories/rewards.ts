@@ -8,8 +8,9 @@ import type { StudySession, WordProgress } from '../../types/learning'
 import type { ReviewLog } from '../../types/review'
 import type { CoinExpenseKind, DailyQuest, EarnedRewardKind, ReviewPolicy, RewardEntry, RewardKind, UnitTestRewardResult } from '../../types/rewards'
 import { db } from '../db'
+import { readDailyReviewWork } from './daily-review'
 
-export const rewardWriteTables = [db.rewardEntries, db.dailyQuests, db.wordProgress, db.studySessions]
+export const rewardWriteTables = [db.rewardEntries, db.dailyQuests, db.wordProgress, db.studySessions, db.reviewCards, db.reviewLogs]
 
 export function rewardsForDay(userId: string, day: string) {
   return db.rewardEntries.where('[userId+day]').equals([userId, day]).toArray()
@@ -143,6 +144,7 @@ export async function settleDailyRewards(userId: string, at: number, plan?: {
   const progress = questProgress(quest, entries, learned)
   if (quest.review.length && progress.reviewComplete) await award(userId, 'daily-review', [day], quest.id, at)
   if ((!quest.review.length && !quest.words.length) || !progress.reviewComplete || !progress.newComplete) return
+  if (quest.spellingPlan && (await readDailyReviewWork(quest, learned, at)).pending) return
   if (!await award(userId, 'daily-goal', [day], quest.id, at)) return
   const streak = studyStreak(await allRewards(userId), day).current
   const coins = streakCoins[streak]
@@ -226,7 +228,7 @@ export async function rewardManualAddition(userId: string, normalized: string, a
     credited < explorationDailyLimit ? rewardRules['personal-added'] : { exp: 0, coins: 0 })
 }
 
-function policyKey(userId: string, key: keyof ReviewPolicy) {
+function policyKey(userId: string, key: keyof ReviewPolicy | 'spellingReviewLimit') {
   return `rewardPolicy:${key}:${userId}`
 }
 
@@ -235,10 +237,10 @@ export function validReviewValue(value: number) {
 }
 
 export async function readRewardSettings(userId: string) {
-  const [daily, personal, review, pressure, separate, suggested] = await db.settings.bulkGet([
+  const [daily, personal, review, pressure, separate, suggested, override] = await db.settings.bulkGet([
     `dailyWordGoal:${userId}`, `personalDailyLimit:${userId}`,
     policyKey(userId, 'dailyReviewGoal'), policyKey(userId, 'highPressure'),
-    `separateNewWordGoals:${userId}`, `suggestedStudyMinutes:${userId}`,
+    `separateNewWordGoals:${userId}`, `suggestedStudyMinutes:${userId}`, policyKey(userId, 'spellingReviewLimit'),
   ])
   const savedGoal = Number(daily?.value)
   const savedPersonal = Number(personal?.value)
@@ -247,12 +249,14 @@ export async function readRewardSettings(userId: string) {
   const dailyReviewGoal = Number(review?.value)
   const highPressure = Number(pressure?.value)
   const suggestedMinutes = Number(suggested?.value)
+  const savedOverride = Number(override?.value)
   return {
     dailyGoal, personalLimit,
     dailyReviewGoal: validReviewValue(dailyReviewGoal) ? dailyReviewGoal : defaultReviewPolicy.dailyReviewGoal,
     highPressure: validReviewValue(highPressure) ? highPressure : defaultReviewPolicy.highPressure,
     separateNewWordGoals: separate?.value === 'true' && Number.isSafeInteger(dailyGoal + personalLimit),
     suggestedStudyMinutes: isSuggestedStudyMinutes(suggestedMinutes) ? suggestedMinutes : undefined,
+    reviewLimitOverride: validReviewValue(savedOverride) ? savedOverride : undefined,
   }
 }
 
@@ -263,7 +267,9 @@ export async function saveRewardSettings(userId: string, value: Awaited<ReturnTy
   }
   if (value.separateNewWordGoals && !Number.isSafeInteger(value.dailyGoal + value.personalLimit)) throw new Error('两个新词目标的合计超出可用范围。')
   const minutes = value.suggestedStudyMinutes
+  const override = value.reviewLimitOverride
   if (minutes !== undefined && !isSuggestedStudyMinutes(minutes)) throw new Error('建议学习时长请输入 1 至 1440 的整数分钟。')
+  if (override !== undefined && !validReviewValue(override)) throw new Error('旧词考核上限必须是正整数。')
   await db.transaction('rw', db.settings, async () => {
     await db.settings.bulkPut([
       { key: `dailyWordGoal:${userId}`, value: String(value.dailyGoal) },
@@ -275,5 +281,8 @@ export async function saveRewardSettings(userId: string, value: Awaited<ReturnTy
     const key = `suggestedStudyMinutes:${userId}`
     if (minutes === undefined) await db.settings.delete(key)
     else await db.settings.put({ key, value: String(minutes) })
+    const overrideKey = policyKey(userId, 'spellingReviewLimit')
+    if (override === undefined) await db.settings.delete(overrideKey)
+    else await db.settings.put({ key: overrideKey, value: String(override) })
   })
 }

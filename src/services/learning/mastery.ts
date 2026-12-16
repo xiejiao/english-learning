@@ -3,14 +3,15 @@ import { masteryDays } from '../rewards/config'
 import { rewardDay } from '../rewards/rules'
 import type { AssessmentSession, QuestionKind } from '../../types/assessment'
 import type { ReviewCard, ReviewDimension, ReviewLog } from '../../types/review'
-import { studyWordKey } from './new-words'
+import { firstStudyDay, studyWordKey } from './new-words'
+import type { WordProgress } from '../../types/learning'
 
 export function objectiveDimension(kind: QuestionKind): ReviewDimension | undefined {
   if (kind === 'en-zh') return 'meaning'
   if (kind === 'spelling') return 'spelling'
 }
 
-export function masteredWords(assessments: AssessmentSession[], logs: ReviewLog[], cards: ReviewCard[]) {
+function masteryEvidence(assessments: AssessmentSession[], logs: ReviewLog[]) {
   const evidence = new Map<string, Map<string, { at: number; correct: boolean }>>()
   function record(unitId: string, wordId: string, dimension: ReviewDimension, at: number, correct: boolean) {
     const id = JSON.stringify([unitId, wordId, dimension])
@@ -35,8 +36,18 @@ export function masteredWords(assessments: AssessmentSession[], logs: ReviewLog[
       record(log.unitId, log.wordId, 'spelling', log.reviewedAt, log.correct)
     }
   }
+  return evidence
+}
+
+export function masteredWords(assessments: AssessmentSession[], logs: ReviewLog[], cards: ReviewCard[], words: WordProgress[]) {
+  const evidence = masteryEvidence(assessments, logs)
+  const spelling = spellingMastery(assessments, logs, words, evidence)
   const mastered = { meaning: new Set<string>(), spelling: new Set<string>() }
   for (const card of cards) {
+    if (card.dimension === 'spelling') {
+      if (spelling(card).status === 'stable') mastered.spelling.add(studyWordKey(card.unitId, card.wordId))
+      continue
+    }
     if (card.memory.state !== State.Review) continue
     const days = evidence.get(JSON.stringify([card.unitId, card.wordId, card.dimension]))
     const outcomes = [...(days?.values() ?? [])].sort((a, b) => b.at - a.at)
@@ -45,4 +56,19 @@ export function masteredWords(assessments: AssessmentSession[], logs: ReviewLog[
     }
   }
   return { ...mastered, both: new Set([...mastered.meaning].filter((key) => mastered.spelling.has(key))) }
+}
+
+export function spellingMastery(assessments: AssessmentSession[], logs: ReviewLog[], words: WordProgress[],
+  evidence = masteryEvidence(assessments, logs)) {
+  const firstDays = new Map(words.map((word) => [studyWordKey(word.unitId, word.wordId), firstStudyDay(word)]))
+  return (card: ReviewCard) => {
+    const first = firstDays.get(studyWordKey(card.unitId, card.wordId))
+    const outcomes = [...(evidence.get(JSON.stringify([card.unitId, card.wordId, 'spelling'])) ?? [])]
+      .filter(([day]) => !first || day > first).sort(([a], [b]) => b.localeCompare(a))
+    const successes = outcomes.slice(0, masteryDays).findIndex(([, outcome]) => !outcome.correct)
+    const count = successes === -1 ? Math.min(outcomes.length, masteryDays) : successes
+    const status = card.memory.reps === 0 ? 'waiting' : count === masteryDays && card.memory.state === State.Review ? 'stable'
+      : count > 0 ? 'close' : 'practice'
+    return { status, count, outcomes: outcomes.slice(0, 4).map(([day, outcome]) => ({ day, ...outcome })) } as const
+  }
 }

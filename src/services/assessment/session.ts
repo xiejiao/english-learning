@@ -97,10 +97,8 @@ interface PracticeSources {
 async function scopeWords(userId: string, sources: PracticeSources, scope: PracticeScope) {
   const { units, personalUnits, textbookIds } = sources
   const bank = textbookWords(units)
-  if (scope.type === 'unit') return { bank, targets: bank.filter(({ unitId }) => unitId === scope.unitId) }
-  if (scope.type === 'personal') return {
-    bank, targets: textbookWords(personalUnits).filter(({ word }) => word.meanings.some(({ zh }) => zh.trim())),
-  }
+  if (scope.type === 'unit') return bank.filter(({ unitId }) => unitId === scope.unitId)
+  if (scope.type === 'personal') return textbookWords(personalUnits).filter(({ word }) => word.meanings.some(({ zh }) => zh.trim()))
   const keys = new Set<string>()
   if (scope.type === 'today') {
     const today = localStudyDay()
@@ -112,20 +110,20 @@ async function scopeWords(userId: string, sources: PracticeSources, scope: Pract
     const mistakes = mistakeHistory(await listAssessments(userId), bank)
     for (const word of mistakes) keys.add(practiceWordKey(word.unitId, word.wordId))
   }
-  return { bank, targets: bank.filter(({ unitId, word }) => keys.has(practiceWordKey(unitId, word.id))) }
+  return bank.filter(({ unitId, word }) => keys.has(practiceWordKey(unitId, word.id)))
 }
 
 export async function practiceAvailability(userId: string, sources: PracticeSources, scope: PracticeScope) {
-  const { targets } = await scopeWords(userId, sources, scope)
+  const targets = await scopeWords(userId, sources, scope)
   return countPracticeWords(targets)
 }
 
 async function createSession(
   userId: string, textbook: Textbook, units: Unit[], scope: PracticeScope,
-  targets: PracticeWord[], bank: PracticeWord[], count: number, retryOf?: string,
+  targets: PracticeWord[], count: number, retryOf?: string,
 ) {
   const requested = Number.isFinite(count) ? Math.max(1, Math.floor(count)) : DEFAULT_PRACTICE_COUNT
-  const { questions, generation } = generateQuestions(targets, bank, requested)
+  const { questions, generation } = generateQuestions(targets, requested)
   if (!questions.length) return { generation, session: undefined }
 
   const id = crypto.getRandomValues(new Uint32Array(4)).join('-')
@@ -144,8 +142,8 @@ async function createSession(
 }
 
 export async function startAssessment(userId: string, textbook: Textbook, sources: PracticeSources, scope: PracticeScope, count: number) {
-  const { bank, targets } = await scopeWords(userId, sources, scope)
-  return createSession(userId, textbook, sources.units, scope, targets, bank, count)
+  const targets = await scopeWords(userId, sources, scope)
+  return createSession(userId, textbook, sources.units, scope, targets, count)
 }
 
 export async function retryAssessment(userId: string, id: string, textbook: Textbook, units: Unit[], wrongOnly: boolean) {
@@ -156,7 +154,7 @@ export async function retryAssessment(userId: string, id: string, textbook: Text
   const keys = new Set(questions.map((question) => practiceWordKey(question.unitId ?? original.unitId ?? '', question.wordId)))
   const bank = textbookWords(units)
   const targets = bank.filter(({ unitId, word }) => keys.has(practiceWordKey(unitId, word.id)))
-  return createSession(userId, textbook, units, assessmentScope(original), targets, bank, questions.length, original.id)
+  return createSession(userId, textbook, units, assessmentScope(original), targets, questions.length, original.id)
 }
 
 export function submitAssessmentAnswer(userId: string, id: string, index: number, value: string) {

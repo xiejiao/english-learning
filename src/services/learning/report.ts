@@ -124,7 +124,9 @@ export function buildLearningReport(history: LearningReportHistory, books: BookV
     return word ? [{ word, card }] : []
   })
   const mastered = masteredWords(history.assessments.filter(({ textbookId }) => !textbookId || !demoIds.has(textbookId)),
-    reviews.map(({ log }) => log), cards.map(({ card }) => card))
+    reviews.map(({ log }) => log), cards.map(({ card }) => card), history.progress)
+  const legacyToday = history.quests.some((quest) => quest.day === rewardDay(new Date(now)) && !quest.spellingPlan)
+  const activeCards = cards.filter(({ card }) => legacyToday || card.dimension === 'spelling')
   const sections = bookSections.map((book) => ({
     ...book, units: book.units.map(({ words: entries, ...unit }) => ({ ...unit, total: entries.length,
       started: entries.filter((word) => !!progress.get(word.key)?.firstLearnedAt).length,
@@ -152,10 +154,10 @@ export function buildLearningReport(history: LearningReportHistory, books: BookV
     return !demoIds.has(history.questBooks.get(entry.evidenceId) ?? '')
   }), rewardDay(new Date(now)))
   return {
-    now, sections, started, ratings, answers, reviews, cards, progress,
+    now, sections, started, ratings, answers, reviews, cards: activeCards, progress,
     overview: { textbook: current?.textbook, unit: activeUnit?.unitTitle ?? nextUnit?.unitTitle, currentStats,
       personalCount: activePersonal.length, recentAt: recentAt || undefined, streak,
-      due: countDimensions(cards.filter(({ word, card }) => word.reviewable && card.dueAt <= now).map(({ card }) => card)) },
+      due: countDimensions(activeCards.filter(({ word, card }) => word.reviewable && card.dueAt <= now).map(({ card }) => card)) },
   }
 }
 

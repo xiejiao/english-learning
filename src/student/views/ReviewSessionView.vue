@@ -1,7 +1,8 @@
 <script setup lang="ts">
-import { computed, nextTick, onMounted, ref, watch } from 'vue'
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { withPartOfSpeech } from '../../services/textbook/part-of-speech'
+import { createPronunciationPlayer } from '../../services/textbook/pronunciation'
 import AppIcon from '../../shared/components/AppIcon.vue'
 import { useReviewStore } from '../../stores/review'
 import { PERSONAL_SCOPE } from '../../types/personal-vocabulary'
@@ -12,6 +13,7 @@ import StudyFeedback from '../components/StudyFeedback.vue'
 const route = useRoute()
 const review = useReviewStore()
 const id = String(route.params.sessionId)
+const player = createPronunciationPlayer()
 const session = ref<ReviewSession>()
 const feedback = ref<ReviewLog>()
 const spelling = ref('')
@@ -43,6 +45,7 @@ async function load() {
 }
 
 onMounted(load)
+onBeforeUnmount(() => player.stop())
 watch(spellingInput, (input) => input?.focus(), { flush: 'post' })
 watch(feedback, (log) => {
   if (log?.source === 'objective-spelling') {
@@ -52,6 +55,13 @@ watch(feedback, (log) => {
 
 function ignoreHeldEnter(event: KeyboardEvent) {
   if (event.repeat) event.preventDefault()
+}
+
+function playAnswer() {
+  const card = item.value
+  if (!card) return
+  const accent = card.audios?.uk || (!card.audios?.us && card.phonetics?.uk) ? 'uk' : 'us'
+  player.play(card, accent, (message) => { error.value = message })
 }
 
 async function reveal() {
@@ -88,6 +98,7 @@ async function submit(response: ReviewResponse) {
 }
 
 async function next() {
+  player.stop()
   feedback.value = undefined
   spelling.value = ''
   error.value = ''
@@ -99,7 +110,7 @@ async function next() {
 <template>
   <div class="assessment-page study-flow">
     <RouterLink class="back-link" :to="{ name: 'student-review' }"><AppIcon name="back" :size="17" /> 退出复习</RouterLink>
-    <StudyBanner v-if="session" icon="clock" title="今日复习" :demo="session.isDemo"
+    <StudyBanner v-if="session" icon="clock" title="今日考核" :demo="session.isDemo"
       :subtitle="item?.textbookId === PERSONAL_SCOPE ? '我的生词本' : undefined"
       :progress="{ label: item ? (item.dimension === 'meaning' ? '词义回忆' : '拼写回忆') : '本轮已完成',
         position: item ? (feedback ? feedback.position + 1 : session.position + 1) : session.position,
@@ -110,6 +121,10 @@ async function next() {
       <button class="button secondary" type="button" @click="load">重新读取</button>
     </div>
     <p v-else-if="!session" class="card state">当前成员找不到这轮复习。</p>
+    <div v-else-if="session.interruptedAt" class="card state">
+      <p>已保存这轮提交过的答案，未做的词会重新安排。</p>
+      <RouterLink class="button primary" :to="{ name: 'student-review' }">查看今日考核</RouterLink>
+    </div>
     <div v-else-if="session.status === 'completed' && !feedback" class="card state">
       <p>本轮复习已完成。</p>
       <RouterLink class="button primary" :to="resultRoute">查看复习结果</RouterLink>
@@ -145,15 +160,18 @@ async function next() {
             <button class="button primary" type="submit" :disabled="busy || !spelling.trim()" :aria-busy="busy || undefined">
               {{ busy ? '正在保存…' : '提交拼写' }}
             </button>
+            <button class="button secondary" type="button" :disabled="busy"
+              @click="submit({ dimension: 'spelling', spelling: '', forgot: true })">想不起来</button>
           </div>
         </form>
       </template>
       <StudyFeedback v-if="feedback" :key="feedback.id"
         :tone="feedback.source === 'objective-spelling' ? (feedback.correct ? 'success' : 'retry') : 'neutral'"
-        :title="feedback.source === 'objective-spelling' ? (feedback.correct ? '拼写正确' : '拼写有出入') : '词义评分已保存'">
+        :title="feedback.source === 'objective-spelling' ? (feedback.correct ? '拼写正确' : feedback.submitted ? '拼写有出入' : '这次没想起来') : '词义评分已保存'">
         <p v-if="feedback.source === 'self-recall'">{{ grades.find(({ value }) => value === feedback?.grade)?.text }}</p>
-        <p v-if="feedback.source === 'objective-spelling' && !feedback.correct">你的答案：<span lang="en">{{ feedback.submitted }}</span></p>
+        <p v-if="feedback.source === 'objective-spelling' && !feedback.correct && feedback.submitted">你的答案：<span lang="en">{{ feedback.submitted }}</span></p>
         <p v-if="feedback.source === 'objective-spelling'">正确拼写：<strong class="review-answer" lang="en">{{ item.word }}</strong></p>
+        <button v-if="feedback.correct === false" class="button secondary" type="button" @click="playAnswer">播放正确读音</button>
       </StudyFeedback>
       <div v-if="feedback" ref="feedbackActions" class="actions review-feedback-actions">
         <RouterLink v-if="session.status === 'completed'" class="button primary" :to="resultRoute">查看复习结果</RouterLink>

@@ -22,10 +22,11 @@ import { buildBackupMetadata, summarizeBackup, type BackupMetadata, type BackupS
 
 export const restoreCheckpointKey = 'backupRestoreCheckpoint'
 export const lastBackupDownloadKey = 'lastFamilyBackupDownload'
-export const currentBackupVersion = 9
+export const currentBackupVersion = 10
 
 export function portableSetting({ key }: Setting) {
-  return key !== restoreCheckpointKey && key !== lastBackupDownloadKey && !key.startsWith('reviewSeeded:')
+  return key !== restoreCheckpointKey && key !== lastBackupDownloadKey
+    && !key.startsWith('reviewSeeded:') && !key.startsWith('spellingReviewSeeded:')
 }
 
 export interface BackupData {
@@ -101,6 +102,7 @@ function validStudySession(row: Row) {
     && rows(row.items, (item) => text(item.unitId) && text(item.unitTitle) && isRow(item.word)
       && (item.textbookId === undefined || text(item.textbookId))
       && (item.firstLearned === undefined || typeof item.firstLearned === 'boolean')
+      && (item.studiedAt === undefined || iso(item.studiedAt))
       && (item.personal === undefined || typeof item.personal === 'boolean')
       && text(item.word.id) && text(item.word.word) && rows(item.word.meanings, (meaning) => text(meaning.zh))
       && (item.rating === undefined || rating(item.rating)) && optionalRatings(item.ratings))
@@ -129,13 +131,16 @@ function validAssessment(row: Row) {
 
 function validReviewSession(row: Row) {
   return owned(row) && text(row.textbookId) && timestamp(row.createdAt)
+    && (row.spellingPlan === undefined || typeof row.spellingPlan === 'boolean')
+    && (row.interruptedAt === undefined || (row.status === 'active' && timestamp(row.interruptedAt)))
     && Array.isArray(row.items) && row.items.length > 0 && integer(row.position)
     && (row.status === 'completed' ? row.position === row.items.length && timestamp(row.completedAt)
       : row.status === 'active' && row.position < row.items.length)
     && (row.revealedPosition === undefined || row.revealedPosition === row.position)
     && rows(row.items, (item) => text(item.cardId) && text(item.wordId) && text(item.unitId)
       && (item.textbookId === undefined || text(item.textbookId))
-      && text(item.word) && dimension(item.dimension) && Array.isArray(item.meanings) && item.meanings.length > 0
+      && text(item.word) && dimension(item.dimension) && (!row.spellingPlan || item.dimension === 'spelling')
+      && Array.isArray(item.meanings) && item.meanings.length > 0
       && rows(item.meanings, (meaning) => text(meaning.zh)))
 }
 
@@ -144,7 +149,8 @@ function validReviewLog(row: Row) {
     && dimension(row.dimension) && timestamp(row.reviewedAt) && row.schedulerVersion === reviewSettings.schedulerVersion
     && (row.dimension === 'meaning'
       ? row.source === 'self-recall' && ['again', 'hard', 'good', 'easy'].includes(String(row.grade))
-      : row.source === 'objective-spelling' && text(row.submitted) && typeof row.correct === 'boolean'
+      : row.source === 'objective-spelling' && typeof row.submitted === 'string' && typeof row.correct === 'boolean'
+        && (!!row.submitted.trim() || row.correct === false)
         && row.grade === (row.correct ? 'good' : 'again'))
     && validMemory(row.before) && validMemory(row.after)
 }
@@ -187,10 +193,11 @@ function validReward(row: Row) {
 function validQuest(row: Row) {
   return owned(row) && text(row.userId) && calendarDay(row.day) && row.id === questId(row.userId, row.day)
     && text(row.textbookId) && timestamp(row.createdAt) && integer(row.newLimit) && integer(row.personalLimit)
+    && (row.spellingPlan === undefined || typeof row.spellingPlan === 'boolean')
     && (row.preferredUnitId === undefined || text(row.preferredUnitId))
     && (row.textbookLimit === undefined || (integer(row.textbookLimit) && row.newLimit === row.textbookLimit + row.personalLimit))
     && (row.pressure === 'normal' || row.pressure === 'high' || row.pressure === 'very-high')
-    && rows(row.review, (item) => text(item.cardId) && dimension(item.dimension))
+    && rows(row.review, (item) => text(item.cardId) && dimension(item.dimension) && (!row.spellingPlan || item.dimension === 'spelling'))
     && rows(row.words, (item) => text(item.textbookId) && text(item.unitId) && text(item.wordId)
       && text(item.title) && typeof item.personal === 'boolean')
 }
@@ -212,7 +219,7 @@ function checkLinks(data: BackupData) {
   const cards = new Map(data.reviewCards.map((card) => [card.id, card]))
   const sessions = new Map(data.reviewSessions.map((session) => [session.id, session]))
   const logs = new Map(data.reviewLogs.map((log) => [log.id, log]))
-  const activeReviewScopes = data.reviewSessions.filter((session) => session.status === 'active')
+  const activeReviewScopes = data.reviewSessions.filter((session) => session.status === 'active' && !session.interruptedAt)
     .map((session) => JSON.stringify([session.userId, session.textbookId]))
   const identifiers = [
     data.familyMembers.map((row) => row.id), data.userSettings.map((row) => row.key), data.wordProgress.map(learningKey),
@@ -399,14 +406,14 @@ export function parseBackup(raw: string): { backup: BackupFile; sourceVersion: n
   }
   const savedSummary = summarizeBackup(data)
   const suppliedSummary = file.summary
-  if (sourceVersion === currentBackupVersion && (!isRow(suppliedSummary)
+  if (sourceVersion >= 9 && (!isRow(suppliedSummary)
     || Object.entries(savedSummary).some(([key, count]) => suppliedSummary[key] !== count))) {
     throw new Error('备份摘要与文件中的记录数量不一致。')
   }
   data.userSettings = data.userSettings.filter(portableSetting)
   checkLinks(data)
   data.familyMembers = withDefaultFamily(data.familyMembers)
-  const metadata = sourceVersion === currentBackupVersion ? parseMetadata(file.metadata, data) : buildBackupMetadata(data, [], false)
+  const metadata = sourceVersion >= 9 ? parseMetadata(file.metadata, data) : buildBackupMetadata(data, [], false)
   return { sourceVersion, backup: { app: file.app, backupSchemaVersion: currentBackupVersion, exportedAt: file.exportedAt,
     metadata, summary: summarizeBackup(data), data } }
 }

@@ -2,7 +2,7 @@ import { openStudySession, readDailyWordGoal, readPersonalProgress } from '../..
 import type { SelfRating, StudyMode, StudySession, StudyWord } from '../../types/learning'
 import { PERSONAL_SCOPE } from '../../types/personal-vocabulary'
 import type { Textbook, Unit } from '../../types/textbook'
-import { hasStudyRating, needsStudyPractice, newPersonalWords, remembersBoth, selectNewWords, selectUnitOverview } from './new-words'
+import { hasStudiedWord, needsStudyPractice, newPersonalWords, remembersBoth, selectNewWords, selectUnitOverview } from './new-words'
 
 export async function startStudy(
   userId: string, textbook: Textbook, units: Unit[], unitId: string | undefined, mode: StudyMode,
@@ -44,7 +44,7 @@ export function studyResult(session: StudySession) {
   }
 
   return {
-    learned: session.items.filter(hasStudyRating).length,
+    learned: session.items.filter(hasStudiedWord).length,
     meaning: summarize(session.items.map(({ ratings }) => ratings?.meaning)),
     spelling: summarize(session.items.map(({ ratings }) => ratings?.spelling)),
     bothRemembered: session.items.filter(({ ratings }) => remembersBoth(ratings)).length,

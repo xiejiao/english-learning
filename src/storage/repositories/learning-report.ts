@@ -17,7 +17,7 @@ export function readLearningReport(userId: string) {
     const sessions = await db.reviewSessions.bulkGet([...new Set(logs.map(({ sessionId }) => sessionId))])
     const realSessions = new Set(sessions.flatMap((session) => session && session.userId === userId && !session.isDemo ? [session.id] : []))
     return { progress, studies, assessments, cards, logs: logs.filter(({ sessionId }) => realSessions.has(sessionId)), personal, rewards,
-      questBooks: new Map(quests.map(({ id, textbookId }) => [id, textbookId])) }
+      questBooks: new Map(quests.map(({ id, textbookId }) => [id, textbookId])), quests }
   })
 }
 

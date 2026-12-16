@@ -58,16 +58,16 @@ watch([() => catalog.status, () => catalog.textbook?.id, () => family.activeId],
     </GrowthCard>
 
     <div class="home-grid">
-      <HomeWorld v-if="family.activeId" :key="family.activeId" ref="world" class="home-stage" :student-id="family.activeId"
-        :task-started="taskStarted" :goal-completed="!!learning.quest?.goalCompleted" :day="learning.today"
-        @balance="coins = $event" @tasks="questBoard?.focusHeading()" @badges="growth?.showBadges($event)" />
-
       <aside class="home-quests" aria-label="今日学习">
         <CatalogState>
           <QuestBoard ref="questBoard" />
           <ReviewQueueCard />
         </CatalogState>
       </aside>
+
+      <HomeWorld v-if="family.activeId" :key="family.activeId" ref="world" class="home-stage" :student-id="family.activeId"
+        :task-started="taskStarted" :goal-completed="!!learning.quest?.goalCompleted" :day="learning.today"
+        @balance="coins = $event" @tasks="questBoard?.focusHeading()" @badges="growth?.showBadges($event)" />
 
       <div class="home-tools">
         <section class="game-panel home-unit">
@@ -100,7 +100,7 @@ watch([() => catalog.status, () => catalog.textbook?.id, () => family.activeId],
           <div class="home-tool-heading"><AppIcon name="book" :size="19" /><h2>学习统计</h2></div>
           <dl class="home-stats-values">
             <div class="game-tile"><dt>已学</dt><dd>{{ learning.status === 'ready' ? learning.learnedCount : '—' }}</dd></div>
-            <div class="game-tile"><dt>待练习</dt><dd>{{ learning.status === 'ready' ? learning.pendingCount : '—' }}</dd></div>
+            <div class="game-tile"><dt>待考核</dt><dd>{{ learning.quest?.reviewWork?.pending ?? '—' }}</dd></div>
             <div class="game-tile"><dt>错词</dt><dd>{{ incorrectCount ?? '—' }}</dd></div>
           </dl>
           <p v-if="learning.status === 'ready'" class="home-meta">已浏览 {{ learning.viewedCount }} 个词条</p>
@@ -117,7 +117,7 @@ watch([() => catalog.status, () => catalog.textbook?.id, () => family.activeId],
 <style scoped>
 .home-page, .home-grid, .home-quests, .home-tools { display: grid; gap: 12px; min-width: 0; align-content: start; }
 .home-page { gap: 14px; }
-.home-grid { grid-template-areas: 'world' 'quests' 'tools'; align-items: start; }
+.home-grid { grid-template-areas: 'quests' 'world' 'tools'; align-items: start; }
 .home-stage { grid-area: world; }
 .home-quests { grid-area: quests; }
 .home-tools { grid-area: tools; }

@@ -8,7 +8,7 @@ import StudyBanner from '../components/StudyBanner.vue'
 <template>
   <div class="assessment-page study-flow">
     <RouterLink class="back-link" :to="{ name: 'student-home' }"><AppIcon name="back" :size="17" /> 返回首页</RouterLink>
-    <StudyBanner title="今日复习" icon="clock" />
+    <StudyBanner title="今日考核" icon="clock" />
     <CatalogState><ReviewQueueCard detailed /></CatalogState>
   </div>
 </template>

@@ -1,7 +1,7 @@
 import { defineStore } from 'pinia'
 import { computed, ref, watch } from 'vue'
 import { localReviewDay, reviewVocabulary } from '../services/review/review-queue'
-import { openReview, readReviewOverview, readReviewResult, readReviewSession, revealReviewAnswer, submitReview } from '../storage/repositories/reviews'
+import { loadReviewRound, openReview, readMemoryCards, readReviewOverview, readReviewResult, revealReviewAnswer, submitReview } from '../storage/repositories/reviews'
 import type { ReviewResponse } from '../types/review'
 import { useFamilyStore } from './family'
 import { usePersonalVocabularyStore } from './personal-vocabulary'
@@ -74,7 +74,13 @@ export const useReviewStore = defineStore('review', () => {
 
   return {
     data, loadedScope, overview, scope, status, refresh, start,
-    load: (id: string) => readReviewSession(currentStudent(), id),
+    async memoryCards() {
+      const student = currentStudent()
+      const book = catalog.textbook?.id
+      await personal.load()
+      return book && student === userId.value ? readMemoryCards(student, scopes(book), vocabulary.value, Date.now()) : []
+    },
+    load: (id: string) => loadReviewRound(currentStudent(), id),
     reveal: (id: string, position: number) => revealReviewAnswer(currentStudent(), id, position),
     submit,
     result: (id: string) => readReviewResult(currentStudent(), id),

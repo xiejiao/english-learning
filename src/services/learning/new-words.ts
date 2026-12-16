@@ -44,6 +44,10 @@ export function hasStudyRating(item: StudyWord) {
   return Boolean(item.rating || item.ratings?.meaning || item.ratings?.spelling)
 }
 
+export function hasStudiedWord(item: StudyWord) {
+  return !!item.studiedAt || hasStudyRating(item)
+}
+
 export function activeStudyFor(
   sessions: StudySession[], mode: StudyMode, unitId?: string, assignment?: StudySession['dailyAssignment'],
 ) {
@@ -71,7 +75,7 @@ export function nextStudyPosition(session: StudySession) {
   if (next < session.items.length) return next
   if (session.mode === 'overview') return undefined
 
-  const pending = session.items.findIndex((item, index) => index < session.position && !hasStudyRating(item))
+  const pending = session.items.findIndex((item, index) => index < session.position && !hasStudiedWord(item))
   return pending === -1 ? undefined : pending
 }
 

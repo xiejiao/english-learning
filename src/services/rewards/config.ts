@@ -24,6 +24,10 @@ export const unitTestPerformanceTiers = [
 export const spellingChallengeReward = { enabled: false, threshold: 90, coins: 5, dailyLimit: 1 }
 export const explorationDailyLimit = 3
 export const defaultReviewPolicy: ReviewPolicy = { dailyReviewGoal: 20, highPressure: 15 }
+export function dailyReviewLimits(newWordGoal: number, override?: number) {
+  const max = override ?? Math.min(Number.MAX_SAFE_INTEGER, newWordGoal * 2 + Math.floor(newWordGoal / 2))
+  return { regular: Math.min(max, newWordGoal * 2), max }
+}
 export const studyMinutes = '10～15'
 export const levels = [
   { level: 1, min: 0, title: '新手冒险家' },

@@ -119,7 +119,7 @@ async function start() {
       <template v-else>
         <section class="card assessment-start study-question">
           <h2>综合练习</h2>
-          <p class="muted">混合英译中、中译英拼写和听音辨词。释义有歧义或有效选项不够时，会改出其他可判定的题。</p>
+          <p class="muted">看中文释义，默写教材中的英文单词。</p>
           <RouterLink v-if="!loading && !historyError && unfinished" class="button secondary resume-practice"
             :to="{ name: 'student-practice', params: { sessionId: unfinished.id } }">
             继续上次练习（{{ unfinished.answers.length }} / {{ unfinished.questions.length }}）

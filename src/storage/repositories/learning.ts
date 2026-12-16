@@ -1,9 +1,9 @@
 import Dexie from 'dexie'
 import {
-  activeStudyFor, DAILY_NEW_WORD_GOAL, DEFAULT_PERSONAL_DAILY_LIMIT, firstStudyDay, hasStudyRating, isDailyWordGoal, isPersonalDailyLimit, isSuggestedStudyMinutes, localStudyDay,
-  needsStudyPractice, nextStudyPosition, overviewViewedCount,
+  activeStudyFor, DAILY_NEW_WORD_GOAL, DEFAULT_PERSONAL_DAILY_LIMIT, firstStudyDay, hasStudiedWord, isDailyWordGoal, isPersonalDailyLimit, isSuggestedStudyMinutes, localStudyDay,
+  nextStudyPosition, overviewViewedCount,
 } from '../../services/learning/new-words'
-import type { RecallMode, SelfRating, StudySession, StudySnapshot, StudyWord, WordProgress } from '../../types/learning'
+import type { StudySession, StudySnapshot, StudyWord, WordProgress } from '../../types/learning'
 import { PERSONAL_SCOPE } from '../../types/personal-vocabulary'
 import { db } from '../db'
 import { ensureReviewCards } from './reviews'
@@ -143,35 +143,44 @@ export function moveStudySession(userId: string, id: string, position: number, o
   })
 }
 
-export function rateStudyWord(userId: string, id: string, position: number, mode: RecallMode, rating: SelfRating) {
-  return db.transaction('rw', [db.reviewCards, ...rewardWriteTables], async () => {
+export function completeStudyWord(userId: string, id: string, position: number) {
+  return db.transaction('rw', rewardWriteTables, async () => {
     const session = await readStudySession(userId, id)
-    if (session?.status !== 'active' || session.position !== position) return session
+    if (session?.status !== 'active' || session.mode === 'overview' || session.position !== position) return session
     const item = session.items[position]
     if (!item) return session
 
     const date = new Date()
     const now = date.toISOString()
     const existing = await db.wordProgress.get(wordKey(session, item)) ?? viewedRecord(session, item, now)
-    const lastRatings = { ...existing.lastRatings, [mode]: rating }
-    const progress: WordProgress = {
-      ...existing,
-      firstLearnedAt: existing.firstLearnedAt ?? now,
-      firstLearnedDay: firstStudyDay(existing) ?? localStudyDay(date),
-      firstLearnedFromPersonal: existing.firstLearnedAt ? existing.firstLearnedFromPersonal : item.personal,
-      lastLearnedAt: now,
-      learningCount: (existing.learningCount ?? 0) + (hasStudyRating(item) ? 0 : 1),
-      lastRatings,
-      state: existing.state === 'practice-completed' ? existing.state
-        : needsStudyPractice(lastRatings, existing.lastRating) ? 'pending-practice' : 'learned',
+    if (!hasStudiedWord(item)) {
+      item.studiedAt = now
+      const progress: WordProgress = {
+        ...existing,
+        firstLearnedAt: existing.firstLearnedAt ?? now,
+        firstLearnedDay: firstStudyDay(existing) ?? localStudyDay(date),
+        firstLearnedFromPersonal: existing.firstLearnedAt ? existing.firstLearnedFromPersonal : item.personal,
+        lastLearnedAt: now,
+        learningCount: existing.learningCount + 1,
+        state: existing.state === 'practice-completed' ? existing.state : 'learned',
+      }
+      await db.wordProgress.put(progress)
+      if (!existing.firstLearnedAt) {
+        item.firstLearned = true
+        await ensureReviewCards(progress, date.getTime())
+      }
     }
-    item.ratings = { ...item.ratings, [mode]: rating }
-    if (!existing.firstLearnedAt) item.firstLearned = true
-
-    await db.wordProgress.put(progress)
-    if (!existing.firstLearnedAt) await ensureReviewCards(progress, date.getTime())
+    const next = nextStudyPosition(session)
+    if (next === undefined && session.items.every(hasStudiedWord)) {
+      session.status = 'completed'
+      session.completedAt = now
+    } else if (next !== undefined) {
+      session.position = next
+      await markViewed(session, now)
+    }
     await db.studySessions.put(session)
-    if (!existing.firstLearnedAt && !session.isDemo) await settleDailyRewards(userId, date.getTime())
+    if (session.status === 'completed') await rewardCompletedStudy(session)
+    else if (item.firstLearned && !session.isDemo) await settleDailyRewards(userId, date.getTime())
     return session
   })
 }
@@ -182,7 +191,7 @@ export function finishStudySession(userId: string, id: string) {
     if (session?.status !== 'active' || !session.items.length) return session
     const canFinish = session.mode === 'overview'
       ? overviewViewedCount(session) === session.items.length
-      : session.items.every(hasStudyRating)
+      : session.items.every(hasStudiedWord)
     if (!canFinish) return session
 
     session.status = 'completed'

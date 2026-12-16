@@ -8,8 +8,8 @@ import { startStudy } from '../services/learning/session'
 import { localReviewDay } from '../services/review/review-queue'
 import { materializeDailyWords, prepareDailyQuest, watchDailyQuestUnit } from '../storage/repositories/daily-quests'
 import { rewardDay, rewardWordKey } from '../services/rewards/rules'
-import { finishStudySession, moveStudySession, rateStudyWord, readStudySession, readStudySnapshot, saveDailyWordGoal } from '../storage/repositories/learning'
-import type { RecallMode, SelfRating, StudyMode, StudySnapshot } from '../types/learning'
+import { completeStudyWord, finishStudySession, moveStudySession, readStudySession, readStudySnapshot, saveDailyWordGoal } from '../storage/repositories/learning'
+import type { StudyMode, StudySnapshot } from '../types/learning'
 import type { DailyQuest } from '../types/rewards'
 import type { Unit } from '../types/textbook'
 import { useFamilyStore } from './family'
@@ -18,8 +18,9 @@ import { useReviewStore } from './review'
 import { useTextbookStore } from './textbook'
 
 function assignmentFor(plan?: DailyQuest) {
-  return plan?.preferredUnitId ? {
-    day: plan.day, unitId: plan.preferredUnitId, planKey: JSON.stringify(plan.words.map(rewardWordKey)),
+  const unitId = plan?.preferredUnitId ?? (plan?.spellingPlan ? plan.words[0]?.unitId : undefined)
+  return plan && unitId ? {
+    day: plan.day, unitId, planKey: JSON.stringify(plan.words.map(rewardWordKey)),
   } : undefined
 }
 
@@ -48,8 +49,6 @@ export const useLearningStore = defineStore('learning', () => {
   const latestCompleted = computed(() => current.value?.latestCompleted)
   const learned = computed(() => progress.value.filter((entry) => entry.firstLearnedAt))
   const learnedKeys = computed(() => new Set(learned.value.map((entry) => studyWordKey(entry.unitId, entry.wordId))))
-  const pendingCount = computed(() => learned.value.filter((entry) => entry.state === 'pending-practice').length)
-  const reviewFirst = computed(() => !!(review.overview?.ready || review.overview?.activeId))
   const questSnapshot = shallowRef<Awaited<ReturnType<typeof prepareDailyQuest>>>()
   const questError = ref(false)
   const quest = computed(() => {
@@ -59,6 +58,8 @@ export const useLearningStore = defineStore('learning', () => {
   })
   const dailyAssignment = computed(() => assignmentFor(quest.value?.quest))
   const activeSession = computed(() => activeStudyFor(activeGroups.value, 'new', undefined, dailyAssignment.value))
+  const reviewFirst = computed(() => quest.value?.quest.spellingPlan
+    ? !!quest.value.reviewWork?.initialOldReady : !!(review.overview?.ready || review.overview?.activeId))
   const plannedWords = computed(() => quest.value ? materializeDailyWords(quest.value.quest, catalog.units, personal.studyWords,
     [...learned.value, ...personalProgress.value.filter((word) => word.firstLearnedAt)]) : [])
   const nextWord = computed(() => !reviewFirst.value && review.overview ? plannedWords.value[0] : undefined)
@@ -172,10 +173,11 @@ export const useLearningStore = defineStore('learning', () => {
     if (key !== context.value) return undefined
     if (daily && !queue && (review.status !== 'ready' || !review.overview)) throw new Error('暂时无法确认待复习数量。')
     const due = queue ?? review.overview
-    const todayPlan = daily && !due?.ready && !due?.activeId ? await refreshQuest() : undefined
+    const todayPlan = daily ? await refreshQuest() : undefined
     if (key !== context.value) return undefined
-    if (daily && !todayPlan && !activeSession.value && !due?.ready && !due?.activeId) throw new Error('暂时无法读取今日计划。')
-    const planned = todayPlan
+    const reviewRequired = todayPlan?.quest.spellingPlan ? !!todayPlan.reviewWork?.initialOldReady : !!(due?.ready || due?.activeId)
+    if (daily && !todayPlan && !activeSession.value && !reviewRequired) throw new Error('暂时无法读取今日计划。')
+    const planned = todayPlan && !reviewRequired
       ? materializeDailyWords(todayPlan.quest, catalog.units, personal.studyWords, []) : []
     const assignment = daily ? assignmentFor(todayPlan?.quest ?? quest.value?.quest) : undefined
     const session = await startStudy(userId, textbook, catalog.units, unitId, mode,
@@ -194,12 +196,15 @@ export const useLearningStore = defineStore('learning', () => {
     return session
   }
 
-  async function rate(id: string, position: number, mode: RecallMode, rating: SelfRating) {
+  async function completeWord(id: string, position: number) {
     const userId = studentId.value
     const key = context.value
     if (!userId) return undefined
-    const session = await rateStudyWord(userId, id, position, mode, rating)
-    if (key === context.value) await load()
+    const session = await completeStudyWord(userId, id, position)
+    if (key === context.value) {
+      await load()
+      if (session?.status === 'completed' && key === context.value) void review.refresh()
+    }
     return session
   }
 
@@ -221,11 +226,11 @@ export const useLearningStore = defineStore('learning', () => {
 
   return {
     snapshot, loadedFor, status, dailyGoal, suggestedStudyMinutes, today,
-    activeSession, activeForUnit, latestCompleted, currentUnitId, nextWord, pendingCount, personalActive,
+    activeSession, activeForUnit, latestCompleted, currentUnitId, nextWord, personalActive,
     canLearnPersonal, reviewFirst, reviewReady: computed(() => !!review.overview), quest, questError, refreshQuest,
     reviewLoadError: computed(() => review.status === 'error'),
     viewedCount: computed(() => progress.value.length),
     learnedCount: computed(() => learned.value.length),
-    refreshDay, load, countInUnit, hasNewWords, overviewForUnit, progressForWord, setDailyGoal, start, move, rate, finish, readResult,
+    refreshDay, load, countInUnit, hasNewWords, overviewForUnit, progressForWord, setDailyGoal, start, move, completeWord, finish, readResult,
   }
 })
