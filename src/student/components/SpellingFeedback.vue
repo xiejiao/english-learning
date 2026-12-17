@@ -11,7 +11,7 @@ const props = defineProps<{
 }>()
 const emit = defineEmits<{ advance: [] }>()
 
-const feedbackDuration = 2_000
+const feedbackDuration = 1_000
 watch(() => props.correct && props.autoAdvance, (enabled, _, onCleanup) => {
   if (!enabled) return
   const timer = window.setTimeout(() => emit('advance'), feedbackDuration)

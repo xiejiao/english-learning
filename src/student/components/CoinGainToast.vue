@@ -87,8 +87,8 @@ watch(() => props.studentId, (student, _, onCleanup) => {
 
 <style scoped>
 .coin-toast {
-  position: fixed; inset: auto 0 max(22px, env(safe-area-inset-bottom)) 0; z-index: 1100;
-  display: grid; justify-items: center; padding-inline: 12px; pointer-events: none;
+  position: fixed; inset: 0; z-index: 1100;
+  display: grid; place-items: center; padding-inline: 12px; pointer-events: none;
 }
 .coin-toast-card {
   display: flex; align-items: center; gap: 12px; max-inline-size: 100%;
@@ -106,9 +106,9 @@ watch(() => props.studentId, (student, _, onCleanup) => {
   .coin-toast-card { animation: coin-toast-arrive 2.2s both; }
   .coin-toast-token { animation: coin-toast-turn .55s ease-out; }
   @keyframes coin-toast-arrive {
-    0% { opacity: 0; transform: translateY(15px); }
-    12%, 88% { opacity: 1; transform: translateY(0); }
-    100% { opacity: 0; transform: translateY(-10px); }
+    0% { opacity: 0; transform: scale(.88); }
+    12%, 88% { opacity: 1; transform: scale(1); }
+    100% { opacity: 0; transform: scale(.96); }
   }
   @keyframes coin-toast-turn {
     0% { transform: rotateY(70deg) translateY(-8px); }

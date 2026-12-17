@@ -10,7 +10,6 @@ import { useTextbookStore } from '../../stores/textbook'
 const learning = useLearningStore()
 const catalog = useTextbookStore()
 const assignedUnit = computed(() => catalog.units.find(({ id }) => id === learning.quest?.quest.preferredUnitId))
-const heading = ref<HTMLElement>()
 const editingGoal = ref(false)
 const goalDraft = ref<number | ''>('')
 const goalInput = ref<HTMLInputElement>()
@@ -70,15 +69,13 @@ async function saveGoal() {
   }
 }
 
-function focusHeading() { heading.value?.focus() }
-defineExpose({ focusHeading })
 </script>
 
 <template>
   <section class="quest-board" aria-labelledby="quest-heading">
     <header class="quest-board-heading">
       <AppIcon name="target" :size="21" />
-      <h2 id="quest-heading" ref="heading" tabindex="-1">今日任务</h2>
+      <h2 id="quest-heading">今日任务</h2>
       <span v-if="estimatedMinutes" class="quest-time" title="估算的实际学习用时"><AppIcon name="clock" :size="14" /> 约 {{ estimatedMinutes }} 分钟</span>
     </header>
     <div class="quest-paper">
@@ -171,7 +168,6 @@ defineExpose({ focusHeading })
   border-block: 2px solid var(--game-wood-light);
 }
 .quest-board-heading h2 { font-size: 1.08rem; }
-.quest-board-heading h2:focus-visible { outline-color: var(--game-gold); }
 .quest-time { display: inline-flex; align-items: center; gap: 3px; margin-inline-start: auto; font-size: .8rem; }
 .quest-paper {
   display: grid;

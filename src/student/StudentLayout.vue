@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import ActionLink from '../shared/components/ActionLink.vue'
-import { onBeforeUnmount, onMounted, watch } from 'vue'
+import { computed, onBeforeUnmount, onMounted, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import AppIcon from '../shared/components/AppIcon.vue'
 import { localReviewDay } from '../services/review/review-queue'
@@ -21,15 +21,16 @@ const route = useRoute()
 let reviewTimer: number | undefined
 const navigation = [
   { label: '家园', icon: 'home', name: 'student-home', to: { name: 'student-home' } },
-  { label: '学习', icon: 'book', name: 'student-learn', to: { name: 'student-learn', params: { unitId: '' } } },
+  { label: '学习', icon: 'book', name: 'student-learning', to: { name: 'student-learning' } },
   { label: '单元', icon: 'layers', name: 'student-units', to: { name: 'student-units' } },
 ]
+const activeTab = computed(() => route.name === 'student-home' || route.name === 'student-units' ? route.name : 'student-learning')
 
 watch(() => family.activeId, () => void catalog.load(), { immediate: true })
 watch([() => family.activeId, () => catalog.textbook?.id], () => void learning.load(), { immediate: true })
 watch(() => review.scope, () => void review.refresh(), { immediate: true })
 watch(() => route.fullPath, () => {
-  if (route.name === 'student-home' || route.name === 'student-review') refreshToday()
+  if (route.name === 'student-home' || route.name === 'student-learning' || route.name === 'student-review') refreshToday()
 })
 watch(() => review.overview?.nextDueAt, () => scheduleRefresh())
 
@@ -72,7 +73,7 @@ onBeforeUnmount(() => {
           <span class="game-brand-mark" aria-hidden="true"></span>词汇课间
         </RouterLink>
         <nav class="student-nav game-nav" aria-label="学生端导航">
-          <ActionLink v-for="item in navigation" :key="item.name" :to="item.to" :class="{ 'is-active': route.name === item.name }">
+          <ActionLink v-for="item in navigation" :key="item.name" :to="item.to" :class="{ 'is-active': activeTab === item.name }">
             <AppIcon :name="item.icon" /> {{ item.label }}
           </ActionLink>
         </nav>

@@ -275,6 +275,15 @@
   .student-game .study-flow .review-counts { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media (max-width: 767px) {
+  .student-game .study-banner.review-session-banner { gap: 4px; padding: 4px 8px 6px; }
+  .student-game .review-session-banner .study-banner-heading { gap: 6px; }
+  .student-game .review-session-banner .study-banner-title h1 { font-size: 1rem; }
+  .student-game .review-session-banner .study-banner-icon { width: 26px; }
+  .student-game .review-session-banner .study-banner-icon svg { width: 16px; height: 16px; }
+  .student-game .review-session-banner :is(.study-banner-title p, .demo-tag, .study-banner-progress) { font-size: .75rem; }
+  .student-game .review-session-banner .demo-tag { padding: 2px 6px; }
+  .student-game .review-session-banner .study-banner-progress { row-gap: 2px; line-height: 1.25; }
+  .student-game .review-session-banner .game-progress { height: 6px; border-width: 1px; }
   .student-game:has(.study-flow input[lang="en"]:not([readonly]):focus) .game-nav { visibility: hidden; }
 }
 @media (prefers-reduced-motion: no-preference) {

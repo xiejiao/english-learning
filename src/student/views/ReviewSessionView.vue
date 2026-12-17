@@ -110,7 +110,7 @@ async function next() {
 
 <template>
   <div class="assessment-page study-flow">
-    <StudyBanner icon="clock" title="今日考核" :demo="session?.isDemo"
+    <StudyBanner class="review-session-banner" icon="clock" title="今日考核" :demo="session?.isDemo"
       :subtitle="item?.textbookId === PERSONAL_SCOPE ? '我的生词本' : undefined"
       :progress="session ? { label: item ? (item.dimension === 'meaning' ? '词义回忆' : '拼写回忆') : '本轮已完成',
         position: item ? (feedback ? feedback.position + 1 : session.position + 1) : session.position,
@@ -202,6 +202,9 @@ async function next() {
   text-underline-offset: 3px;
 }
 .review-exit:focus-visible { outline-color: var(--game-gold); }
+@media (max-width: 767px) {
+  .review-exit { min-height: 34px; font-size: .8rem; }
+}
 .review-instruction { font-size: .9rem; font-weight: 600; line-height: 1.45; }
 .review-word { font-size: clamp(2.35rem, 7vw, 3rem); }
 .review-meanings { color: var(--game-forest-deep); font-size: clamp(1.5rem, 4.5vw, 2rem); font-weight: 700; line-height: 1.4; }

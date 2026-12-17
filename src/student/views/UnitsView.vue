@@ -5,7 +5,6 @@ import AppIcon from '../../shared/components/AppIcon.vue'
 import CatalogState from '../../shared/components/CatalogState.vue'
 import { useLearningStore } from '../../stores/learning'
 import { useTextbookStore } from '../../stores/textbook'
-import StudyBanner from '../components/StudyBanner.vue'
 
 const catalog = useTextbookStore()
 const learning = useLearningStore()
@@ -21,7 +20,7 @@ const units = computed(() => catalog.units.map((unit) => ({
 
 <template>
   <div class="study-flow unit-catalog-page">
-    <StudyBanner title="选择单元" icon="layers" :subtitle="bookSummary" :demo="!!bookSummary && catalog.textbook?.isDemo" />
+    <h1 v-if="bookSummary" class="unit-book-summary">{{ bookSummary }}</h1>
     <CatalogState>
       <div v-if="units.length" class="unit-list">
         <article v-for="{ unit, learned, current } in units" :key="unit.id" class="game-panel unit-entry" :class="{ 'is-current': current }">
@@ -62,6 +61,7 @@ const units = computed(() => catalog.units.map((unit) => ({
 
 <style scoped>
 .study-flow.unit-catalog-page { max-width: 980px; }
+.unit-book-summary { padding-inline: 4px; font-size: 1rem; }
 .unit-list { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
 .unit-entry { display: grid; grid-template-rows: auto 1fr; }
 .unit-entry-heading {

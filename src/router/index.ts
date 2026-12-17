@@ -26,6 +26,7 @@ export const router = createRouter({
       meta: { role: 'student' },
       children: [
         { path: 'home', name: 'student-home', component: () => import('../student/views/StudentHome.vue') },
+        { path: 'learning', name: 'student-learning', component: () => import('../student/views/StudentLearning.vue') },
         { path: 'personal-vocabulary', name: 'student-personal-vocabulary', component: () => import('../shared/views/PersonalVocabularyView.vue') },
         { path: 'personal-vocabulary/learn', name: 'student-personal-learn', component: () => import('../student/views/LearnView.vue') },
         { path: 'units', name: 'student-units', component: () => import('../student/views/UnitsView.vue') },

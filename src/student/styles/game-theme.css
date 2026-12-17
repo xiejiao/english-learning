@@ -120,6 +120,14 @@
   box-shadow: inset 0 2px var(--game-warm-white), inset 0 -2px var(--game-parchment-shade);
 }
 
+@media (max-width: 767px) {
+  .student-game .student-main {
+    width: auto;
+    margin-left: max(4px, env(safe-area-inset-left));
+    margin-right: max(4px, env(safe-area-inset-right));
+  }
+}
+
 @media (min-width: 768px) {
   .student-game .game-nav { border: 0; background: transparent; }
 }

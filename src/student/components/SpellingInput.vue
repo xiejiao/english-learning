@@ -74,7 +74,7 @@ defineExpose({ focus })
   gap: var(--key-gap);
 }
 .keyboard-row button {
-  flex: 0 1 calc(10% - var(--key-gap));
+  flex: 0 1 calc((100% - 9 * var(--key-gap)) / 10);
   min-width: 0;
   min-height: 52px;
   padding: 0;
@@ -97,9 +97,9 @@ defineExpose({ focus })
 
 @media (max-width: 600px) {
   .spelling-keyboard {
-    --key-gap: 3px;
-    width: calc(100% + 16px);
-    margin-inline: -8px;
+    --key-gap: 2px;
+    width: calc(100% + 20px);
+    margin-inline: -10px;
   }
 }
 </style>
