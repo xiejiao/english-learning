@@ -1,3 +1,5 @@
+:root { --student-page-background: #f1f0de; }
+
 .student-game {
   --game-ink: #282a21;
   --game-muted: #5e5b47;
@@ -9,7 +11,7 @@
   --game-leaf: #a4bf68;
   --game-leaf-light: #dbe8b1;
   --game-sky: #dceae4;
-  --game-sky-light: #f1f0de;
+  --game-sky-light: var(--student-page-background);
   --game-wood: #764f36;
   --game-wood-dark: #503822;
   --game-wood-light: #a87850;
@@ -25,7 +27,10 @@
   --game-number-font: ui-monospace, 'Cascadia Mono', Consolas, monospace;
   min-height: 100vh;
   min-height: 100dvh;
-  background: linear-gradient(180deg, var(--game-sky) 0, var(--game-sky-light) min(68vh, 540px), var(--game-sky-light) 100%);
+  color-scheme: light;
+  color-scheme: only light;
+  background-color: var(--game-sky-light);
+  background-image: linear-gradient(180deg, var(--game-sky) 0, var(--game-sky-light) min(68vh, 540px), var(--game-sky-light) 100%);
 }
 
 .student-game :focus-visible { outline-color: var(--game-grass); }
@@ -120,11 +125,23 @@
   box-shadow: inset 0 2px var(--game-warm-white), inset 0 -2px var(--game-parchment-shade);
 }
 
-@media (max-width: 767px) {
+@media (max-width: 767px), (pointer: coarse) and (max-width: 1024px) {
+  html:has(.student-game) {
+    color-scheme: only light;
+    background-color: var(--student-page-background);
+  }
+  .student-game { background-image: none; }
+
   .student-game .student-main {
     width: auto;
-    margin-left: max(4px, env(safe-area-inset-left));
-    margin-right: max(4px, env(safe-area-inset-right));
+    margin-left: 4px;
+    margin-right: 4px;
+    margin-left: max(4px, env(safe-area-inset-left, 0px));
+    margin-right: max(4px, env(safe-area-inset-right, 0px));
+  }
+  .student-game .student-main > .study-flow,
+  .student-game .student-main > .learning-page {
+    max-width: none;
   }
 }
 
