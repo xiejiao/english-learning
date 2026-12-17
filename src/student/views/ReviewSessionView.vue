@@ -3,11 +3,11 @@ import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { withPartOfSpeech } from '../../services/textbook/part-of-speech'
 import { createPronunciationPlayer } from '../../services/textbook/pronunciation'
-import AppIcon from '../../shared/components/AppIcon.vue'
 import { useReviewStore } from '../../stores/review'
 import { PERSONAL_SCOPE } from '../../types/personal-vocabulary'
 import type { ReviewGrade, ReviewLog, ReviewResponse, ReviewSession } from '../../types/review'
 import SpellingInput from '../components/SpellingInput.vue'
+import SpellingFeedback from '../components/SpellingFeedback.vue'
 import StudyBanner from '../components/StudyBanner.vue'
 import StudyFeedback from '../components/StudyFeedback.vue'
 
@@ -110,12 +110,15 @@ async function next() {
 
 <template>
   <div class="assessment-page study-flow">
-    <RouterLink class="back-link" :to="{ name: 'student-review' }"><AppIcon name="back" :size="17" /> 退出复习</RouterLink>
-    <StudyBanner v-if="session" icon="clock" title="今日考核" :demo="session.isDemo"
+    <StudyBanner icon="clock" title="今日考核" :demo="session?.isDemo"
       :subtitle="item?.textbookId === PERSONAL_SCOPE ? '我的生词本' : undefined"
-      :progress="{ label: item ? (item.dimension === 'meaning' ? '词义回忆' : '拼写回忆') : '本轮已完成',
+      :progress="session ? { label: item ? (item.dimension === 'meaning' ? '词义回忆' : '拼写回忆') : '本轮已完成',
         position: item ? (feedback ? feedback.position + 1 : session.position + 1) : session.position,
-        value: session.position, max: session.items.length }" />
+        value: session.position, max: session.items.length } : undefined">
+      <template #heading-action>
+        <RouterLink class="review-exit" :to="{ name: 'student-review' }">退出复习</RouterLink>
+      </template>
+    </StudyBanner>
     <p v-if="loading" class="card state" role="status">正在读取复习进度…</p>
     <div v-else-if="loadError" class="card state" role="alert">
       <p>复习进度读取失败。</p>
@@ -149,29 +152,31 @@ async function next() {
         </div>
       </template>
       <template v-else>
-        <h2 ref="heading" class="muted review-instruction" tabindex="-1">根据中文释义输入英文</h2>
+        <h2 v-if="!feedback" ref="heading" class="muted review-instruction" tabindex="-1">根据中文释义输入英文</h2>
         <ul class="meanings review-meanings">
           <li v-for="(meaning, index) in item.meanings" :key="index">{{ withPartOfSpeech(meaning.zh, meaning.partOfSpeech) }}</li>
         </ul>
         <form v-if="!feedback" class="assessment-spelling" @submit.prevent="submit({ dimension: 'spelling', spelling })">
           <label for="review-spelling">英文拼写</label>
           <SpellingInput id="review-spelling" ref="spellingInput" v-model="spelling" :disabled="busy" />
-          <div class="actions">
+          <div class="actions spelling-actions">
+            <button class="button secondary" type="button" :disabled="busy"
+              @click="submit({ dimension: 'spelling', spelling: '', forgot: true })">想不起来</button>
             <button class="button primary" type="submit" :disabled="busy || !spelling.trim()" :aria-busy="busy || undefined">
               {{ busy ? '正在保存…' : '提交拼写' }}
             </button>
-            <button class="button secondary" type="button" :disabled="busy"
-              @click="submit({ dimension: 'spelling', spelling: '', forgot: true })">想不起来</button>
           </div>
         </form>
       </template>
-      <StudyFeedback v-if="feedback" :key="feedback.id"
-        :tone="feedback.source === 'objective-spelling' ? (feedback.correct ? 'success' : 'retry') : 'neutral'"
-        :title="feedback.source === 'objective-spelling' ? (feedback.correct ? '拼写正确' : feedback.submitted ? '拼写有出入' : '这次没想起来') : '词义评分已保存'">
-        <p v-if="feedback.source === 'self-recall'">{{ grades.find(({ value }) => value === feedback?.grade)?.text }}</p>
-        <p v-if="feedback.source === 'objective-spelling' && !feedback.correct && feedback.submitted">你的答案：<span lang="en">{{ feedback.submitted }}</span></p>
-        <p v-if="feedback.source === 'objective-spelling'">正确拼写：<strong class="review-answer" lang="en">{{ item.word }}</strong></p>
-        <button v-if="feedback.correct === false" class="button secondary" type="button" @click="playAnswer">播放正确读音</button>
+      <SpellingFeedback v-if="feedback?.source === 'objective-spelling'" :word="item.word" :correct="feedback.correct === true"
+        :submitted="feedback.submitted" :message="feedback.submitted ? undefined : '这次没想起来'"
+        :auto-advance="session.status !== 'completed'" @advance="next">
+        <template v-if="feedback.correct === false" #default>
+          <button class="button secondary" type="button" @click="playAnswer">播放正确读音</button>
+        </template>
+      </SpellingFeedback>
+      <StudyFeedback v-else-if="feedback" :key="feedback.id" tone="neutral" title="词义评分已保存">
+        <p>{{ grades.find(({ value }) => value === feedback?.grade)?.text }}</p>
       </StudyFeedback>
       <div v-if="feedback" ref="feedbackActions" class="actions review-feedback-actions">
         <RouterLink v-if="session.status === 'completed'" class="button primary" :to="resultRoute">查看复习结果</RouterLink>
@@ -183,9 +188,22 @@ async function next() {
 </template>
 
 <style scoped>
+.review-exit {
+  display: inline-flex;
+  flex: none;
+  align-self: start;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 4px;
+  color: var(--game-gold);
+  font-size: .875rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.review-exit:focus-visible { outline-color: var(--game-gold); }
 .review-instruction { font-size: .9rem; font-weight: 600; line-height: 1.45; }
 .review-word { font-size: clamp(2.35rem, 7vw, 3rem); }
 .review-meanings { color: var(--game-forest-deep); font-size: clamp(1.5rem, 4.5vw, 2rem); font-weight: 700; line-height: 1.4; }
-.review-answer { font-size: clamp(1.25rem, 3.8vw, 1.65rem); }
 .review-feedback-actions { justify-content: flex-end; }
 </style>

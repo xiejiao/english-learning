@@ -104,7 +104,7 @@ progress::-moz-progress-bar { background: var(--color-primary); border-radius: i
 .member-form .actions { margin-top: 8px; }
 .family-note { margin-top: 22px; color: var(--color-text-secondary); text-align: center; font-size: .875rem; }
 
-.student-main { padding-block: 24px calc(90px + env(safe-area-inset-bottom)); }
+.student-main { padding-block: 8px calc(90px + env(safe-area-inset-bottom)); }
 .student-nav { z-index: 2; display: flex; gap: 5px; padding: 5px var(--space-page-mobile) calc(5px + env(safe-area-inset-bottom)); position: fixed; inset: auto 0 0; border-top: 1px solid var(--color-border); background: var(--color-surface); }
 .student-nav :is(a, span) { display: flex; flex: 1 1 0; min-height: 50px; align-items: center; justify-content: center; flex-direction: column; gap: 2px; border-radius: 10px; color: #526078; font-size: .875rem; font-weight: 700; }
 .student-nav span[aria-disabled] { color: #748097; }
@@ -285,7 +285,7 @@ progress::-moz-progress-bar { background: var(--color-primary); border-radius: i
   .family-page { padding-top: 76px; }
   .family-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
   .member-card { min-height: 166px; }
-  .student-main { padding-block: 36px; }
+  .student-main { padding-block: 12px 36px; }
   .student-nav { position: static; padding: 0; background: transparent; border: 0; gap: 7px; }
   .student-nav :is(a, span) { flex-direction: row; gap: 7px; padding: 0 14px; min-height: 44px; }
   .student-greeting { margin-bottom: 22px; }

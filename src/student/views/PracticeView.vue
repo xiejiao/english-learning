@@ -9,6 +9,7 @@ import AppIcon from '../../shared/components/AppIcon.vue'
 import type { SkipReason } from '../../types/assessment'
 import { useAssessmentSession } from '../assessment/use-session'
 import SpellingInput from '../components/SpellingInput.vue'
+import SpellingFeedback from '../components/SpellingFeedback.vue'
 import StudyBanner from '../components/StudyBanner.vue'
 import StudyFeedback from '../components/StudyFeedback.vue'
 
@@ -171,22 +172,26 @@ async function next() {
           </button>
         </fieldset>
 
-        <StudyFeedback v-if="response" :key="index"
+        <SpellingFeedback v-if="question.kind === 'spelling' && response"
+          :word="question.correctAnswer" :correct="response.correct" :submitted="response.skipReason ? undefined : response.value"
+          :message="response.skipReason === 'audio-unavailable' ? '因发音不可用已跳过' : response.skipReason ? '已跳过' : undefined"
+          :auto-advance="canAdvance" @advance="next" />
+        <StudyFeedback v-else-if="response" :key="index"
           :tone="response.skipReason ? 'neutral' : response.correct ? 'success' : 'retry'"
           :title="response.skipReason === 'audio-unavailable' ? '因发音不可用已跳过' : response.skipReason ? '已跳过' : response.correct ? '答对了' : '答案有出入'">
           <p v-if="!response.correct && !response.skipReason">你的答案：{{ assessmentAnswerLabel(question, response.value) }}</p>
           <p>正确答案：{{ assessmentAnswerLabel(question, question.correctAnswer) }}</p>
         </StudyFeedback>
         <p v-if="saveError" class="assessment-error" role="alert">{{ saveError }}</p>
-        <div class="actions">
+        <div class="actions" :class="{ 'spelling-actions': !response && question.kind === 'spelling' }">
           <template v-if="!response">
+            <p v-if="question.kind !== 'spelling' && saving" class="muted" role="status">{{ savingLabel }}</p>
+            <button class="button secondary" type="button" :disabled="saving"
+              @click="submit('', audioError ? 'audio-unavailable' : 'student-skipped')">跳过本题</button>
             <button v-if="question.kind === 'spelling'" class="button primary" type="submit"
               :disabled="saving || !answer.trim()" :aria-busy="saving || undefined">
               {{ saving ? savingLabel : '提交答案' }}
             </button>
-            <p v-else-if="saving" class="muted" role="status">{{ savingLabel }}</p>
-            <button class="button secondary" type="button" :disabled="saving"
-              @click="submit('', audioError ? 'audio-unavailable' : 'student-skipped')">跳过本题</button>
           </template>
           <ActionLink v-else-if="session.completedAt" class="button primary" :to="resultRoute">查看成绩</ActionLink>
           <button v-else ref="nextButton" type="button" class="button primary" :disabled="!canAdvance" @click="next">下一题</button>

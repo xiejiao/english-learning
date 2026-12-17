@@ -58,10 +58,11 @@ defineExpose({ focus })
 
 <style scoped>
 .spelling-keyboard {
+  --key-gap: 4px;
   display: grid;
-  gap: 4px;
+  gap: 6px;
   width: 100%;
-  max-width: 30rem;
+  max-width: 36rem;
   min-width: 0;
   margin: 0 auto;
   padding: 0;
@@ -70,26 +71,35 @@ defineExpose({ focus })
 .keyboard-row {
   display: flex;
   justify-content: center;
-  gap: 4px;
+  gap: var(--key-gap);
 }
 .keyboard-row button {
-  flex: 0 1 calc(10% - 4px);
+  flex: 0 1 calc(10% - var(--key-gap));
   min-width: 0;
-  min-height: 40px;
+  min-height: 52px;
   padding: 0;
   border: 1px solid var(--game-stone-edge);
   border-radius: 4px;
   background: var(--study-paper);
   color: var(--game-ink);
   font: inherit;
+  font-size: 1.25rem;
   font-weight: 700;
   touch-action: manipulation;
 }
 .keyboard-row button:active { background: var(--game-leaf-light); }
 .keyboard-row button:disabled { opacity: .55; }
 .keyboard-row .keyboard-mode,
-.keyboard-row .keyboard-delete { flex-basis: 16%; background: var(--game-stone); }
+.keyboard-row .keyboard-delete { flex-basis: 18%; background: var(--game-stone); }
 .keyboard-row .keyboard-mode,
-.keyboard-row .keyboard-space { font-size: .8rem; }
+.keyboard-row .keyboard-space { font-size: .95rem; }
 .keyboard-row .keyboard-space { flex-basis: 34%; }
+
+@media (max-width: 600px) {
+  .spelling-keyboard {
+    --key-gap: 3px;
+    width: calc(100% + 16px);
+    margin-inline: -8px;
+  }
+}
 </style>

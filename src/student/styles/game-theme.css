@@ -122,5 +122,4 @@
 
 @media (min-width: 768px) {
   .student-game .game-nav { border: 0; background: transparent; }
-  .student-game .student-main { padding-block-start: 22px; }
 }

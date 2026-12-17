@@ -227,6 +227,18 @@
 }
 .student-game .study-flow .practice-count input { max-width: 120px; }
 .student-game .study-flow .assessment-spelling input:focus { border-color: var(--game-grass); }
+.student-game .study-flow .spelling-actions button[type="submit"] { margin-inline-start: auto; }
+.student-game .study-flow .spelling-actions .button.secondary:not(:disabled) {
+  background: var(--game-gold);
+  border-color: var(--game-gold-dark);
+  color: var(--game-ink);
+  box-shadow: inset 0 2px var(--game-warm-white);
+}
+.student-game .study-flow .spelling-actions .button.primary:disabled {
+  background: var(--game-leaf-light);
+  border-color: var(--game-stone-edge);
+  color: var(--game-forest);
+}
 .student-game .study-review-grades { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
 
 .student-game .study-feedback {

@@ -19,6 +19,7 @@ defineProps<{
         <p v-if="subtitle">{{ subtitle }}</p>
       </div>
       <span v-if="demo" class="demo-tag">演示数据</span>
+      <slot name="heading-action" />
     </div>
     <div v-if="progress" class="study-banner-progress">
       <span>{{ progress.label }}</span>
