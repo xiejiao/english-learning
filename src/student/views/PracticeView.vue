@@ -8,6 +8,7 @@ import ActionLink from '../../shared/components/ActionLink.vue'
 import AppIcon from '../../shared/components/AppIcon.vue'
 import type { SkipReason } from '../../types/assessment'
 import { useAssessmentSession } from '../assessment/use-session'
+import SpellingInput from '../components/SpellingInput.vue'
 import StudyBanner from '../components/StudyBanner.vue'
 import StudyFeedback from '../components/StudyFeedback.vue'
 
@@ -22,7 +23,7 @@ const played = ref(false)
 const player = createPronunciationPlayer()
 let audioTimeout: number | undefined
 const promptHeading = ref<HTMLElement>()
-const spellingInput = ref<HTMLInputElement>()
+const spellingInput = ref<InstanceType<typeof SpellingInput>>()
 const nextButton = ref<HTMLButtonElement>()
 const response = computed(() => session.value?.answers[index.value])
 const savingLabel = computed(() => index.value + 1 === session.value?.questions.length ? '正在交卷…' : '正在保存…')
@@ -156,17 +157,7 @@ async function next() {
         <template v-if="question.kind === 'spelling'">
           <div v-if="!response" class="assessment-spelling">
             <label for="spelling-answer">根据中文释义输入英文</label>
-            <input
-              id="spelling-answer"
-              ref="spellingInput"
-              v-model="answer"
-              lang="en"
-              :readonly="saving"
-              autocomplete="off"
-              autocapitalize="off"
-              autocorrect="off"
-              :spellcheck="false"
-            />
+            <SpellingInput id="spelling-answer" ref="spellingInput" v-model="answer" :disabled="saving" />
           </div>
         </template>
         <fieldset v-else-if="question.kind === 'en-zh' || question.kind === 'listening'"

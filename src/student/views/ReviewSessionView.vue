@@ -7,6 +7,7 @@ import AppIcon from '../../shared/components/AppIcon.vue'
 import { useReviewStore } from '../../stores/review'
 import { PERSONAL_SCOPE } from '../../types/personal-vocabulary'
 import type { ReviewGrade, ReviewLog, ReviewResponse, ReviewSession } from '../../types/review'
+import SpellingInput from '../components/SpellingInput.vue'
 import StudyBanner from '../components/StudyBanner.vue'
 import StudyFeedback from '../components/StudyFeedback.vue'
 
@@ -17,7 +18,7 @@ const player = createPronunciationPlayer()
 const session = ref<ReviewSession>()
 const feedback = ref<ReviewLog>()
 const spelling = ref('')
-const spellingInput = ref<HTMLInputElement>()
+const spellingInput = ref<InstanceType<typeof SpellingInput>>()
 const feedbackActions = ref<HTMLDivElement>()
 const heading = ref<HTMLElement>()
 const loading = ref(true)
@@ -154,8 +155,7 @@ async function next() {
         </ul>
         <form v-if="!feedback" class="assessment-spelling" @submit.prevent="submit({ dimension: 'spelling', spelling })">
           <label for="review-spelling">英文拼写</label>
-          <input id="review-spelling" ref="spellingInput" v-model="spelling" lang="en" autocomplete="off" autocapitalize="off"
-            autocorrect="off" :spellcheck="false" :readonly="busy" />
+          <SpellingInput id="review-spelling" ref="spellingInput" v-model="spelling" :disabled="busy" />
           <div class="actions">
             <button class="button primary" type="submit" :disabled="busy || !spelling.trim()" :aria-busy="busy || undefined">
               {{ busy ? '正在保存…' : '提交拼写' }}
