@@ -4,12 +4,14 @@ import { useRouter } from 'vue-router'
 import MemberAvatar from '../../shared/components/MemberAvatar.vue'
 import { useFamilyStore } from '../../stores/family'
 import { useLearningStore } from '../../stores/learning'
+import { useTextbookStore } from '../../stores/textbook'
 import GrowthCard from '../components/GrowthCard.vue'
 import HomeWorld from '../components/HomeWorld.vue'
 
 const router = useRouter()
 const family = useFamilyStore()
 const learning = useLearningStore()
+const catalog = useTextbookStore()
 const taskStarted = computed(() => {
   const progress = learning.quest?.progress
   return !!(progress?.textbook || progress?.personal || progress?.meaning || progress?.spelling)
@@ -35,7 +37,7 @@ function showLearning() {
       </template>
     </GrowthCard>
 
-    <HomeWorld v-if="family.activeId" :key="family.activeId" ref="world" :student-id="family.activeId"
+    <HomeWorld v-if="family.activeId" :key="family.activeId" ref="world" :student-id="family.activeId" :textbook-id="catalog.textbook?.id"
       :task-started="taskStarted" :goal-completed="!!learning.quest?.goalCompleted" :day="learning.today"
       @balance="coins = $event" @tasks="showLearning" @badges="growth?.showBadges($event)" />
   </div>

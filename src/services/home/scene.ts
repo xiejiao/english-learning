@@ -1,6 +1,6 @@
 import type { HomeItemType, HomeSlotType } from '../../types/home'
 import { houseSlotId } from './catalog'
-import { scenePosition } from './projection'
+import { homeViewport, scenePosition } from './projection'
 import { starterPet } from './pet'
 
 export const sceneBackground = 'meadow'
@@ -13,6 +13,8 @@ export interface SceneObject {
   width: number
   height: number
   groundInset?: number
+  scale?: number
+  emptyMarkerColor?: string
 }
 
 export interface SceneSlot extends SceneObject {
@@ -44,6 +46,60 @@ export const sceneCharacters = [
   { id: 'merchant', label: '打开商店', assetId: 'merchant', role: 'shop', u: 8.1, v: 4.15, width: 63, height: 58 },
   { id: 'keeper', label: '查看守护者的勋章', assetId: 'keeper', role: 'badges', u: 8.35, v: 8.1, width: 30, height: 36 },
 ] as const
+
+export interface HomeSceneLayout {
+  title: string
+  background: string
+  viewport: typeof homeViewport & { scaleX?: number; scaleY?: number }
+  slots: readonly SceneSlot[]
+  landscape: readonly SceneObject[]
+  initialHouseDecorations?: readonly SceneObject[]
+  characters: readonly (SceneObject & Pick<(typeof sceneCharacters)[number], 'label' | 'role'>)[]
+  petAssetId: string
+}
+
+const meadowLayout: HomeSceneLayout = {
+  title: '斜视方块家园场景',
+  background: sceneBackground,
+  viewport: homeViewport,
+  slots: sceneSlots,
+  landscape,
+  characters: sceneCharacters,
+  petAssetId: starterPet.assetId,
+}
+
+const mountainPositions: Record<string, Partial<SceneObject>> = {
+  [houseSlotId]: { u: 4.7, v: 3.95 },
+  garden: { u: 5.9, v: 13.1, scale: .65, emptyMarkerColor: '#567f4b' },
+  'path-side': { u: 12.5, v: 10.6, scale: .65, height: 38, emptyMarkerColor: '#987037' },
+  'rest-corner': { u: 13, v: 15, scale: .65, emptyMarkerColor: '#577785' },
+  [starterPet.slotId]: { u: 3, v: 9.45, width: 49, height: 38, groundInset: 5 },
+  guide: { u: 3.4, v: 6.55 },
+  keeper: { u: 8.45, v: 15.35 },
+  merchant: { u: 10.2, v: 14 },
+}
+
+const mountainLayout: HomeSceneLayout = {
+  title: '八年级上册山地村落',
+  background: 'mountain',
+  viewport: { x: 88, y: 27, width: 276, height: 365, scaleX: .88, scaleY: 1.04 },
+  slots: sceneSlots.map((slot) => ({ ...slot, ...mountainPositions[slot.id] })),
+  characters: sceneCharacters.map((character) => ({ ...character, ...mountainPositions[character.id] })),
+  landscape: [
+    { id: 'mountain-pine-west', assetId: 'pine', u: 1.45, v: 5, width: 46, height: 64 },
+    { id: 'mountain-pine-east', assetId: 'pine', u: 7.3, v: 1.3, width: 46, height: 64 },
+    { id: 'mountain-stone', assetId: 'stone', u: 2.85, v: 7.2, width: 25, height: 18 },
+  ],
+  initialHouseDecorations: [
+    { id: 'mountain-building-wood', assetId: 'wood', u: 7.05, v: 5.2, width: 24, height: 18 },
+    { id: 'mountain-building-flowers', assetId: 'bluebell', u: 7.55, v: 5.47, width: 32, height: 28 },
+  ],
+  petAssetId: 'starter-calf',
+}
+
+export function homeSceneForTextbook(textbookId?: string) {
+  return textbookId === 'fltrp-grade-8-upper' ? mountainLayout : meadowLayout
+}
 
 export function sceneObjectBounds(object: SceneObject) {
   const [x, y] = scenePosition(object.u, object.v)

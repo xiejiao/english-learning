@@ -3,7 +3,7 @@ import { computed, nextTick, ref, shallowRef, watch } from 'vue'
 import AppIcon from '../../shared/components/AppIcon.vue'
 import { homeItem, homeItems, homeItemTypes, houseSlotId, houseUpgrades, type HomeItem } from '../../services/home/catalog'
 import { petNameLimit, starterPet, validPetName } from '../../services/home/pet'
-import { guideMessages, homeDialogues, sceneCharacters, sceneSlots } from '../../services/home/scene'
+import { guideMessages, homeDialogues, homeSceneForTextbook, sceneCharacters, sceneSlots } from '../../services/home/scene'
 import { buyHomeItem, readHome, refundHomeItem, saveHomePet, setHomeDecoration, upgradeHome, watchHome } from '../../storage/repositories/home'
 import CoinLedger from './CoinLedger.vue'
 import GameDialog from './GameDialog.vue'
@@ -12,7 +12,7 @@ import GameItemSlot from './GameItemSlot.vue'
 import HomeSprite from './HomeSprite.vue'
 import WorldScene from './WorldScene.vue'
 
-const props = defineProps<{ studentId: string; taskStarted: boolean; goalCompleted: boolean; day: string }>()
+const props = defineProps<{ studentId: string; textbookId?: string; taskStarted: boolean; goalCompleted: boolean; day: string }>()
 const emit = defineEmits<{ balance: [coins?: number]; tasks: []; badges: [keeper: boolean] }>()
 const snapshot = shallowRef<Awaited<ReturnType<typeof readHome>>>()
 const panel = ref<'shop' | 'bag' | 'coins' | 'slot' | 'guide' | 'pet'>()
@@ -30,6 +30,7 @@ const loadError = ref(false)
 const retry = ref(0)
 const notice = ref('')
 const busy = ref(false)
+const layout = computed(() => homeSceneForTextbook(props.textbookId))
 const order = ref<{ itemId: string; requestId: string; revision: number }>()
 const pendingRefund = ref<{ itemId: string; purchaseId: string; coins: number; revision: number }>()
 const pendingUpgrade = ref<{ target: string; revision: number }>()
@@ -125,7 +126,10 @@ function activate(id: string) {
 }
 
 function greetPet() {
-  petReaction.value = starterPet.reactions[reactionCount++ % starterPet.reactions.length]
+  const reactions = layout.value.petAssetId === 'starter-calf'
+    ? ['轻轻哞了一声。', '抬起头看了看你。', '晃了晃耳朵。']
+    : starterPet.reactions
+  petReaction.value = reactions[reactionCount++ % reactions.length]
 }
 
 async function showTasks() {
@@ -255,7 +259,7 @@ defineExpose({ dialogAnchor })
           <p>家园读取失败。</p>
           <button class="button game-button" type="button" @click="retry++">重新读取</button>
         </div>
-        <WorldScene v-else-if="snapshot" :placements="snapshot.state.slots" :pet="snapshot.pet" :active="active" @activate="activate" />
+        <WorldScene v-else-if="snapshot" :layout="layout" :placements="snapshot.state.slots" :pet="snapshot.pet" :active="active" @activate="activate" />
         <p v-else class="world-loading" role="status">正在读取家园…</p>
         <div class="world-dock" role="group" aria-label="家园快捷操作">
           <button class="button game-button" type="button" :disabled="!snapshot || busy" aria-haspopup="dialog" :aria-expanded="panel === 'shop'"
@@ -272,7 +276,7 @@ defineExpose({ dialogAnchor })
     <GameDialog :open="!!panel && !!snapshot" :anchor="dialogAnchor" :title="speaker" :busy="busy" @dismiss="open(undefined)">
       <template #portrait>
         <HomeSprite v-if="character" :asset-id="character.assetId" :frame="character" />
-        <HomeSprite v-else-if="panel === 'pet'" :asset-id="starterPet.assetId" />
+        <HomeSprite v-else-if="panel === 'pet'" :asset-id="layout.petAssetId" />
         <HomeSprite v-else-if="slotItem" :asset-id="slotItem.assetId" :frame="slot" />
         <AppIcon v-else :name="panel === 'bag' ? 'layers' : panel === 'coins' ? 'spark' : 'home'" :size="23" />
       </template>

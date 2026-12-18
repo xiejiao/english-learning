@@ -1,5 +1,5 @@
 import { islandSize, project, sceneOrigin, scenePosition, sceneSize, type Point } from './projection'
-import { sceneObjectBounds, type SceneObject } from './scene'
+import { sceneObjectBounds, type HomeSceneLayout, type SceneObject } from './scene'
 import { starterPet } from './pet'
 
 type Paint = (ctx: CanvasRenderingContext2D) => void
@@ -34,10 +34,38 @@ const timber = ['#d4a56d', '#b67c49', '#875b43'] as const
 const darkTimber = ['#a07957', '#855d40', '#65483b'] as const
 const stone = ['#c1c9b6', '#9aa899', '#75877f'] as const
 const foliage = ['#91b76f', '#588a5d', '#386950'] as const
+const grassTop = ['#99be74', '#90b66a', '#87ad62'] as const
 
 function pathTile(u: number, v: number) {
   return (u === 4 && v >= 5) || (v === 6 && u >= 3 && u <= 9)
     || (u === 8 && v >= 3 && v <= 6) || (u === 7 && v >= 7 && v <= 9)
+}
+
+function islandLayers(ctx: CanvasRenderingContext2D, width: number, depth: number) {
+  block(ctx, 0, 0, width, depth, -31, -26, ['#78837d', '#5f726e', '#4b6664'])
+  block(ctx, 0, 0, width, depth, -26, -7, ['#ad8e67', '#9b7958', '#785d50'])
+  block(ctx, 0, 0, width, depth, -7, 0, ['#90b76b', '#759d59', '#547b52'])
+}
+
+function soilDetails(ctx: CanvasRenderingContext2D, width: number, depth: number) {
+  for (let u = 0; u < width; u++) {
+    front(ctx, u + .19, depth, .28, -19, -15, u % 2 ? '#b88864' : '#846b55')
+  }
+  for (let v = 0; v < depth; v++) {
+    side(ctx, width, v + .44, .30, -23, -19, v % 2 ? '#98765b' : '#685950')
+  }
+}
+
+function grassDetails(ctx: CanvasRenderingContext2D, u: number, v: number, seed: number) {
+  if (seed % 3 !== 0) return
+  const [x, y] = project(u + .35, v + .42)
+  ctx.fillStyle = '#648e54'
+  ctx.fillRect(x, y - 3, 2, 4)
+  ctx.fillRect(x + 2, y - 5, 2, 6)
+  if (seed > 5) {
+    ctx.fillStyle = seed > 9 ? '#fff2bf' : '#e6a78c'
+    ctx.fillRect(x + 1, y - 7, 4, 3)
+  }
 }
 
 function meadow(ctx: CanvasRenderingContext2D) {
@@ -63,9 +91,7 @@ function meadow(ctx: CanvasRenderingContext2D) {
   ctx.globalAlpha = 1
   ctx.save()
   ctx.translate(...sceneOrigin)
-  block(ctx, 0, 0, islandSize, islandSize, -31, -26, ['#78837d', '#5f726e', '#4b6664'])
-  block(ctx, 0, 0, islandSize, islandSize, -26, -7, ['#ad8e67', '#9b7958', '#785d50'])
-  block(ctx, 0, 0, islandSize, islandSize, -7, 0, ['#90b76b', '#759d59', '#547b52'])
+  islandLayers(ctx, islandSize, islandSize)
   for (let u = 0; u < islandSize; u++) {
     for (let v = 0; v < islandSize; v++) {
       const seed = (u * 71 + v * 43 + u * v * 3) % 13
@@ -74,23 +100,99 @@ function meadow(ctx: CanvasRenderingContext2D) {
         top(ctx, u + 0.21, v + 0.24, 0.24, 0.19, 0, '#e3ca95')
         if (seed % 2) top(ctx, u + 0.59, v + 0.60, 0.17, 0.18, 0, '#bd9d6c')
       } else {
-        top(ctx, u, v, 1, 1, 0, seed < 4 ? '#99be74' : seed < 9 ? '#90b66a' : '#87ad62')
-        if (seed % 3 === 0) {
-          const [x, y] = project(u + 0.35, v + 0.42)
-          ctx.fillStyle = '#648e54'
-          ctx.fillRect(x, y - 3, 2, 4)
-          ctx.fillRect(x + 2, y - 5, 2, 6)
-          if (seed > 5) {
-            ctx.fillStyle = seed > 9 ? '#fff2bf' : '#e6a78c'
-            ctx.fillRect(x + 1, y - 7, 4, 3)
-          }
-        }
+        top(ctx, u, v, 1, 1, 0, grassTop[seed < 4 ? 0 : seed < 9 ? 1 : 2])
+        grassDetails(ctx, u, v, seed)
       }
     }
-    front(ctx, u + 0.19, islandSize, 0.28, -19, -15, u % 2 ? '#b88864' : '#846b55')
-    side(ctx, islandSize, u + 0.44, 0.30, -23, -19, u % 2 ? '#98765b' : '#685950')
+  }
+  soilDetails(ctx, islandSize, islandSize)
+  ctx.restore()
+}
+
+function mountain(ctx: CanvasRenderingContext2D, viewport: HomeSceneLayout['viewport']) {
+  const { x, y, width, height, scaleX = 1, scaleY = 1 } = viewport
+  const sky = ctx.createLinearGradient(0, y, 0, y + height / scaleY)
+  sky.addColorStop(0, '#aec8d3')
+  sky.addColorStop(1, '#eee9d2')
+  ctx.fillStyle = sky
+  ctx.fillRect(x, y, width / scaleX, height / scaleY)
+
+  const rock = ['#9aaba2', '#aeb4a1', '#acaa98']
+  const planks = ['#c89760', '#b98552', '#cc9c68', '#bc8c5d']
+  const siteWidth = 14
+  const siteDepth = 18
+  ctx.save()
+  ctx.translate(...sceneOrigin)
+  islandLayers(ctx, siteWidth, siteDepth)
+  for (let u = 0; u < siteWidth; u++) {
+    for (let v = 0; v < siteDepth; v++) {
+      const rocky = u + v < 5 && (u < 2 || v < 2)
+      const path = v === 6 || v === 12 || (u === 4 && v >= 4 && v <= 8) || (u === 10 && v >= 6 && v <= 13)
+      const woodenPath = path && !rocky
+      const palette = rocky ? rock : grassTop
+      top(ctx, u, v, 1, 1, 0, woodenPath ? '#936138' : palette[(u * 5 + v * 7) % 3]!)
+      if (woodenPath) {
+        for (let row = 0; row < 3; row++) {
+          const across = v + row * .33
+          const plank = planks[(u + v + row) % planks.length]!
+          top(ctx, u + .025, across, .95, .30, .1, plank)
+          top(ctx, u + .14 + row * .09, across + .08, .42, .024, .2, '#a57448')
+        }
+      } else if (!rocky) {
+        grassDetails(ctx, u, v, (u * 71 + v * 43 + u * v * 3) % 13)
+      }
+    }
+  }
+  soilDetails(ctx, siteWidth, siteDepth)
+  for (const [u, v, w, d, height] of [[0, 0, 2.3, 3, 33], [1.8, .5, 2, 1.7, 22], [.5, 2.5, 1.9, 2, 17]] as const) {
+    block(ctx, u, v, w, d, 0, height, ['#c4c8b3', '#a3aa96', '#788b82'])
   }
   ctx.restore()
+}
+
+function calf(ctx: CanvasRenderingContext2D) {
+  const pixels = (color: string, x: number, y: number, w: number, h: number) => {
+    ctx.fillStyle = color
+    ctx.fillRect(x * 3 - 22, y * 3 - 32, w * 3, h * 3)
+  }
+  ctx.fillStyle = '#405132'
+  ctx.globalAlpha = .23
+  ctx.beginPath()
+  ctx.ellipse(0, 3, 17, 6, 0, 0, Math.PI * 2)
+  ctx.fill()
+  ctx.globalAlpha = 1
+  const cream = '#ffefd3'
+  const shade = '#d7b79c'
+  const brown = '#95654d'
+  const dark = '#674736'
+  pixels(shade, 4, 7, 2, 3)
+  pixels(shade, 9, 7, 2, 3)
+  pixels(dark, 4, 9, 2, 1)
+  pixels(dark, 9, 9, 2, 1)
+  pixels(shade, 1, 4, 2, 1)
+  pixels(brown, 0, 5, 1, 2)
+  pixels(shade, 2, 4, 10, 5)
+  pixels(cream, 3, 3, 8, 4)
+  pixels(cream, 2, 4, 10, 3)
+  pixels(brown, 3, 3, 3, 3)
+  pixels(brown, 4, 6, 2, 1)
+  pixels(shade, 3, 8, 2, 3)
+  pixels(shade, 8, 8, 2, 3)
+  pixels(dark, 3, 10, 2, 1)
+  pixels(dark, 8, 10, 2, 1)
+  pixels('#d3b183', 9, 0, 1, 2)
+  pixels('#d3b183', 14, 0, 1, 2)
+  pixels(brown, 8, 2, 2, 2)
+  pixels(brown, 14, 2, 2, 2)
+  pixels(shade, 9, 2, 6, 6)
+  pixels(cream, 10, 1, 4, 6)
+  pixels(cream, 9, 2, 5, 3)
+  pixels('#4e392d', 10, 3, 1, 1)
+  pixels('#4e392d', 13, 3, 1, 1)
+  pixels('#cc8978', 9, 5, 6, 3)
+  pixels('#f2b59f', 9, 5, 6, 2)
+  pixels('#995d56', 10, 6, 1, 1)
+  pixels('#995d56', 13, 6, 1, 1)
 }
 
 function house(ctx: CanvasRenderingContext2D, variant: number) {
@@ -191,6 +293,7 @@ function flowers(ctx: CanvasRenderingContext2D, warm: boolean) {
 }
 
 const sprites: Record<string, Paint> = {
+  'starter-calf': calf,
   [starterPet.assetId]: (ctx) => {
     ctx.scale(1.25, 1.25)
     const coat = ['#efad68', '#d17c41', '#a75436'] as const
@@ -266,8 +369,12 @@ export function loadHomeAsset(id: string) {
   return request
 }
 
-export function drawHomeBackground(ctx: CanvasRenderingContext2D, replacement?: HTMLImageElement) {
-  if (replacement) ctx.drawImage(replacement, 0, 0, sceneSize.width, sceneSize.height)
+export function drawHomeBackground(ctx: CanvasRenderingContext2D, layout: HomeSceneLayout, replacement?: HTMLImageElement) {
+  if (replacement && layout.background === 'mountain') {
+    const { x, y, width, height, scaleX = 1, scaleY = 1 } = layout.viewport
+    ctx.drawImage(replacement, x, y, width / scaleX, height / scaleY)
+  } else if (replacement) ctx.drawImage(replacement, 0, 0, sceneSize.width, sceneSize.height)
+  else if (layout.background === 'mountain') mountain(ctx, layout.viewport)
   else meadow(ctx)
 }
 
@@ -280,8 +387,14 @@ export function drawHomeObject(ctx: CanvasRenderingContext2D, object: SceneObjec
   const [x, y] = scenePosition(object.u, object.v)
   ctx.save()
   ctx.translate(x, y)
+  if (object.scale) ctx.scale(object.scale, object.scale)
   if (object.assetId) {
     sprites[object.assetId]?.(ctx)
+  } else if (object.emptyMarkerColor) {
+    top(ctx, -.4, -.4, .8, .8, 1, '#f2da99')
+    top(ctx, -.29, -.29, .58, .58, 2, object.emptyMarkerColor)
+    top(ctx, -.19, -.045, .38, .09, 2.1, '#fff8de')
+    top(ctx, -.045, -.19, .09, .38, 2.1, '#fff8de')
   } else {
     block(ctx, -0.43, -0.43, 0.86, 0.86, 0, 3, ['#eddfae', '#c0ab81', '#9b8969'])
     top(ctx, -0.25, -0.065, 0.5, 0.13, 3.01, '#6d765d')
