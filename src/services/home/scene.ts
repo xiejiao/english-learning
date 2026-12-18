@@ -82,7 +82,7 @@ const mountainPositions: Record<string, Partial<SceneObject>> = {
 const mountainLayout: HomeSceneLayout = {
   title: '八年级上册山地村落',
   background: 'mountain',
-  viewport: { x: 88, y: 27, width: 276, height: 365, scaleX: .88, scaleY: 1.04 },
+  viewport: { x: 88, y: 27, width: 276, height: 305, scaleX: .88, scaleY: 1.04 },
   slots: sceneSlots.map((slot) => ({ ...slot, ...mountainPositions[slot.id] })),
   characters: sceneCharacters.map((character) => ({ ...character, ...mountainPositions[character.id] })),
   landscape: [

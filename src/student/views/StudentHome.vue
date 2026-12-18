@@ -44,7 +44,7 @@ function showLearning() {
 </template>
 
 <style scoped>
-.home-page { display: grid; gap: 14px; min-width: 0; align-content: start; }
+.home-page { display: grid; min-width: 0; align-content: start; }
 .home-identity { grid-area: identity; display: flex; align-items: center; min-width: 0; gap: 7px; }
 .home-identity :deep(.avatar) {
   width: 35px;
