@@ -32,13 +32,13 @@ watch(() => review.scope, () => void review.refresh(), { immediate: true })
 watch(() => route.fullPath, () => {
   if (route.name === 'student-home' || route.name === 'student-learning' || route.name === 'student-review') refreshToday()
 })
-watch(() => review.overview?.nextDueAt, () => scheduleRefresh())
+watch([() => review.overview?.nextDueAt, () => learning.quest?.reviewWork?.nextAt], () => scheduleRefresh())
 
 function scheduleRefresh(now = Date.now()) {
   window.clearTimeout(reviewTimer)
   const midnight = localReviewDay(now).end
-  const nextDue = review.overview?.nextDueAt
-  const next = nextDue !== undefined && nextDue > now ? Math.min(nextDue, midnight) : midnight
+  const next = [review.overview?.nextDueAt, learning.quest?.reviewWork?.nextAt]
+    .reduce<number>((earliest, due) => due !== undefined && due > now ? Math.min(earliest, due) : earliest, midnight)
   reviewTimer = window.setTimeout(refreshToday, Math.max(0, next - now) + 20)
 }
 

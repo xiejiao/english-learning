@@ -1,34 +1,8 @@
-import { islandSize, project, sceneOrigin, scenePosition, sceneSize, type Point } from './projection'
+import { mountainSprites } from './mountain-sprites'
+import { islandSize, project, sceneOrigin, scenePosition, sceneSize } from './projection'
 import { sceneObjectBounds, type HomeSceneLayout, type SceneObject } from './scene'
 import { starterPet } from './pet'
-
-type Paint = (ctx: CanvasRenderingContext2D) => void
-
-function polygon(ctx: CanvasRenderingContext2D, color: string, points: Point[]) {
-  ctx.fillStyle = color
-  ctx.beginPath()
-  points.forEach(([x, y], index) => index ? ctx.lineTo(x, y) : ctx.moveTo(x, y))
-  ctx.closePath()
-  ctx.fill()
-}
-
-function top(ctx: CanvasRenderingContext2D, u: number, v: number, w: number, d: number, z: number, color: string) {
-  polygon(ctx, color, [project(u, v, z), project(u + w, v, z), project(u + w, v + d, z), project(u, v + d, z)])
-}
-
-function front(ctx: CanvasRenderingContext2D, u: number, v: number, w: number, low: number, high: number, color: string) {
-  polygon(ctx, color, [project(u, v, low), project(u + w, v, low), project(u + w, v, high), project(u, v, high)])
-}
-
-function side(ctx: CanvasRenderingContext2D, u: number, v: number, d: number, low: number, high: number, color: string) {
-  polygon(ctx, color, [project(u, v, low), project(u, v + d, low), project(u, v + d, high), project(u, v, high)])
-}
-
-function block(ctx: CanvasRenderingContext2D, u: number, v: number, w: number, d: number, low: number, high: number, colors: readonly [string, string, string]) {
-  front(ctx, u, v + d, w, low, high, colors[1])
-  side(ctx, u + w, v, d, low, high, colors[2])
-  top(ctx, u, v, w, d, high, colors[0])
-}
+import { block, front, polygon, side, top, type Paint } from './sprite-paint'
 
 const timber = ['#d4a56d', '#b67c49', '#875b43'] as const
 const darkTimber = ['#a07957', '#855d40', '#65483b'] as const
@@ -119,7 +93,7 @@ function mountain(ctx: CanvasRenderingContext2D, viewport: HomeSceneLayout['view
 
   const rock = ['#9aaba2', '#aeb4a1', '#acaa98']
   const planks = ['#c89760', '#b98552', '#cc9c68', '#bc8c5d']
-  const siteWidth = 14
+  const siteWidth = 16
   const siteDepth = 18
   ctx.save()
   ctx.translate(...sceneOrigin)
@@ -293,6 +267,7 @@ function flowers(ctx: CanvasRenderingContext2D, warm: boolean) {
 }
 
 const sprites: Record<string, Paint> = {
+  ...mountainSprites,
   'starter-calf': calf,
   [starterPet.assetId]: (ctx) => {
     ctx.scale(1.25, 1.25)

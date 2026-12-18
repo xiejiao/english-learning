@@ -131,7 +131,7 @@ async function next() {
     </div>
     <div v-else-if="session.status === 'completed' && !feedback" class="card state">
       <p>本轮复习已完成。</p>
-      <RouterLink class="button primary" :to="resultRoute">查看复习结果</RouterLink>
+      <RouterLink class="button primary" :to="resultRoute">查看本轮结果与剩余任务</RouterLink>
     </div>
     <section v-else-if="item" class="card assessment-question study-question" :data-dimension="item.dimension"
       @keydown.enter="ignoreHeldEnter">
@@ -179,7 +179,7 @@ async function next() {
         <p>{{ grades.find(({ value }) => value === feedback?.grade)?.text }}</p>
       </StudyFeedback>
       <div v-if="feedback" ref="feedbackActions" class="actions review-feedback-actions">
-        <RouterLink v-if="session.status === 'completed'" class="button primary" :to="resultRoute">查看复习结果</RouterLink>
+        <RouterLink v-if="session.status === 'completed'" class="button primary" :to="resultRoute">查看本轮结果与剩余任务</RouterLink>
         <button v-else class="button primary" type="button" @click="next">下一页</button>
       </div>
       <p v-if="error" class="assessment-error" role="alert">{{ error }}</p>

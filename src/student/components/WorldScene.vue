@@ -2,27 +2,45 @@
 import { computed, ref, watch } from 'vue'
 import type { CSSProperties } from 'vue'
 import { drawHomeBackground, drawHomeObject, loadHomeAsset } from '../../services/home/artwork'
-import { homeItem, houseSlotId, initialHouse } from '../../services/home/catalog'
+import { homeItem, houseSlotId } from '../../services/home/catalog'
 import { starterPet } from '../../services/home/pet'
-import { sceneObjectBounds, type HomeSceneLayout, type SceneObject } from '../../services/home/scene'
+import { scenePosition } from '../../services/home/projection'
+import { compareSceneDepth, sceneObjectBounds, type HomeSceneLayout } from '../../services/home/scene'
 import type { HomePetState, HomeSlotState } from '../../types/home'
 
 const props = defineProps<{ layout: HomeSceneLayout; placements: HomeSlotState[]; pet: HomePetState; active?: string }>()
 const emit = defineEmits<{ activate: [id: string] }>()
 const canvas = ref<HTMLCanvasElement>()
-const depth = (object: SceneObject) => object.u + object.v
-const slots = computed(() => props.layout.slots.filter((slot) => slot.allowedItemTypes.length > 0))
+const houseStage = computed(() => {
+  const house = props.placements.find(({ slotId }) => slotId === houseSlotId)
+  return props.layout.houseStages?.[house?.currentItemId ?? '']
+})
+const slots = computed(() => props.layout.slots.filter((slot) => slot.allowedItemTypes.length > 0)
+  .map((slot) => slot.id === houseSlotId && houseStage.value ? { ...slot, ...houseStage.value.building } : slot))
 const petObject = computed(() => {
   const petSlot = props.layout.slots.find(({ id }) => id === starterPet.slotId)
   return petSlot && props.pet.visible ? { ...petSlot, label: props.pet.name, assetId: props.layout.petAssetId } : undefined
 })
 const objects = computed(() => [...slots.value, ...props.layout.characters, ...(petObject.value ? [petObject.value] : [])]
-  .sort((a, b) => depth(a) - depth(b)))
+  .sort(compareSceneDepth))
 let drawing = 0
 
-function hotspot(object: SceneObject): CSSProperties {
+function placedItem(slotId: string) {
+  return homeItem(props.placements.find((entry) => entry.slotId === slotId)?.currentItemId)
+}
+
+function hotspot(object: (typeof objects.value)[number]): CSSProperties {
   const { x, y } = sceneObjectBounds(object)
   const { x: left, y: top, width, height, scaleX = 1, scaleY = 1 } = props.layout.viewport
+  if ('slotType' in object && object.slotType !== 'house' && object.slotType !== 'pet' && !placedItem(object.id)) {
+    const [groundX, groundY] = scenePosition(object.u, object.v)
+    return {
+      left: `${(groundX - left) * scaleX / width * 100}%`,
+      top: `${(groundY - 2 - top) * scaleY / height * 100}%`,
+      width: '44px',
+      height: '44px',
+    }
+  }
   return {
     left: `${(x + object.width / 2 - left) * scaleX / width * 100}%`,
     top: `${(y + object.height / 2 - top) * scaleY / height * 100}%`,
@@ -36,16 +54,12 @@ async function render() {
   const ctx = canvas.value?.getContext('2d')
   if (!ctx) return
   const layout = props.layout
-  const house = props.placements.find(({ slotId }) => slotId === houseSlotId)
   const layer = [
     ...layout.landscape, ...layout.characters,
-    ...(house?.currentItemId === initialHouse ? layout.initialHouseDecorations ?? [] : []),
-    ...slots.value.map((slot) => {
-      const item = props.placements.find(({ slotId }) => slotId === slot.id)
-      return { ...slot, assetId: homeItem(item?.currentItemId)?.assetId }
-    }),
+    ...(houseStage.value?.scenery ?? []),
+    ...slots.value.map((slot) => ({ ...slot, assetId: slot.assetId ?? placedItem(slot.id)?.assetId })),
     ...(petObject.value ? [petObject.value] : []),
-  ].sort((a, b) => depth(a) - depth(b))
+  ].sort(compareSceneDepth)
   const ids = [...new Set([layout.background, ...layer.flatMap((object) => object.assetId ? [object.assetId] : [])])]
   const assets = new Map(await Promise.all(ids.map(async (id) => [id, await loadHomeAsset(id)] as const)))
   if (version !== drawing) return
@@ -64,9 +78,9 @@ async function render() {
 
 function objectLabel(object: (typeof objects.value)[number]) {
   if (object.id === starterPet.slotId) return `和${props.pet.name}打招呼`
+  if (object.id === houseSlotId && houseStage.value) return `房屋，${houseStage.value.label}`
   if (!('slotType' in object)) return object.label
-  const placement = props.placements.find(({ slotId }) => slotId === object.id)
-  const item = homeItem(placement?.currentItemId)
+  const item = placedItem(object.id)
   return item ? `${object.label}，${item.label}` : `${object.label}，空位`
 }
 

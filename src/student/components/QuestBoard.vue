@@ -6,6 +6,7 @@ import { isDailyWordGoal } from '../../services/learning/new-words'
 import { studyMinutes } from '../../services/rewards/config'
 import { useLearningStore } from '../../stores/learning'
 import { useTextbookStore } from '../../stores/textbook'
+import DailyCheckInStatus from './DailyCheckInStatus.vue'
 
 const learning = useLearningStore()
 const catalog = useTextbookStore()
@@ -19,7 +20,6 @@ const canLearn = computed(() => learning.status === 'ready' && !!(learning.activ
 const reviewFirst = computed(() => learning.reviewFirst && !learning.activeSession)
 const work = computed(() => learning.quest?.reviewWork)
 const useReview = computed(() => reviewFirst.value || (!canLearn.value && !!work.value?.pending))
-const reviewWait = computed(() => work.value?.nextAt ? new Intl.DateTimeFormat('zh-CN', { hour: '2-digit', minute: '2-digit' }).format(work.value.nextAt) : '')
 const estimatedMinutes = computed(() => {
   if (learning.suggestedStudyMinutes) return learning.suggestedStudyMinutes
   const plan = learning.quest?.quest
@@ -79,6 +79,7 @@ async function saveGoal() {
       <span v-if="estimatedMinutes" class="quest-time" title="估算的实际学习用时"><AppIcon name="clock" :size="14" /> 约 {{ estimatedMinutes }} 分钟</span>
     </header>
     <div class="quest-paper">
+      <DailyCheckInStatus />
       <div class="actions quest-actions">
         <ActionLink v-if="useReview || canLearn" class="button game-button primary"
           :to="useReview ? { name: 'student-review' } : { name: 'student-learn', params: { unitId: '' } }">
@@ -122,14 +123,10 @@ async function saveGoal() {
         <p v-if="goalError" class="quest-error" role="alert">{{ goalError }}</p>
       </form>
 
-      <p v-if="learning.quest?.goalCompleted" class="quest-success" role="status"><AppIcon name="check" :size="18" /> 今日目标已达成</p>
-      <p v-else-if="learning.quest?.quest.pressure === 'high'" class="quest-note">今天优先处理到期旧词，新词名额已减少。</p>
-      <p v-else-if="learning.quest?.quest.pressure === 'very-high'" class="quest-note">复习量较大，今日优先完成复习。</p>
-      <p v-if="work?.initialNew || work?.followUp" class="quest-note" role="status">
-        <span v-if="work.initialNew">新词待首考 {{ work.initialNew }} 个。 </span>
-        <span v-if="work.followUp">今日待巩固 {{ work.followUp }} 个。</span>
-        <span v-if="work.nextAt && !work.ready">最早 {{ reviewWait }} 可做。</span>
-      </p>
+      <template v-if="!learning.quest?.goalCompleted">
+        <p v-if="learning.quest?.quest.pressure === 'high'" class="quest-note">今天优先处理到期旧词，新词名额已减少。</p>
+        <p v-else-if="learning.quest?.quest.pressure === 'very-high'" class="quest-note">复习量较大，今日优先完成复习。</p>
+      </template>
       <div v-if="learning.status === 'error'" class="quest-note" role="alert">
         <p>暂时无法读取学习进度。</p>
         <button type="button" class="button game-button" @click="learning.load">重新读取</button>
@@ -221,5 +218,4 @@ async function saveGoal() {
 .quest-note { color: var(--game-muted); font-size: .88rem; }
 .quest-note .button { margin-top: 5px; }
 .quest-error { color: var(--game-warning); }
-.quest-success { display: flex; align-items: center; gap: 5px; color: var(--game-forest); font-weight: 700; }
 </style>

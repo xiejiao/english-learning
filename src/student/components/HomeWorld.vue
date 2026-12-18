@@ -34,6 +34,7 @@ const layout = computed(() => homeSceneForTextbook(props.textbookId))
 const order = ref<{ itemId: string; requestId: string; revision: number }>()
 const pendingRefund = ref<{ itemId: string; purchaseId: string; coins: number; revision: number }>()
 const pendingUpgrade = ref<{ target: string; revision: number }>()
+const pendingPlacement = ref<HomeItem>()
 const shopItems = homeItems.filter(({ price }) => !!price)
 const inventory = computed(() => {
   const current = snapshot.value
@@ -42,6 +43,16 @@ const inventory = computed(() => {
   })) ?? []
 })
 const counts = computed(() => new Map(snapshot.value?.inventory.map(({ itemId, quantity }) => [itemId, quantity])))
+const placementSlots = (item: HomeItem) => layout.value.slots.filter(({ allowedItemTypes, unlockLevel }) =>
+  (snapshot.value?.level ?? 0) >= unlockLevel && allowedItemTypes.includes(item.type))
+const placementChoices = computed(() => {
+  const item = pendingPlacement.value
+  if (!item) return []
+  return placementSlots(item).map((location) => ({
+    ...location,
+    current: homeItem(snapshot.value?.state.slots.find(({ slotId }) => slotId === location.id)?.currentItemId),
+  }))
+})
 const slot = computed(() => sceneSlots.find(({ id }) => id === active.value))
 const slotItem = computed(() => homeItem(snapshot.value?.state.slots.find(({ slotId }) => slotId === active.value)?.currentItemId))
 const offered = computed(() => homeItems.filter((item) =>
@@ -49,6 +60,14 @@ const offered = computed(() => homeItems.filter((item) =>
 const house = computed(() => homeItem(snapshot.value?.state.slots.find(({ slotId }) => slotId === houseSlotId)?.currentItemId))
 const upgrade = computed(() => houseUpgrades.find(({ from }) => from === house.value?.id))
 const nextHouse = computed(() => homeItem(upgrade.value?.to))
+const houseStage = computed(() => layout.value.houseStages?.[house.value?.id ?? ''])
+const nextHouseStage = computed(() => layout.value.houseStages?.[nextHouse.value?.id ?? ''])
+const housePreview = computed(() => houseStage.value ? [houseStage.value.building, ...houseStage.value.scenery] : undefined)
+const nextHousePreview = computed(() => nextHouseStage.value ? [nextHouseStage.value.building, ...nextHouseStage.value.scenery] : undefined)
+const pendingUpgradeName = computed(() => {
+  const target = pendingUpgrade.value?.target
+  return layout.value.houseStages?.[target ?? '']?.label ?? homeItem(target)?.label
+})
 const canUpgrade = computed(() => !!upgrade.value && (snapshot.value?.level ?? 0) >= upgrade.value.level
   && (snapshot.value?.coins ?? 0) >= upgrade.value.coins
   && upgrade.value.cost.every(({ itemId, quantity }) => (counts.value.get(itemId) ?? 0) >= quantity))
@@ -77,6 +96,7 @@ watch([() => props.studentId, retry], ([userId], _, onCleanup) => {
   order.value = undefined
   pendingRefund.value = undefined
   pendingUpgrade.value = undefined
+  pendingPlacement.value = undefined
   error.value = ''
   notice.value = ''
   reactionCount = 0
@@ -101,6 +121,7 @@ function open(next: typeof panel.value, object = '') {
   order.value = undefined
   pendingRefund.value = undefined
   pendingUpgrade.value = undefined
+  pendingPlacement.value = undefined
   error.value = ''
   notice.value = ''
   if (next === 'pet' && snapshot.value) {
@@ -174,6 +195,7 @@ async function change(action: (userId: string, revision: number) => Promise<unkn
       order.value = undefined
       pendingRefund.value = undefined
       pendingUpgrade.value = undefined
+      pendingPlacement.value = undefined
       void nextTick(() => response.value?.focus())
     }
   }
@@ -212,10 +234,16 @@ function confirmRefund() {
     `已退回 1 件${item.label}，${selection.coins} 金币已退回。`)
 }
 
-function decorate(itemId: string | null) {
-  if (!slot.value) return
-  const id = slot.value.id
-  void change((userId, revision) => setHomeDecoration(userId, id, itemId, revision),
+function beginPlacement(item: HomeItem) {
+  if (busy.value || !(counts.value.get(item.id) ?? 0) || !placementSlots(item).length) return
+  notice.value = ''
+  error.value = ''
+  pendingPlacement.value = item
+  void nextTick(() => confirmation.value?.focus())
+}
+
+function decorate(slotId: string, itemId: string | null) {
+  void change((userId, revision) => setHomeDecoration(userId, slotId, itemId, revision),
     itemId ? '装饰已放置。' : '已移除装饰并放回背包。')
 }
 
@@ -228,8 +256,9 @@ function beginUpgrade() {
 function confirmUpgrade() {
   const selection = pendingUpgrade.value
   if (!selection) return
+  const name = layout.value.houseStages?.[selection.target]?.label ?? homeItem(selection.target)?.label
   void change((userId) => upgradeHome(userId, selection.target, selection.revision),
-    `房屋已升级为${homeItem(selection.target)?.label}。`)
+    `房屋已升级为${name}。`)
 }
 
 function savePet() {
@@ -252,7 +281,7 @@ defineExpose({ dialogAnchor })
     <div class="world-frame">
       <header class="world-frame-heading">
         <div><AppIcon name="home" :size="20" /><h2 id="world-title">我的家园</h2></div>
-        <span v-if="house">{{ house.label }}</span>
+        <span v-if="house">{{ houseStage?.label ?? house.label }}</span>
       </header>
       <div ref="dialogAnchor">
         <div v-if="loadError" class="world-loading" role="alert">
@@ -277,6 +306,8 @@ defineExpose({ dialogAnchor })
       <template #portrait>
         <HomeSprite v-if="character" :asset-id="character.assetId" :frame="character" />
         <HomeSprite v-else-if="panel === 'pet'" :asset-id="layout.petAssetId" />
+        <HomeSprite v-else-if="slot?.slotType === 'house' && houseStage?.building.assetId"
+          :asset-id="houseStage.building.assetId" :frame="houseStage.building" />
         <HomeSprite v-else-if="slotItem" :asset-id="slotItem.assetId" :frame="slot" />
         <AppIcon v-else :name="panel === 'bag' ? 'layers' : panel === 'coins' ? 'spark' : 'home'" :size="23" />
       </template>
@@ -318,20 +349,39 @@ defineExpose({ dialogAnchor })
         </template>
 
         <template v-else-if="panel === 'bag'">
-          <template v-if="pendingRefund && selectedRefundItem">
+          <template v-if="pendingPlacement">
+            <p ref="confirmation" class="game-speech" tabindex="-1">把{{ pendingPlacement.label }}放在哪里？</p>
+            <ul class="game-item-grid">
+              <li v-for="location in placementChoices" :key="location.id">
+                <GameItemSlot :label="location.label" :asset-id="location.current?.assetId">
+                  <p v-if="location.current" class="muted">当前摆放：{{ location.current.label }}</p>
+                  <button class="button game-button" type="button" :disabled="busy || location.current?.id === pendingPlacement?.id"
+                    @click="pendingPlacement && decorate(location.id, pendingPlacement.id)">
+                    {{ location.current?.id === pendingPlacement.id ? '已摆放' : location.current ? '替换并放回旧物' : '放到这里' }}
+                  </button>
+                </GameItemSlot>
+              </li>
+            </ul>
+            <div class="actions game-replies">
+              <button class="button game-button" type="button" :disabled="busy" @click="pendingPlacement = undefined">返回背包</button>
+            </div>
+          </template>
+          <template v-else-if="pendingRefund && selectedRefundItem">
             <p ref="confirmation" class="game-speech" tabindex="-1">退回 1 件{{ selectedRefundItem.label }}，拿回 {{ pendingRefund.coins }} 金币？</p>
             <div class="actions game-replies">
               <button class="button game-button" type="button" :disabled="busy" @click="pendingRefund = undefined">取消</button>
               <button class="button game-button primary" type="button" :disabled="busy" @click="confirmRefund">确认退货</button>
             </div>
           </template>
-          <div v-show="!pendingRefund" class="world-shop-items">
+          <div v-show="!pendingRefund && !pendingPlacement" class="world-shop-items">
             <p v-if="!inventory.length && !notice" class="game-speech">背包还是空的。</p>
             <GameItemPager v-if="inventory.length" :count="inventory.length" v-slot="{ start, end }">
               <ul class="game-item-grid">
                 <li v-for="entry in inventory.slice(start, end)" :key="entry.itemId">
                   <GameItemSlot :label="entry.item?.label ?? entry.itemId" :asset-id="entry.item?.assetId" :quantity="'× ' + entry.quantity">
                     <p v-if="entry.item" class="muted">{{ homeItemTypes[entry.item.type] }}</p>
+                    <button v-if="entry.item && placementSlots(entry.item).length" class="button game-button" type="button"
+                      :disabled="busy" :aria-label="'摆放：' + entry.item.label" @click="beginPlacement(entry.item)">摆放</button>
                     <button v-if="entry.refund" class="button game-button" type="button" :disabled="busy"
                       :aria-label="'退货：' + (entry.item?.label ?? entry.itemId)" @click="beginRefund(entry.itemId)">退货</button>
                   </GameItemSlot>
@@ -377,12 +427,12 @@ defineExpose({ dialogAnchor })
           <p v-if="!notice && !error && !pendingUpgrade" class="game-speech">{{ upgrade ? '达到学习等级、备齐材料和金币，就可以扩建房屋。' : '房屋已完成全部升级。' }}</p>
           <ul class="game-item-grid">
             <li v-if="house">
-              <GameItemSlot :label="house.label" :asset-id="house.assetId" :frame="slot">
+              <GameItemSlot :label="houseStage?.label ?? house.label" :asset-id="house.assetId" :frame="slot" :objects="housePreview">
                 <p>当前房屋 · Lv. {{ house.houseLevel }}</p>
               </GameItemSlot>
             </li>
             <li v-if="upgrade && nextHouse">
-              <GameItemSlot :label="nextHouse.label" :asset-id="nextHouse.assetId" :frame="slot">
+              <GameItemSlot :label="nextHouseStage?.label ?? nextHouse.label" :asset-id="nextHouse.assetId" :frame="slot" :objects="nextHousePreview">
                 <p>下一等级 · Lv. {{ nextHouse.houseLevel }}</p>
                 <p class="muted">学习等级 {{ snapshot.level }} / {{ upgrade.level }}</p>
               </GameItemSlot>
@@ -398,10 +448,11 @@ defineExpose({ dialogAnchor })
                 </GameItemSlot>
               </li>
             </ul>
-            <p v-if="pendingUpgrade" ref="confirmation" tabindex="-1" class="game-speech">要用 {{ upgrade.coins }} 金币和上面的材料升级为{{ homeItem(pendingUpgrade.target)?.label }}吗？</p>
+            <p v-if="pendingUpgrade" ref="confirmation" tabindex="-1" class="game-speech">要用 {{ upgrade.coins }} 金币和上面的材料升级为{{ pendingUpgradeName }}吗？</p>
             <div v-if="pendingUpgrade" class="actions game-replies">
               <button class="button game-button" type="button" :disabled="busy" @click="pendingUpgrade = undefined">取消</button>
-              <button class="button game-button primary" type="button" :disabled="busy || !canUpgrade" @click="confirmUpgrade">确认升级</button>
+              <button class="button game-button primary" type="button" :disabled="busy || !canUpgrade || pendingUpgrade.target !== upgrade.to"
+                @click="confirmUpgrade">确认升级</button>
             </div>
             <div v-else class="actions game-replies">
               <button class="button game-button" type="button" :disabled="busy" @click="open('shop', 'merchant')">去商店找材料</button>
@@ -419,12 +470,13 @@ defineExpose({ dialogAnchor })
               <li v-for="item in offered" :key="item.id">
                 <GameItemSlot :label="item.label" :asset-id="item.assetId" :quantity="'× ' + counts.get(item.id)">
                   <button class="button game-button" type="button" :disabled="busy || item.id === slotItem?.id"
-                    @click="decorate(item.id)">{{ item.id === slotItem?.id ? '当前装饰' : slotItem ? '换成这个' : '放置' }}</button>
+                    @click="decorate(slot.id, item.id)">{{ item.id === slotItem?.id ? '当前装饰' : slotItem ? '换成这个' : '放置' }}</button>
                 </GameItemSlot>
               </li>
             </ul>
+            <p v-else-if="!slotItem" class="muted">背包里还没有适合这个位置的物品。</p>
             <div class="actions game-replies">
-              <button v-if="slotItem" class="button game-button" type="button" :disabled="busy" @click="decorate(null)">移除并放回背包</button>
+              <button v-if="slotItem" class="button game-button" type="button" :disabled="busy" @click="decorate(slot.id, null)">移除并放回背包</button>
               <button v-if="!offered.length" class="button game-button primary" type="button" :disabled="busy" @click="open('shop', 'merchant')">去商店挑选</button>
             </div>
           </template>

@@ -1,5 +1,5 @@
 import type { HomeItemType, HomeSlotType } from '../../types/home'
-import { houseSlotId } from './catalog'
+import { houseSlotId, initialHouse } from './catalog'
 import { homeViewport, scenePosition } from './projection'
 import { starterPet } from './pet'
 
@@ -15,6 +15,7 @@ export interface SceneObject {
   groundInset?: number
   scale?: number
   emptyMarkerColor?: string
+  layer?: 'ground'
 }
 
 export interface SceneSlot extends SceneObject {
@@ -53,9 +54,15 @@ export interface HomeSceneLayout {
   viewport: typeof homeViewport & { scaleX?: number; scaleY?: number }
   slots: readonly SceneSlot[]
   landscape: readonly SceneObject[]
-  initialHouseDecorations?: readonly SceneObject[]
+  houseStages?: Readonly<Partial<Record<string, HouseSceneStage>>>
   characters: readonly (SceneObject & Pick<(typeof sceneCharacters)[number], 'label' | 'role'>)[]
   petAssetId: string
+}
+
+interface HouseSceneStage {
+  label: string
+  building: SceneObject
+  scenery: readonly SceneObject[]
 }
 
 const meadowLayout: HomeSceneLayout = {
@@ -69,15 +76,24 @@ const meadowLayout: HomeSceneLayout = {
 }
 
 const mountainPositions: Record<string, Partial<SceneObject>> = {
-  [houseSlotId]: { u: 4.7, v: 3.95 },
   garden: { u: 5.9, v: 13.1, scale: .65, emptyMarkerColor: '#567f4b' },
-  'path-side': { u: 12.5, v: 10.6, scale: .65, height: 38, emptyMarkerColor: '#987037' },
+  'path-side': { u: 10.2, v: 14, scale: .65, height: 38, emptyMarkerColor: '#987037' },
   'rest-corner': { u: 13, v: 15, scale: .65, emptyMarkerColor: '#577785' },
   [starterPet.slotId]: { u: 3, v: 9.45, width: 49, height: 38, groundInset: 5 },
   guide: { u: 3.4, v: 6.55 },
   keeper: { u: 8.45, v: 15.35 },
-  merchant: { u: 10.2, v: 14 },
+  merchant: { u: 12.5, v: 10.6 },
 }
+
+const mountainHouse: SceneObject = {
+  id: houseSlotId, assetId: 'mountain-two-storey', u: 7.15, v: 4.85, width: 124, height: 108, groundInset: 18,
+}
+const mountainExtension: readonly SceneObject[] = [
+  { id: 'mountain-veranda', assetId: 'mountain-veranda', u: 6.4, v: 5.85, width: 112, height: 64, groundInset: 30, layer: 'ground' },
+  { id: 'mountain-stairs', assetId: 'mountain-stairs', u: 5.85, v: 7.5, width: 51, height: 32, groundInset: 14, layer: 'ground' },
+  { id: 'mountain-side-cabin', assetId: 'expanded-cabin', u: 4.35, v: 4.35, width: 134, height: 106, groundInset: 23 },
+  { id: 'mountain-veranda-lantern', assetId: 'lantern', u: 8.35, v: 6.2, width: 30, height: 52 },
+]
 
 const mountainLayout: HomeSceneLayout = {
   title: '八年级上册山地村落',
@@ -90,15 +106,43 @@ const mountainLayout: HomeSceneLayout = {
     { id: 'mountain-pine-east', assetId: 'pine', u: 7.3, v: 1.3, width: 46, height: 64 },
     { id: 'mountain-stone', assetId: 'stone', u: 2.85, v: 7.2, width: 25, height: 18 },
   ],
-  initialHouseDecorations: [
-    { id: 'mountain-building-wood', assetId: 'wood', u: 7.05, v: 5.2, width: 24, height: 18 },
-    { id: 'mountain-building-flowers', assetId: 'bluebell', u: 7.55, v: 5.47, width: 32, height: 28 },
-  ],
+  houseStages: {
+    [initialHouse]: {
+      label: '山脚木屋',
+      building: { id: houseSlotId, assetId: initialHouse, u: 4.7, v: 3.95, width: 134, height: 106, groundInset: 23 },
+      scenery: [
+        { id: 'mountain-building-wood', assetId: 'wood', u: 7.05, v: 5.2, width: 24, height: 18 },
+        { id: 'mountain-building-flowers', assetId: 'bluebell', u: 7.55, v: 5.47, width: 32, height: 28 },
+      ],
+    },
+    'expanded-cabin': { label: '山腰二层木屋', building: mountainHouse, scenery: mountainExtension },
+    'stone-house': {
+      label: '木栈庭院',
+      building: mountainHouse,
+      scenery: [
+        ...mountainExtension,
+        { id: 'mountain-courtyard', assetId: 'mountain-courtyard', u: 6.5, v: 8.375, width: 122, height: 65,
+          groundInset: 31, layer: 'ground' },
+        { id: 'mountain-watchtower-west', assetId: 'mountain-watchtower-west', u: 4.6, v: 8.15, width: 38, height: 51 },
+        { id: 'mountain-watchtower-east', assetId: 'mountain-watchtower-east', u: 9, v: 8.55, width: 38, height: 60 },
+        { id: 'mountain-courtyard-gate', assetId: 'mountain-courtyard-gate', u: 6.36, v: 9.38, width: 51, height: 52, groundInset: 14 },
+        ...([[4.4, 8.6], [4.6, 9.5], [8.2, 8.8], [8.15, 9.6]] as const).map(([u, v], index) => ({
+          id: `mountain-courtyard-post-${index + 1}`, assetId: 'mountain-courtyard-post', u, v, width: 13, height: 15,
+        })),
+        { id: 'mountain-courtyard-bench', assetId: 'bench', u: 7.4, v: 8, width: 40, height: 32 },
+        { id: 'mountain-courtyard-banner', assetId: 'banner', u: 5.1, v: 8, width: 34, height: 46 },
+      ],
+    },
+  },
   petAssetId: 'starter-calf',
 }
 
 export function homeSceneForTextbook(textbookId?: string) {
   return textbookId === 'fltrp-grade-8-upper' ? mountainLayout : meadowLayout
+}
+
+export function compareSceneDepth(a: SceneObject, b: SceneObject) {
+  return Number(b.layer === 'ground') - Number(a.layer === 'ground') || a.u + a.v - b.u - b.v
 }
 
 export function sceneObjectBounds(object: SceneObject) {

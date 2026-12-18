@@ -6,8 +6,9 @@ import AppIcon from '../../shared/components/AppIcon.vue'
 import { reviewSettings } from '../../services/review/review-scheduler'
 import { useReviewStore } from '../../stores/review'
 import { useLearningStore } from '../../stores/learning'
+import DailyCheckInStatus from './DailyCheckInStatus.vue'
 
-const props = defineProps<{ detailed?: boolean }>()
+const props = defineProps<{ detailed?: boolean; roundResult?: boolean }>()
 const router = useRouter()
 const route = useRoute()
 const review = useReviewStore()
@@ -20,6 +21,14 @@ const work = computed(() => learning.quest?.reviewWork)
 const complete = computed(() => !!learning.quest?.goalCompleted)
 const ready = computed(() => work.value && !complete.value ? work.value.ready : review.overview?.ready ?? 0)
 const pending = computed(() => work.value && !complete.value ? work.value.pending : review.overview?.pending ?? 0)
+const canStart = computed(() => !!review.overview?.activeId || (ready.value > 0 && (!props.roundResult || !complete.value)))
+const canLearn = computed(() => !!(learning.nextWord || learning.activeSession))
+const startLabel = computed(() => {
+  if (starting.value) return '正在准备…'
+  if (review.overview?.activeId) return '继续考核'
+  if (complete.value) return '额外复习'
+  return props.roundResult ? '继续今日考核' : '开始考核'
+})
 const dateTime = new Intl.DateTimeFormat('zh-CN', { dateStyle: 'short', timeStyle: 'short' })
 const refresh = () => void review.refresh()
 
@@ -44,8 +53,8 @@ async function start() {
 </script>
 
 <template>
-  <section class="card assessment-start review-overview" :class="{ 'game-panel home-review': !props.detailed }">
-    <h2 class="review-title">
+  <section class="card assessment-start review-overview" :class="{ 'game-panel home-review': !props.detailed }" aria-label="今日考核">
+    <h2 v-if="!props.roundResult" class="review-title">
       <AppIcon v-if="!props.detailed" name="clock" :size="18" />
       今日考核
     </h2>
@@ -55,22 +64,44 @@ async function start() {
     </div>
     <p v-else-if="!review.overview" class="muted" role="status">正在读取复习计划…</p>
     <template v-else>
-      <dl class="stat-grid review-counts">
+      <template v-if="props.detailed">
+        <div v-if="learning.questError" class="state" role="alert">
+          <p>暂时无法确认今日是否已打卡。</p>
+          <button class="button secondary" type="button" @click="learning.refreshQuest">重新读取</button>
+        </div>
+        <p v-else-if="props.roundResult && !learning.quest" class="muted" role="status">正在确认今日剩余任务…</p>
+        <DailyCheckInStatus v-else />
+      </template>
+      <div v-if="!props.roundResult || canStart || canLearn" class="actions">
+        <ActionLink v-if="!props.detailed" class="button game-button" :to="{ name: 'student-review' }">
+          {{ review.overview.activeId ? '继续考核' : '查看今日考核' }}
+        </ActionLink>
+        <button v-else-if="canStart" class="button primary" type="button"
+          :disabled="starting" :aria-busy="starting || undefined" @click="start">
+          {{ startLabel }}
+        </button>
+        <ActionLink v-if="canLearn" class="button secondary" :to="{ name: 'student-learn', params: { unitId: '' } }">学习新词</ActionLink>
+        <ActionLink v-if="props.detailed && !props.roundResult" class="button secondary" :to="{ name: 'student-memory-cards' }">我的记忆词卡</ActionLink>
+        <RouterLink v-if="props.detailed && !props.roundResult && review.overview.latestResultId && route.params.sessionId !== review.overview.latestResultId"
+          class="button secondary" :to="{ name: 'student-review-result', params: { sessionId: review.overview.latestResultId } }">
+          查看上轮结果
+        </RouterLink>
+      </div>
+      <p v-if="error" class="assessment-error" role="alert">{{ error }}</p>
+      <dl v-if="!props.roundResult" class="stat-grid review-counts">
         <div :class="{ 'game-tile': !props.detailed }"><dt>{{ complete ? '额外待考' : '今日待考' }}</dt><dd>{{ pending }}</dd></div>
         <div v-if="work" :class="{ 'game-tile': !props.detailed }"><dt>新词首考</dt><dd>{{ work.initialNew }}</dd></div>
         <div v-if="work" :class="{ 'game-tile': !props.detailed }"><dt>待巩固</dt><dd>{{ work.followUp }}</dd></div>
         <div v-if="!work && review.overview.meaning" :class="{ 'game-tile': !props.detailed }"><dt>词义</dt><dd>{{ review.overview.meaning }}</dd></div>
         <div :class="{ 'game-tile': !props.detailed }"><dt>{{ props.detailed ? '今日已完成' : '今日完成' }}</dt><dd>{{ review.overview.completed }}</dd></div>
       </dl>
-      <template v-if="props.detailed">
-        <p v-if="complete" class="muted" role="status">今日目标已达成。</p>
-        <p v-if="work && !complete && work.nextAt" class="muted">待巩固的词最早 {{ dateTime.format(work.nextAt) }} 可做。</p>
+      <template v-if="props.detailed && !props.roundResult">
         <p class="muted">逾期 {{ review.overview.overdue }} · 今日到期 {{ review.overview.today }} · 首次复习 {{ review.overview.first }}</p>
-        <p v-if="ready" class="muted">现在可考核 {{ ready }} 个词，每轮最多 {{ reviewSettings.sessionLimit }} 张。</p>
+        <p v-if="ready > reviewSettings.sessionLimit" class="muted">每轮最多考核 {{ reviewSettings.sessionLimit }} 个词。</p>
         <p v-if="!work && review.overview.pending > review.overview.ready && review.overview.nextDueAt" class="muted">
           有卡片将在今天稍后到期，最早 {{ dateTime.format(review.overview.nextDueAt) }}。
         </p>
-        <p v-if="!review.overview.pending" class="muted">
+        <p v-if="!review.overview.pending && !pending" class="muted">
           今天暂无待复习卡片。{{ review.overview.nextDueAt ? `下次到期 ${dateTime.format(review.overview.nextDueAt)}。` : '学过新词后，这里会出现首次复习任务。' }}
         </p>
         <details v-if="review.overview.pending" class="review-queue-list">
@@ -91,22 +122,6 @@ async function start() {
           <p v-else class="muted">此类暂无待复习卡片。</p>
         </details>
       </template>
-      <div class="actions">
-        <ActionLink v-if="!props.detailed" class="button game-button" :to="{ name: 'student-review' }">
-          {{ review.overview.activeId ? '继续复习' : '查看今日复习' }}
-        </ActionLink>
-        <button v-else-if="review.overview.activeId || ready" class="button primary" type="button"
-          :disabled="starting" :aria-busy="starting || undefined" @click="start">
-          {{ starting ? '正在准备…' : review.overview.activeId ? '继续考核' : complete ? '额外复习' : '开始考核' }}
-        </button>
-        <ActionLink v-if="learning.nextWord || learning.activeSession" class="button secondary" :to="{ name: 'student-learn', params: { unitId: '' } }">学习新词</ActionLink>
-        <ActionLink v-if="props.detailed" class="button secondary" :to="{ name: 'student-memory-cards' }">我的记忆词卡</ActionLink>
-        <RouterLink v-if="props.detailed && review.overview.latestResultId && route.params.sessionId !== review.overview.latestResultId"
-          class="button secondary" :to="{ name: 'student-review-result', params: { sessionId: review.overview.latestResultId } }">
-          查看上轮结果
-        </RouterLink>
-      </div>
-      <p v-if="error" class="assessment-error" role="alert">{{ error }}</p>
     </template>
   </section>
 </template>
