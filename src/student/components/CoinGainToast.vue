@@ -3,7 +3,7 @@ import { onBeforeUnmount, onMounted, shallowRef, watch } from 'vue'
 import { badgeReward } from '../../services/rewards/badges'
 import { coinEntryLabels } from '../../services/rewards/coin-labels'
 import { rewardTotals } from '../../services/rewards/rules'
-import { watchCoinEntries } from '../../storage/repositories/rewards'
+import { onCoinCredit, watchCoinEntries } from '../../storage/repositories/rewards'
 import type { RewardEntry, RewardKind } from '../../types/rewards'
 
 const props = defineProps<{ studentId?: string }>()
@@ -17,7 +17,8 @@ let timer: number | undefined
 let observer: MutationObserver | undefined
 
 function placeToast() {
-  target.value = [...document.querySelectorAll<HTMLDialogElement>('.student-game dialog[open]')].at(-1) ?? document.body
+  const dialogs = document.querySelectorAll<HTMLDialogElement>('.student-game dialog[open]')
+  target.value = dialogs[dialogs.length - 1] ?? document.body
 }
 
 onMounted(() => {
@@ -35,21 +36,27 @@ function showNext() {
   }
 }
 
-function enqueue(entries: RewardEntry[], fresh: RewardEntry[]) {
+function enqueue(entries: RewardEntry[], fresh: RewardEntry[], receive: (entry: RewardEntry, balance: number) => void) {
   let balance = rewardTotals(entries).coins - rewardTotals(fresh).coins
   fresh.sort((a, b) => a.at - b.at || (sameTimeOrder[a.kind] ?? 0) - (sameTimeOrder[b.kind] ?? 0)
     || a.id.localeCompare(b.id))
   for (const entry of fresh) {
     balance += entry.coins
-    if (entry.coins <= 0) continue
-    const badge = entry.kind === 'badge-claim' ? badgeReward(entry.key[0]) : undefined
-    queue.push({ id: entry.id, amount: entry.coins, balance, label: badge?.title ?? coinEntryLabels[entry.kind] })
+    receive(entry, balance)
   }
-  if (!current.value && queue.length) showNext()
 }
 
 watch(() => props.studentId, (student, _, onCleanup) => {
   if (!student) return
+  const announced = new Set<string>()
+  function receive(entry: RewardEntry, balance: number) {
+    if (entry.coins <= 0 || announced.has(entry.id)) return
+    announced.add(entry.id)
+    const badge = entry.kind === 'badge-claim' ? badgeReward(entry.key[0]) : undefined
+    queue.push({ id: entry.id, amount: entry.coins, balance, label: badge?.title ?? coinEntryLabels[entry.kind] })
+    if (!current.value) showNext()
+  }
+  const stopCredits = onCoinCredit(student, receive)
   let seen: Set<string> | undefined
   const subscription = watchCoinEntries(student).subscribe({
     next(entries) {
@@ -57,11 +64,12 @@ watch(() => props.studentId, (student, _, onCleanup) => {
       seen = new Set(entries.map(({ id }) => id))
       // Opening the app or replacing a ledger starts a fresh baseline.
       if (!previous || [...previous].some((id) => !seen?.has(id))) return
-      enqueue(entries, entries.filter(({ id }) => !previous.has(id)))
+      enqueue(entries, entries.filter(({ id }) => !previous.has(id)), receive)
     },
     error() { seen = undefined },
   })
   onCleanup(() => {
+    stopCredits()
     subscription.unsubscribe()
     window.clearTimeout(timer)
     queue.length = 0

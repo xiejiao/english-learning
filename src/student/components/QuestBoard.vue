@@ -163,7 +163,7 @@ async function saveGoal() {
   min-height: 44px;
   margin-inline: -6px;
   padding: 6px 10px;
-  background: repeating-linear-gradient(0deg, var(--game-wood) 0 19px, var(--game-wood-light) 19px 20px);
+  background: var(--game-wood);
   color: var(--game-warm-white);
   border-block: 2px solid var(--game-wood-light);
 }

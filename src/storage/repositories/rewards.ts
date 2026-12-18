@@ -1,4 +1,4 @@
-import { liveQuery } from 'dexie'
+import Dexie, { liveQuery, type Transaction } from 'dexie'
 import { defaultReviewPolicy, explorationDailyLimit, rewardRules, streakCoins, streakMilestoneBadges, unitTestRewardPolicy } from '../../services/rewards/config'
 import { achievementId, questId, questProgress, rewardDay, rewardId, rewardTotals, rewardWordKey, studyStreak } from '../../services/rewards/rules'
 import { isFormalUnitTest, unitTestPerformance } from '../../services/rewards/unit-test'
@@ -66,14 +66,51 @@ export function watchCoinEntries(userId: string) {
   return liveQuery(() => db.rewardEntries.where('userId').equals(userId).filter(({ coins }) => coins !== 0).toArray())
 }
 
+type CoinCreditListener = (entry: RewardEntry, balance: number) => void
+const coinCreditListeners = new Map<string, Set<CoinCreditListener>>()
+const pendingCoinNotices = new WeakMap<Transaction, (() => void)[]>()
+
+export function onCoinCredit(userId: string, listener: CoinCreditListener) {
+  const listeners = coinCreditListeners.get(userId) ?? new Set<CoinCreditListener>()
+  coinCreditListeners.set(userId, listeners)
+  listeners.add(listener)
+  return () => {
+    listeners.delete(listener)
+    if (!listeners.size) coinCreditListeners.delete(userId)
+  }
+}
+
+async function notifyCoinCredit(entry: RewardEntry) {
+  const listeners = coinCreditListeners.get(entry.userId)
+  if (entry.coins <= 0 || !listeners?.size) return
+  let transaction: Transaction | undefined = Dexie.currentTransaction
+  while (transaction?.parent) transaction = transaction.parent
+  const { coins: balance } = rewardTotals(await allRewards(entry.userId))
+  const notify = () => { for (const listener of listeners) listener(entry, balance) }
+  if (!transaction) {
+    notify()
+    return
+  }
+  const pending = pendingCoinNotices.get(transaction)
+  if (pending) pending.push(notify)
+  else {
+    const notices = [notify]
+    pendingCoinNotices.set(transaction, notices)
+    // Display only committed credits, in the same order they were written.
+    transaction.on('complete', () => { for (const notice of notices) notice() })
+  }
+}
+
 async function recordReward(
   userId: string, kind: RewardKind, key: string[], evidenceId: string, at: number,
   value: { exp: number; coins: number }, performance?: UnitTestRewardResult,
 ) {
   const id = rewardId(userId, kind, key)
   if (await db.rewardEntries.get(id)) return false
-  await db.rewardEntries.add({ id, userId, kind, key, evidenceId, at, day: rewardDay(new Date(at)), ...value,
-    ...(performance ? { performance } : {}) })
+  const entry: RewardEntry = { id, userId, kind, key, evidenceId, at, day: rewardDay(new Date(at)), ...value,
+    ...(performance ? { performance } : {}) }
+  await db.rewardEntries.add(entry)
+  await notifyCoinCredit(entry)
   return true
 }
 
