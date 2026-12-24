@@ -8,6 +8,7 @@ export const rewardRules: Record<EarnedRewardKind, { exp: number; coins: number 
   'spelling-review': { exp: 1, coins: 0 },
   'daily-goal': { exp: 10, coins: 10 },
   'daily-review': { exp: 0, coins: 5 },
+  'unit-practice-day': { exp: 5, coins: 0 },
   'unit-test': { exp: 20, coins: 20 },
   'unit-test-performance': { exp: 0, coins: 0 },
   'streak': { exp: 0, coins: 0 },
@@ -17,7 +18,9 @@ export const rewardRules: Record<EarnedRewardKind, { exp: number; coins: number 
 // A regular day earns 10–15 coins; a first unit test can add 20–35 coins.
 // Milestones with a badge are claimed in the badge panel.
 export const streakCoins: Readonly<Record<number, number>> = { 3: 10, 7: 30, 14: 50, 30: 100, 100: 150 }
-export const unitTestRewardPolicy: { repeat: 'unit' | 'attempt' } = { repeat: 'unit' }
+export const unitAssessmentMinimum = 10
+export const unitTestTaskCount = 20
+export const unitTestTaskPassPercent = 80
 export const unitTestPerformanceTiers = [
   { threshold: 100, coins: 15 }, { threshold: 90, coins: 10 }, { threshold: 80, coins: 5 },
 ] as const

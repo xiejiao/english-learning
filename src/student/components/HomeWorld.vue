@@ -3,7 +3,7 @@ import { computed, nextTick, ref, shallowRef, watch } from 'vue'
 import AppIcon from '../../shared/components/AppIcon.vue'
 import { homeItem, homeItems, homeItemTypes, houseSlotId, houseUpgrades, type HomeItem } from '../../services/home/catalog'
 import { petNameLimit, starterPet, validPetName } from '../../services/home/pet'
-import { guideMessages, homeDialogues, homeSceneForTextbook, sceneCharacters, sceneSlots } from '../../services/home/scene'
+import { guideMessages, homeDialogues, homeSceneForTextbook } from '../../services/home/scene'
 import { buyHomeItem, readHome, refundHomeItem, saveHomePet, setHomeDecoration, upgradeHome, watchHome } from '../../storage/repositories/home'
 import CoinLedger from './CoinLedger.vue'
 import GameDialog from './GameDialog.vue'
@@ -31,6 +31,12 @@ const retry = ref(0)
 const notice = ref('')
 const busy = ref(false)
 const layout = computed(() => homeSceneForTextbook(props.textbookId))
+const currentPet = computed(() => {
+  const home = snapshot.value
+  if (!home) return undefined
+  const name = home.hasSavedPet ? home.pet.name : layout.value.petDefaultName ?? home.pet.name
+  return { ...home.pet, name }
+})
 const order = ref<{ itemId: string; requestId: string; revision: number }>()
 const pendingRefund = ref<{ itemId: string; purchaseId: string; coins: number; revision: number }>()
 const pendingUpgrade = ref<{ target: string; revision: number }>()
@@ -53,7 +59,7 @@ const placementChoices = computed(() => {
     current: homeItem(snapshot.value?.state.slots.find(({ slotId }) => slotId === location.id)?.currentItemId),
   }))
 })
-const slot = computed(() => sceneSlots.find(({ id }) => id === active.value))
+const slot = computed(() => layout.value.slots.find(({ id }) => id === active.value))
 const slotItem = computed(() => homeItem(snapshot.value?.state.slots.find(({ slotId }) => slotId === active.value)?.currentItemId))
 const offered = computed(() => homeItems.filter((item) =>
   slot.value?.allowedItemTypes.includes(item.type) && (counts.value.get(item.id) ?? 0) > 0))
@@ -82,11 +88,11 @@ const speaker = computed(() => {
     case 'guide': return homeDialogues.guide.speaker
     case 'bag': return '我的背包'
     case 'coins': return '金币流水'
-    case 'pet': return snapshot.value?.pet.name ?? '宠物'
+    case 'pet': return currentPet.value?.name ?? '宠物'
     default: return slot.value?.label ?? '家园'
   }
 })
-const character = computed(() => sceneCharacters.find(({ id }) => id === active.value))
+const character = computed(() => layout.value.characters.find(({ id }) => id === active.value))
 
 watch([() => props.studentId, retry], ([userId], _, onCleanup) => {
   snapshot.value = undefined
@@ -124,9 +130,9 @@ function open(next: typeof panel.value, object = '') {
   pendingPlacement.value = undefined
   error.value = ''
   notice.value = ''
-  if (next === 'pet' && snapshot.value) {
-    petName.value = snapshot.value.pet.name
-    petVisible.value = snapshot.value.pet.visible
+  if (next === 'pet' && currentPet.value) {
+    petName.value = currentPet.value.name
+    petVisible.value = currentPet.value.visible
     petReaction.value = ''
   }
   if (petHotspotRemoved) void nextTick(() => petDock.value?.focus({ preventScroll: true }))
@@ -139,7 +145,7 @@ function activate(id: string) {
     greetPet()
     return
   }
-  const character = sceneCharacters.find((item) => item.id === id)
+  const character = layout.value.characters.find((item) => item.id === id)
   if (character?.role === 'badges') emit('badges', true)
   else if (character?.role === 'shop') open('shop', id)
   else if (character?.role === 'guide') open('guide', id)
@@ -147,9 +153,7 @@ function activate(id: string) {
 }
 
 function greetPet() {
-  const reactions = layout.value.petAssetId === 'starter-calf'
-    ? ['轻轻哞了一声。', '抬起头看了看你。', '晃了晃耳朵。']
-    : starterPet.reactions
+  const reactions = layout.value.petReactions ?? starterPet.reactions
   petReaction.value = reactions[reactionCount++ % reactions.length]
 }
 
@@ -288,7 +292,7 @@ defineExpose({ dialogAnchor })
           <p>家园读取失败。</p>
           <button class="button game-button" type="button" @click="retry++">重新读取</button>
         </div>
-        <WorldScene v-else-if="snapshot" :layout="layout" :placements="snapshot.state.slots" :pet="snapshot.pet" :active="active" @activate="activate" />
+        <WorldScene v-else-if="snapshot && currentPet" :layout="layout" :placements="snapshot.state.slots" :pet="currentPet" :active="active" @activate="activate" />
         <p v-else class="world-loading" role="status">正在读取家园…</p>
         <div class="world-dock" role="group" aria-label="家园快捷操作">
           <button class="button game-button" type="button" :disabled="!snapshot || busy" aria-haspopup="dialog" :aria-expanded="panel === 'shop'"
@@ -411,7 +415,7 @@ defineExpose({ dialogAnchor })
         </template>
 
         <template v-else-if="panel === 'pet'">
-          <p class="game-speech" role="status">{{ petReaction ? snapshot.pet.name + petReaction : '可以和宠物打个招呼，也可以给它换个名字。' }}</p>
+          <p class="game-speech" role="status">{{ petReaction ? (currentPet?.name ?? '') + petReaction : '可以和宠物打个招呼，也可以给它换个名字。' }}</p>
           <div class="actions game-replies">
             <button class="button game-button" type="button" :disabled="busy || !snapshot.pet.visible" @click="greetPet">打招呼</button>
           </div>

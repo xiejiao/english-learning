@@ -15,14 +15,14 @@ import { validTextbookOverride } from '../textbook/maintenance'
 import { rewardRules } from '../rewards/config'
 import { achievementId, questId, rewardId } from '../rewards/rules'
 import { badgeReward } from '../rewards/badges'
-import { isFormalUnitTest } from '../rewards/unit-test'
+import { isCompletedUnitPractice, isFormalUnitTest, unitTestTaskPassed } from '../rewards/unit-test'
 import { checkHomeLinks, validHomeInventory, validHomeState } from '../home/backup'
 import { validHomePet } from '../home/pet'
 import { buildBackupMetadata, summarizeBackup, type BackupMetadata, type BackupSummary } from './metadata'
 
 export const restoreCheckpointKey = 'backupRestoreCheckpoint'
 export const lastBackupDownloadKey = 'lastFamilyBackupDownload'
-export const currentBackupVersion = 10
+export const currentBackupVersion = 11
 
 export function portableSetting({ key }: Setting) {
   return key !== restoreCheckpointKey && key !== lastBackupDownloadKey
@@ -113,6 +113,9 @@ function validAssessment(row: Row) {
     && (row.textbookId === undefined || typeof row.textbookId === 'string')
     && (row.unitId === undefined || typeof row.unitId === 'string')
     && (row.schemaVersion === undefined || (row.schemaVersion === 2 && text(row.textbookId)))
+    && (row.unitTestTask === undefined || (row.unitTestTask === true && row.scopeType === 'unit'
+      && text(row.unitId) && text(row.textbookId) && !row.isDemo && row.retryOf === undefined
+      && isRow(row.generation) && integer(row.generation.requested)))
     && Array.isArray(row.questions) && row.questions.length > 0 && Array.isArray(row.answers)
     && (row.completedAt === undefined ? row.answers.length < row.questions.length
       : iso(row.completedAt) && row.answers.length === row.questions.length)
@@ -181,6 +184,7 @@ function validReward(row: Row) {
       || score.total === 0 || score.correct > score.total || !integer(score.threshold)
       || score.threshold < 1 || score.threshold > 100 || score.correct * 100 < score.total * score.threshold) return false
   } else if (row.performance !== undefined) return false
+  if (kind === 'unit-practice-day' && (row.coins !== 0 || row.exp === 0)) return false
   if (kind === 'unit-test' || kind === 'unit-test-performance') {
     return (row.key.length === 1 || (row.key.length === 2 && row.key[1] === row.evidenceId))
       && row.id === rewardId(row.userId, kind, row.key)
@@ -318,9 +322,14 @@ function checkLinks(data: BackupData) {
     } else if (kind === 'personal-added') {
       matches = evidenceId === key[0] && data.personalVocabulary.some((item) => item.userId === userId
         && item.normalized === key[0] && item.manuallyAdded)
+    } else if (kind === 'unit-practice-day') {
+      const test = tests.get(evidenceId)
+      matches = !!test && test.userId === userId && isCompletedUnitPractice(test) && key[0] === day
+        && !!test.completedAt && Date.parse(test.completedAt) === entry.at
     } else if (kind === 'unit-test') {
       const test = tests.get(evidenceId)
       matches = test?.userId === userId && !!test.completedAt && test.unitId === key[0]
+        && (!test.unitTestTask || unitTestTaskPassed(test))
     } else if (kind === 'unit-test-performance') {
       const test = tests.get(evidenceId)
       const base = unitReceipts.get(rewardId(userId, 'unit-test', key))

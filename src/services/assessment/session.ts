@@ -1,8 +1,9 @@
-import { addAssessment, listAssessments, readAssessment, recordAnswer } from '../../storage/repositories/assessments'
+import { addAssessment, listAssessments, openUnitTestTask, readAssessment, recordAnswer } from '../../storage/repositories/assessments'
 import { readProgressForBooks } from '../../storage/repositories/learning'
 import type { AssessmentSession, Mistake, PracticeScope, PracticeWord, SkipReason } from '../../types/assessment'
 import type { Textbook, Unit } from '../../types/textbook'
 import { firstStudyDay, localStudyDay } from '../learning/new-words'
+import { unitAssessmentMinimum, unitTestTaskCount } from '../rewards/config'
 import { countPracticeWords, generateQuestions, gradeAnswer, practiceWordKey, questionKinds } from './questions'
 
 export const DEFAULT_PRACTICE_COUNT = 10
@@ -13,15 +14,16 @@ export function assessmentScope(session: AssessmentSession): PracticeScope {
 }
 
 export function assessmentTitle(session: AssessmentSession) {
+  if (session.unitTestTask) return session.unitTitle ? `${session.unitTitle} · 单元测试` : '单元测试'
   if (session.scopeType === 'today') return '今日新词练习'
   if (session.scopeType === 'mistakes') return '错词练习'
   if (session.scopeType === 'personal') return '生词本练习'
   return session.unitTitle ?? '单元自测'
 }
 
-export function assessmentSetupRoute(scope: PracticeScope) {
+export function assessmentSetupRoute(scope: PracticeScope, unitTestTask = false) {
   return scope.type === 'unit'
-    ? { name: 'student-assessment', params: { unitId: scope.unitId }, query: {} }
+    ? { name: 'student-assessment', params: { unitId: scope.unitId }, query: unitTestTask ? { task: 'unit-test' } : {} }
     : { name: 'student-assessment', params: { unitId: '' }, query: { scope: scope.type } }
 }
 
@@ -120,7 +122,7 @@ export async function practiceAvailability(userId: string, sources: PracticeSour
 
 async function createSession(
   userId: string, textbook: Textbook, units: Unit[], scope: PracticeScope,
-  targets: PracticeWord[], count: number, retryOf?: string,
+  targets: PracticeWord[], count: number, options?: { retryOf?: string; unitTestTask?: true },
 ) {
   const requested = Number.isFinite(count) ? Math.max(1, Math.floor(count)) : DEFAULT_PRACTICE_COUNT
   const { questions, generation } = generateQuestions(targets, requested)
@@ -132,10 +134,13 @@ async function createSession(
   const session: AssessmentSession = {
     schemaVersion: 2,
     id, userId, textbookId: textbook.id, textbookTitle: textbook.title, isDemo: textbook.isDemo,
-    scopeType: scope.type, unitId: unit?.id, unitTitle: unit?.title, retryOf, generation,
+    scopeType: scope.type, unitId: unit?.id, unitTitle: unit?.title, ...options, generation,
     createdAt: now, updatedAt: now,
     questions: questions.map((question, index) => ({ ...question, id: `${id}:${index + 1}` })),
     answers: [],
+  }
+  if (options?.unitTestTask && unit) {
+    return { generation, session: await openUnitTestTask(session, unit.id) }
   }
   await addAssessment(session)
   return { generation, session }
@@ -143,7 +148,23 @@ async function createSession(
 
 export async function startAssessment(userId: string, textbook: Textbook, sources: PracticeSources, scope: PracticeScope, count: number) {
   const targets = await scopeWords(userId, sources, scope)
+  if (scope.type === 'unit' && !textbook.isDemo
+    && (!Number.isInteger(count) || count < unitAssessmentMinimum || count > countPracticeWords(targets))) {
+    throw new Error(`单元自测至少需要 ${unitAssessmentMinimum} 道可出题的词。`)
+  }
   return createSession(userId, textbook, sources.units, scope, targets, count)
+}
+
+export async function startUnitTestTask(userId: string, textbook: Textbook, units: Unit[], unitId: string) {
+  const unit = units.find((entry) => entry.id === unitId)
+  if (textbook.isDemo || !unit?.words.length) throw new Error('当前单元无法开启正式测试任务。')
+  const progress = await readProgressForBooks(userId, [textbook.id])
+  const learned = new Set(progress.filter((entry) => entry.unitId === unitId && entry.firstLearnedAt).map(({ wordId }) => wordId))
+  if (unit.words.some(({ id }) => !learned.has(id))) throw new Error('学完本单元全部词条后才能开启测试任务。')
+  const targets = textbookWords([unit])
+  const count = Math.min(unitTestTaskCount, countPracticeWords(targets))
+  if (count < unitAssessmentMinimum) throw new Error(`正式测试至少需要 ${unitAssessmentMinimum} 道可出题的词。`)
+  return createSession(userId, textbook, units, { type: 'unit', unitId }, targets, count, { unitTestTask: true })
 }
 
 export async function retryAssessment(userId: string, id: string, textbook: Textbook, units: Unit[], wrongOnly: boolean) {
@@ -154,7 +175,7 @@ export async function retryAssessment(userId: string, id: string, textbook: Text
   const keys = new Set(questions.map((question) => practiceWordKey(question.unitId ?? original.unitId ?? '', question.wordId)))
   const bank = textbookWords(units)
   const targets = bank.filter(({ unitId, word }) => keys.has(practiceWordKey(unitId, word.id)))
-  return createSession(userId, textbook, units, assessmentScope(original), targets, questions.length, original.id)
+  return createSession(userId, textbook, units, assessmentScope(original), targets, questions.length, { retryOf: original.id })
 }
 
 export function submitAssessmentAnswer(userId: string, id: string, index: number, value: string) {

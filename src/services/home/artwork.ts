@@ -1,6 +1,7 @@
+import { gradeSevenSprites } from './grade-seven-sprites'
 import { mountainSprites } from './mountain-sprites'
 import { islandSize, project, sceneOrigin, scenePosition, sceneSize } from './projection'
-import { sceneObjectBounds, type HomeSceneLayout, type SceneObject } from './scene'
+import { sceneObjectBounds, type HomeSceneLayout, type HouseSceneStage, type SceneObject } from './scene'
 import { starterPet } from './pet'
 import { block, front, polygon, side, top, type Paint } from './sprite-paint'
 
@@ -124,6 +125,49 @@ function mountain(ctx: CanvasRenderingContext2D, viewport: HomeSceneLayout['view
   ctx.restore()
 }
 
+const gradeSevenTerrain = {
+  river: { sky: ['#a1cbdc', '#eaf2dc'], grass: ['#a8c785', '#a0c186', '#98b978'] },
+  forest: { sky: ['#a5ced1', '#eef0ce'], grass: ['#b2ce7d', '#a1c273', '#9ab967'] },
+} as const
+
+function gradeSevenGround(ctx: CanvasRenderingContext2D, viewport: HomeSceneLayout['viewport'],
+  theme: keyof typeof gradeSevenTerrain, bridgePath: boolean) {
+  const { x, y, width, height, scaleX = 1, scaleY = 1 } = viewport
+  const { sky, grass } = gradeSevenTerrain[theme]
+  const gradient = ctx.createLinearGradient(0, y, 0, y + height / scaleY)
+  gradient.addColorStop(0, sky[0])
+  gradient.addColorStop(1, sky[1])
+  ctx.fillStyle = gradient
+  ctx.fillRect(x, y, width / scaleX, height / scaleY)
+
+  const siteWidth = 14
+  const siteDepth = 18
+  const river = theme === 'river'
+  const water = ['#6bafc3', '#7ab9cb', '#8ec8d1'] as const
+  const path = ['#d1b88e', '#d7be94', '#c5ae87'] as const
+  ctx.save()
+  ctx.translate(...sceneOrigin)
+  islandLayers(ctx, siteWidth, siteDepth)
+  for (let u = 0; u < siteWidth; u++) {
+    for (let v = 0; v < siteDepth; v++) {
+      const waterTile = river && (u === 7 || u === 8)
+      const bridgeApproach = bridgePath && ((v === 8 && u >= 4) || (u === 9 && v === 7))
+      const shopPath = (u === 10 && v >= 6 && v <= 14) || (v === 12 && (!river || u < 7))
+      const pathTile = v === 6 || (u === 4 && v >= 4 && v <= 8) || bridgeApproach || shopPath
+      const colors = waterTile ? water : pathTile ? path : grass
+      top(ctx, u, v, 1, 1, 0, colors[(u * 5 + v * 7) % 3]!)
+      if (waterTile && v % 2 === 0) top(ctx, u + .18, v + .2, .62, .1, 0, '#b6dbe0')
+      if (!waterTile && !pathTile) grassDetails(ctx, u, v, (u * 71 + v * 43 + u * v * 3) % 13)
+    }
+  }
+  soilDetails(ctx, siteWidth, siteDepth)
+  if (river) {
+    front(ctx, 7, siteDepth, 2, -7, 0, '#468fa4')
+    front(ctx, 7.08, siteDepth, 1.84, -3, -1, '#73b5c5')
+  }
+  ctx.restore()
+}
+
 function calf(ctx: CanvasRenderingContext2D) {
   const pixels = (color: string, x: number, y: number, w: number, h: number) => {
     ctx.fillStyle = color
@@ -243,16 +287,30 @@ function person(ctx: CanvasRenderingContext2D, fabric: readonly [string, string,
   front(ctx, -0.3, 0.254, 0.54, 16, 19, scarf)
 }
 
-function merchant(ctx: CanvasRenderingContext2D) {
-  top(ctx, -1.04, -0.74, 2.2, 1.44, 0, '#ae9967')
+function shopkeeper(ctx: CanvasRenderingContext2D) {
   person(ctx, ['#af8cb0', '#886b9d', '#68547a'], '#e8bd73')
+}
+
+function merchant(ctx: CanvasRenderingContext2D, theme: 'mountain' | 'river' | 'forest' = 'mountain') {
+  top(ctx, -1.04, -0.74, 2.2, 1.44, 0, '#ae9967')
+  if (theme === 'mountain') shopkeeper(ctx)
   for (const u of [-0.83, 0.70]) block(ctx, u, 0.36, 0.12, 0.13, 0, 41, darkTimber)
   block(ctx, -0.9, 0.28, 1.85, 0.45, 3, 14, timber)
   block(ctx, -0.70, 0.38, 0.3, 0.23, 14, 18, ['#ebcc79', '#c5a25e', '#987b54'])
   block(ctx, 0.39, 0.38, 0.33, 0.21, 14, 17, foliage)
+  if (theme === 'forest') {
+    for (let i = 0; i < 4; i++) {
+      const board = i % 2 ? ['#95a476', '#74835d', '#536846'] as const : ['#87956b', '#6b7957', '#536846'] as const
+      block(ctx, -1 + .5 * i, -.48, .5, 1.1, 40, 44, board)
+    }
+    block(ctx, -1, .48, 2, .12, 38, 41, darkTimber)
+    return
+  }
+  const clothColors = theme === 'river'
+    ? [['#88bacb', '#6798ae', '#48768e'], ['#f8e7bc', '#e0c997', '#baa17b']] as const
+    : [['#cf8b72', '#ac695b', '#86594d'], ['#f8dda1', '#d8b87f', '#bc9b70']] as const
   for (let i = 0; i < 5; i++) {
-    const cloth = i % 2 ? ['#f8dda1', '#d8b87f', '#bc9b70'] as const : ['#cf8b72', '#ac695b', '#86594d'] as const
-    block(ctx, -0.99 + 0.4 * i, -0.42, 0.4, 0.98, 40, 44, cloth)
+    block(ctx, -0.99 + 0.4 * i, -0.42, 0.4, 0.98, 40, 44, clothColors[i % 2]!)
   }
 }
 
@@ -267,6 +325,7 @@ function flowers(ctx: CanvasRenderingContext2D, warm: boolean) {
 }
 
 const sprites: Record<string, Paint> = {
+  ...gradeSevenSprites,
   ...mountainSprites,
   'starter-calf': calf,
   [starterPet.assetId]: (ctx) => {
@@ -295,6 +354,9 @@ const sprites: Record<string, Paint> = {
   birch: (ctx) => tree(ctx, false),
   guide: (ctx) => person(ctx, ['#91bcce', '#608ca9', '#496b87'], '#ebca83'),
   merchant,
+  'river-merchant': (ctx) => merchant(ctx, 'river'),
+  'forest-merchant': (ctx) => merchant(ctx, 'forest'),
+  shopkeeper,
   keeper: (ctx) => person(ctx, ['#91b68b', '#64956e', '#53785c'], '#dba66d'),
   wood: (ctx) => block(ctx, -0.4, -0.32, 0.8, 0.64, 0, 10, ['#cea877', '#9e6a45', '#76543e']),
   stone: (ctx) => block(ctx, -0.37, -0.26, 0.70, 0.55, 0, 9, stone),
@@ -344,12 +406,15 @@ export function loadHomeAsset(id: string) {
   return request
 }
 
-export function drawHomeBackground(ctx: CanvasRenderingContext2D, layout: HomeSceneLayout, replacement?: HTMLImageElement) {
-  if (replacement && layout.background === 'mountain') {
+export function drawHomeBackground(ctx: CanvasRenderingContext2D, layout: HomeSceneLayout, replacement?: HTMLImageElement, stage?: HouseSceneStage) {
+  if (replacement && layout.background !== 'meadow') {
     const { x, y, width, height, scaleX = 1, scaleY = 1 } = layout.viewport
     ctx.drawImage(replacement, x, y, width / scaleX, height / scaleY)
   } else if (replacement) ctx.drawImage(replacement, 0, 0, sceneSize.width, sceneSize.height)
   else if (layout.background === 'mountain') mountain(ctx, layout.viewport)
+  else if (layout.background === 'river' || layout.background === 'forest') {
+    gradeSevenGround(ctx, layout.viewport, layout.background, !!stage?.bridgePath)
+  }
   else meadow(ctx)
 }
 

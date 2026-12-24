@@ -1,10 +1,37 @@
+import { liveQuery } from 'dexie'
 import { asWrittenTranslation } from '../../services/assessment/questions'
+import { rewardId } from '../../services/rewards/rules'
+import { unitTestTaskPassed } from '../../services/rewards/unit-test'
 import type { AssessmentAnswer, AssessmentQuestion, AssessmentSession } from '../../types/assessment'
 import { db } from '../db'
-import { rewardAssessmentAnswer } from './rewards'
+import { settleAssessmentTask } from './rewards'
 
 export function addAssessment(session: AssessmentSession) {
   return db.assessments.add(session)
+}
+
+export function openUnitTestTask(session: AssessmentSession, unitId: string) {
+  return db.transaction('rw', db.assessments, async () => {
+    const rounds = (await listAssessments(session.userId, unitId)).filter((round) =>
+      round.unitTestTask && round.textbookId === session.textbookId)
+    const completed = rounds.find(unitTestTaskPassed)
+    if (completed) return completed
+    const active = rounds.find((round) => !round.completedAt)
+    if (active) return active
+    await addAssessment(session)
+    return session
+  })
+}
+
+export function watchAssessmentTasks(userId: string, textbookId: string, day: string) {
+  return liveQuery(async () => {
+    const [receipt, completed] = await Promise.all([
+      db.rewardEntries.get(rewardId(userId, 'unit-practice-day', [day])),
+      db.assessments.where('userId').equals(userId)
+        .filter((session) => session.textbookId === textbookId && unitTestTaskPassed(session)).toArray(),
+    ])
+    return { practiced: !!receipt, passedUnits: new Set(completed.flatMap(({ unitId }) => unitId ? [unitId] : [])) }
+  })
 }
 
 export async function readAssessment(userId: string, id: string) {
@@ -40,7 +67,7 @@ export function recordAnswer(
     session.updatedAt = answer.answeredAt
     if (session.answers.length === session.questions.length) session.completedAt = answer.answeredAt
     await db.assessments.put(session)
-    await rewardAssessmentAnswer(session, index)
+    if (session.completedAt) await settleAssessmentTask(session)
     return session
   })
 }

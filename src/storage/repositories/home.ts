@@ -45,6 +45,7 @@ export function readHome(userId: string) {
     return {
       state, inventory, refundable, coins, level: xpLevel(exp).level, achievements: achievements.map(({ achievementId }) => achievementId),
       pet: savedPet ?? initialHomePet(userId),
+      hasSavedPet: !!savedPet,
     }
   })
 }

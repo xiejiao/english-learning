@@ -1,5 +1,6 @@
 import type { HomeItemType, HomeSlotType } from '../../types/home'
 import { houseSlotId, initialHouse } from './catalog'
+import { forestScene, riversideScene } from './grade-seven-scenes'
 import { homeViewport, scenePosition } from './projection'
 import { starterPet } from './pet'
 
@@ -57,12 +58,15 @@ export interface HomeSceneLayout {
   houseStages?: Readonly<Partial<Record<string, HouseSceneStage>>>
   characters: readonly (SceneObject & Pick<(typeof sceneCharacters)[number], 'label' | 'role'>)[]
   petAssetId: string
+  petDefaultName?: string
+  petReactions?: readonly string[]
 }
 
-interface HouseSceneStage {
+export interface HouseSceneStage {
   label: string
   building: SceneObject
   scenery: readonly SceneObject[]
+  bridgePath?: boolean
 }
 
 const meadowLayout: HomeSceneLayout = {
@@ -135,10 +139,25 @@ const mountainLayout: HomeSceneLayout = {
     },
   },
   petAssetId: 'starter-calf',
+  petReactions: ['轻轻哞了一声。', '抬起头看了看你。', '晃了晃耳朵。'],
+}
+
+function gradeSevenLayout({ positions, ...scene }: typeof riversideScene): HomeSceneLayout {
+  return {
+    ...scene,
+    slots: sceneSlots.map((slot) => ({ ...slot, ...positions[slot.id] })),
+    characters: sceneCharacters.map((character) => ({ ...character, ...positions[character.id] })),
+  }
+}
+
+const textbookLayouts: Readonly<Partial<Record<string, HomeSceneLayout>>> = {
+  'fltrp-grade-7-upper': gradeSevenLayout(riversideScene),
+  'fltrp-grade-7-lower': gradeSevenLayout(forestScene),
+  'fltrp-grade-8-upper': mountainLayout,
 }
 
 export function homeSceneForTextbook(textbookId?: string) {
-  return textbookId === 'fltrp-grade-8-upper' ? mountainLayout : meadowLayout
+  return textbookLayouts[textbookId ?? ''] ?? meadowLayout
 }
 
 export function compareSceneDepth(a: SceneObject, b: SceneObject) {

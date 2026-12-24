@@ -1,7 +1,7 @@
 import Dexie, { liveQuery, type Transaction } from 'dexie'
-import { defaultReviewPolicy, explorationDailyLimit, rewardRules, streakCoins, streakMilestoneBadges, unitTestRewardPolicy } from '../../services/rewards/config'
+import { defaultReviewPolicy, explorationDailyLimit, rewardRules, streakCoins, streakMilestoneBadges } from '../../services/rewards/config'
 import { achievementId, questId, questProgress, rewardDay, rewardId, rewardTotals, rewardWordKey, studyStreak } from '../../services/rewards/rules'
-import { isFormalUnitTest, unitTestPerformance } from '../../services/rewards/unit-test'
+import { isCompletedUnitPractice, unitTestPerformance, unitTestTaskPassed } from '../../services/rewards/unit-test'
 import { DAILY_NEW_WORD_GOAL, DEFAULT_PERSONAL_DAILY_LIMIT, firstStudyDay, isDailyWordGoal, isPersonalDailyLimit, isSuggestedStudyMinutes } from '../../services/learning/new-words'
 import type { AssessmentSession } from '../../types/assessment'
 import type { StudySession, WordProgress } from '../../types/learning'
@@ -22,7 +22,7 @@ export function allRewards(userId: string) {
 
 const resultKinds = {
   study: ['new-word'],
-  practice: ['meaning-answer', 'spelling-answer', 'unit-test', 'unit-test-performance'],
+  practice: ['meaning-answer', 'spelling-answer', 'unit-practice-day', 'unit-test', 'unit-test-performance'],
   review: ['meaning-review', 'spelling-review'],
 } satisfies Record<string, EarnedRewardKind[]>
 
@@ -201,47 +201,20 @@ export async function rewardCompletedStudy(session: StudySession) {
   await settleDailyRewards(session.userId, at)
 }
 
-function objectiveKind(kind: string) {
-  if (kind === 'en-zh') return 'meaning-answer'
-  if (kind === 'spelling') return 'spelling-answer'
-}
-
-export async function rewardAssessmentAnswer(session: AssessmentSession, index: number) {
-  if (session.isDemo) return
-  const question = session.questions[index]
-  const answer = session.answers[index]
-  if (!question || !answer || answer.skipReason) return
-  const at = Date.parse(answer.answeredAt)
-  const kind = objectiveKind(question.kind)
-  const unitId = question.unitId ?? session.unitId
-  if (kind && unitId) {
-    const key = [unitId, question.wordId]
-    if (!await db.rewardEntries.get(rewardId(session.userId, kind, key))) {
-      const previous = await db.assessments.where('userId').equals(session.userId).toArray()
-      const alreadyAnswered = previous.some((round) => !round.isDemo
-        && round.answers.some((saved, position) => {
-          if (round.id === session.id && position >= index) return false
-          const item = round.questions[position]
-          return !saved.skipReason && item && (item.unitId ?? round.unitId) === unitId
-            && item.wordId === question.wordId && objectiveKind(item.kind) === kind
-        }))
-      await award(session.userId, kind, key, question.id ?? session.id, at,
-        answer.correct && !alreadyAnswered && !session.retryOf ? rewardRules[kind] : { exp: 0, coins: 0 })
-    }
+export async function settleAssessmentTask(session: AssessmentSession) {
+  if (!session.completedAt || !session.unitId) return
+  const at = Date.parse(session.completedAt)
+  if (isCompletedUnitPractice(session)) {
+    await award(session.userId, 'unit-practice-day', [rewardDay(new Date(at))], session.id, at)
+    return
   }
-  if (!session.unitId || !isFormalUnitTest(session)) return
-  const unitKey = [session.unitId]
-  const attemptKey = [session.unitId, session.id]
-  const [unitReceipt, attemptReceipt] = await db.rewardEntries.bulkGet([
-    rewardId(session.userId, 'unit-test', unitKey), rewardId(session.userId, 'unit-test', attemptKey),
-  ])
-  if (unitReceipt?.evidenceId === session.id || attemptReceipt) return
-  const previous = await db.assessments.where('[userId+unitId]').equals([session.userId, session.unitId]).toArray()
-  const priorTest = previous.some((round) => round.id !== session.id && isFormalUnitTest(round))
-  if (unitTestRewardPolicy.repeat === 'unit' && priorTest) return
-  const key = unitTestRewardPolicy.repeat === 'unit' ? unitKey : attemptKey
-  const earned = await award(session.userId, 'unit-test', key, session.id, at,
-    { ...rewardRules['unit-test'], exp: priorTest ? 0 : rewardRules['unit-test'].exp })
+  if (!unitTestTaskPassed(session)) return
+  const key = [session.unitId]
+  // Respect both legacy per-unit and legacy per-attempt settlements.
+  const paid = await db.rewardEntries.where('userId').equals(session.userId)
+    .filter((entry) => entry.kind === 'unit-test' && entry.key[0] === session.unitId).first()
+  if (paid) return
+  const earned = await award(session.userId, 'unit-test', key, session.id, at)
   if (!earned) return
   const performance = unitTestPerformance(session)
   if (performance) {

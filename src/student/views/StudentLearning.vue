@@ -10,6 +10,7 @@ import { useLearningStore } from '../../stores/learning'
 import { useTextbookStore } from '../../stores/textbook'
 import { useTextbookDirectoryStore } from '../../stores/textbook-directory'
 import QuestBoard from '../components/QuestBoard.vue'
+import AssessmentTasks from '../components/AssessmentTasks.vue'
 import ReviewQueueCard from '../components/ReviewQueueCard.vue'
 
 const family = useFamilyStore()
@@ -41,6 +42,7 @@ watch([() => catalog.status, () => catalog.textbook?.id, () => family.activeId],
         <CatalogState>
           <QuestBoard />
           <ReviewQueueCard />
+          <AssessmentTasks />
         </CatalogState>
       </aside>
 

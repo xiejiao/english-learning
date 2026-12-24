@@ -2,7 +2,7 @@ import type { PersonalWordReference } from './personal-vocabulary'
 import type { ReviewDimension } from './review'
 
 export type EarnedRewardKind = 'new-word' | 'meaning-answer' | 'spelling-answer' | 'meaning-review' | 'spelling-review'
-  | 'daily-goal' | 'daily-review' | 'unit-test' | 'unit-test-performance' | 'streak' | 'personal-added'
+  | 'daily-goal' | 'daily-review' | 'unit-practice-day' | 'unit-test' | 'unit-test-performance' | 'streak' | 'personal-added'
 export type CoinExpenseKind = 'home-purchase' | 'home-upgrade'
 export type RewardKind = EarnedRewardKind | CoinExpenseKind | 'home-refund' | 'badge-claim'
 

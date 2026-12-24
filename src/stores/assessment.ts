@@ -3,7 +3,7 @@ import { listDetections } from '../services/assessment/detection'
 import { personalPracticeUnits } from '../services/textbook/personal-vocabulary'
 import { listAssessments, readAssessment } from '../storage/repositories/assessments'
 import {
-  listMistakes, practiceAvailability, retryAssessment, skipAssessmentQuestion, startAssessment, submitAssessmentAnswer,
+  listMistakes, practiceAvailability, retryAssessment, skipAssessmentQuestion, startAssessment, startUnitTestTask, submitAssessmentAnswer,
 } from '../services/assessment/session'
 import type { PracticeScope, SkipReason } from '../types/assessment'
 import { useFamilyStore } from './family'
@@ -48,6 +48,9 @@ export const useAssessmentStore = defineStore('assessment', () => {
     async start(scope: PracticeScope, count: number) {
       const sources = await readSources()
       return startAssessment(sources.student, sources.textbook, sources, scope, count)
+    },
+    startUnitTask(unitId: string) {
+      return startUnitTestTask(getStudentId(), getTextbook(), catalog.units, unitId)
     },
     async retry(id: string, wrongOnly = false) {
       const { student, textbook, units } = await readSources()

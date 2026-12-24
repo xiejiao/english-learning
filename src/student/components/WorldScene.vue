@@ -54,9 +54,10 @@ async function render() {
   const ctx = canvas.value?.getContext('2d')
   if (!ctx) return
   const layout = props.layout
+  const stage = houseStage.value
   const layer = [
     ...layout.landscape, ...layout.characters,
-    ...(houseStage.value?.scenery ?? []),
+    ...(stage?.scenery ?? []),
     ...slots.value.map((slot) => ({ ...slot, assetId: slot.assetId ?? placedItem(slot.id)?.assetId })),
     ...(petObject.value ? [petObject.value] : []),
   ].sort(compareSceneDepth)
@@ -69,7 +70,7 @@ async function render() {
   ctx.save()
   ctx.scale(scaleX, scaleY)
   ctx.translate(-x, -y)
-  drawHomeBackground(ctx, layout, assets.get(layout.background))
+  drawHomeBackground(ctx, layout, assets.get(layout.background), stage)
   for (const object of layer) {
     drawHomeObject(ctx, object, object.assetId ? assets.get(object.assetId) : undefined)
   }

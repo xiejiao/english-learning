@@ -3,6 +3,7 @@ import { computed } from 'vue'
 import ActionLink from '../../shared/components/ActionLink.vue'
 import AppIcon from '../../shared/components/AppIcon.vue'
 import CatalogState from '../../shared/components/CatalogState.vue'
+import { assessmentSetupRoute } from '../../services/assessment/session'
 import { useLearningStore } from '../../stores/learning'
 import { useTextbookStore } from '../../stores/textbook'
 
@@ -48,6 +49,10 @@ const units = computed(() => catalog.units.map((unit) => ({
               </ActionLink>
               <ActionLink class="button secondary" :to="{ name: 'student-assessment', params: { unitId: unit.id } }">
                 单元自测
+              </ActionLink>
+              <ActionLink v-if="!catalog.textbook?.isDemo && learned === unit.words.length" class="button secondary"
+                :to="assessmentSetupRoute({ type: 'unit', unitId: unit.id }, true)">
+                单元测试任务
               </ActionLink>
             </div>
             <p v-else class="muted">暂无可学习的单词。</p>

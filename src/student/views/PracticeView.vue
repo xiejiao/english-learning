@@ -36,7 +36,7 @@ const question = computed(() => {
   return displayQuestion(response.value ? item : asWrittenTranslation(item))
 })
 const unitRoute = computed(() => session.value
-  ? assessmentSetupRoute(assessmentScope(session.value))
+  ? assessmentSetupRoute(assessmentScope(session.value), session.value.unitTestTask)
   : { name: 'student-home' })
 const resultRoute = computed(() => ({ name: 'student-result', params: { sessionId: session.value?.id } }))
 const waitingForAudio = computed(() => question.value?.kind === 'listening' && !played.value)
@@ -123,7 +123,7 @@ async function next() {
 
 <template>
   <div class="assessment-page study-flow">
-    <RouterLink class="back-link" :to="unitRoute"><AppIcon name="back" :size="17" /> 返回练习</RouterLink>
+    <RouterLink class="back-link" :to="unitRoute"><AppIcon name="back" :size="17" /> {{ session?.unitTestTask ? '返回测试任务' : '返回练习' }}</RouterLink>
     <p v-if="loading" class="card state" role="status">正在读取练习…</p>
     <div v-else-if="loadError" class="card state" role="alert">
       <p>练习读取失败，请重试。</p>

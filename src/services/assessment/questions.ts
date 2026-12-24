@@ -68,7 +68,8 @@ export function practiceWordKey(unitId: string, wordId: string) {
 }
 
 export function countPracticeWords(words: PracticeWord[]) {
-  return words.filter(({ word }) => word.word?.trim() && word.meanings.some(({ zh }) => zh.trim())).length
+  return new Set(words.flatMap(({ unitId, word }) =>
+    word.id && word.word?.trim() && word.meanings.some(({ zh }) => zh.trim()) ? [practiceWordKey(unitId, word.id)] : [])).size
 }
 
 export function generateQuestions(targets: PracticeWord[], requested: number) {

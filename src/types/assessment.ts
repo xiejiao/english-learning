@@ -42,6 +42,7 @@ export interface AssessmentSession {
   unitId?: string
   unitTitle?: string
   scopeType?: PracticeScope['type']
+  unitTestTask?: true
   textbookTitle: string
   isDemo: boolean
   retryOf?: string
