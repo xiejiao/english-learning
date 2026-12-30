@@ -3,7 +3,7 @@ import { badgeReceipt, badgeReward } from '../../services/rewards/badges'
 import { checkInStreak, completedCheckInDays, freezeStartKey, monthlyCheckInProgress } from '../../services/rewards/check-in-calendar'
 import { achievementId, rewardDay, rewardTotals, studyStreak, xpLevel } from '../../services/rewards/rules'
 import { hasStudiedWord, studyWordKey } from '../../services/learning/new-words'
-import { masteredWords } from '../../services/learning/mastery'
+import { countCrossDaySpelling, masteredWords } from '../../services/learning/mastery'
 import type { BookVocabulary } from '../../services/textbook/personal-vocabulary'
 import { db } from '../db'
 import { allRewards, creditBadgeCoins } from './rewards'
@@ -11,7 +11,7 @@ import { allRewards, creditBadgeCoins } from './rewards'
 export function readGrowth(userId: string, books: BookVocabulary[], now = Date.now()) {
   return db.transaction('rw', [
     db.rewardEntries, db.rewardAchievements, db.settings, db.studySessions, db.assessments,
-    db.reviewCards, db.reviewLogs, db.personalVocabulary, db.wordProgress,
+    db.reviewCards, db.reviewLogs, db.reviewSessions, db.personalVocabulary, db.wordProgress,
   ], async () => {
     const [entries, saved, studies, assessments, cards, logs, personal, progress] = await Promise.all([
       allRewards(userId), db.rewardAchievements.where('userId').equals(userId).toArray(),
@@ -27,6 +27,11 @@ export function readGrowth(userId: string, books: BookVocabulary[], now = Date.n
     if (!setting) await db.settings.put({ key, value: freezeStart })
     const streak = checkInStreak(entries, day, freezeStart).streak
     const mastered = masteredWords(assessments, logs, cards, progress)
+    const spellingSessionIds = [...new Set(logs.filter(({ source, correct }) =>
+      source === 'objective-spelling' && correct === true).map(({ sessionId }) => sessionId))]
+    const reviewSessions = await db.reviewSessions.bulkGet(spellingSessionIds)
+    const eligibleSessionIds = new Set(reviewSessions.flatMap((session) =>
+      session?.userId === userId && !session.isDemo ? [session.id] : []))
     const finished = new Set(studies.filter(({ status, isDemo }) => status === 'completed' && !isDemo)
       .flatMap(({ items }) => items.filter(hasStudiedWord).map(({ unitId, word }) => studyWordKey(unitId, word.id))))
     const units = books.filter(({ textbook }) => !textbook.isDemo).flatMap(({ units }) => units).filter((unit) => {
@@ -34,7 +39,8 @@ export function readGrowth(userId: string, books: BookVocabulary[], now = Date.n
       return words.length && words.every(({ id }) => finished.has(studyWordKey(unit.id, id)))
     })
     const metrics = {
-      learned: finished.size, meaning: mastered.meaning.size, spelling: mastered.spelling.size, both: mastered.both.size,
+      learned: finished.size, spelling: mastered.spelling.size, both: mastered.both.size,
+      crossDaySpelling: countCrossDaySpelling(logs, progress, eligibleSessionIds),
       units: units.length, streak: studyStreak(entries, day).longest,
       reviews: new Set(logs.map(({ cardId, reviewedAt }) => JSON.stringify([cardId, rewardDay(new Date(reviewedAt))]))).size,
       personal: personal.filter(({ manuallyAdded, reference }) => manuallyAdded && mastered.both.has(studyWordKey(reference.unitId, reference.wordId))).length,
@@ -68,13 +74,13 @@ export function readGrowth(userId: string, books: BookVocabulary[], now = Date.n
         description: `累计达标 ${Math.min(monthly.count, monthly.threshold)}/${monthly.threshold} 天`,
       })
     }
-    const badges = [
-      ...achievements.map(({ id, icon, title, description }) => ({ id, icon, title, description })),
-      ...monthlyBadges,
-    ].map((badge) => {
-      const receipt = badgeReceipt(entries, badge.id)
-      return { ...badge, unlocked: unlocked.has(badge.id) || !!receipt,
-        coins: badgeReward(badge.id)?.coins ?? 0, claimed: !!receipt }
+    const badges = [...achievements, ...monthlyBadges].map((badge) => {
+      const { id, icon, title, description } = badge
+      const receipt = badgeReceipt(entries, id)
+      const crossDayProgress = 'metric' in badge && badge.metric === 'crossDaySpelling'
+        ? { current: Math.min(metrics.crossDaySpelling, badge.threshold), total: badge.threshold } : undefined
+      return { id, icon, title, description, crossDayProgress, unlocked: unlocked.has(id) || !!receipt,
+        coins: badgeReward(id)?.coins ?? 0, claimed: !!receipt }
     })
     const level = xpLevel(exp)
     const seenKey = `rewardSeenLevel:${userId}`

@@ -1,6 +1,6 @@
 import { State } from 'ts-fsrs'
 import { masteryDays } from '../rewards/config'
-import { rewardDay } from '../rewards/rules'
+import { rewardDay, rewardWordKey } from '../rewards/rules'
 import type { AssessmentSession, QuestionKind } from '../../types/assessment'
 import type { ReviewCard, ReviewDimension, ReviewLog } from '../../types/review'
 import { firstStudyDay, studyWordKey } from './new-words'
@@ -9,6 +9,19 @@ import type { WordProgress } from '../../types/learning'
 export function objectiveDimension(kind: QuestionKind): ReviewDimension | undefined {
   if (kind === 'en-zh') return 'meaning'
   if (kind === 'spelling') return 'spelling'
+}
+
+export function countCrossDaySpelling(logs: ReviewLog[], words: WordProgress[], reviewSessionIds: ReadonlySet<string>) {
+  const firstDays = new Map(words.map((word) => [JSON.stringify(rewardWordKey(word)), firstStudyDay(word)]))
+  const recalled = new Set<string>()
+  for (const log of logs) {
+    if (log.dimension !== 'spelling' || log.source !== 'objective-spelling'
+      || log.correct !== true || !reviewSessionIds.has(log.sessionId)) continue
+    const key = JSON.stringify(rewardWordKey(log))
+    const firstDay = firstDays.get(key)
+    if (firstDay && rewardDay(new Date(log.reviewedAt)) > firstDay) recalled.add(key)
+  }
+  return recalled.size
 }
 
 function masteryEvidence(assessments: AssessmentSession[], logs: ReviewLog[]) {

@@ -152,6 +152,9 @@ defineExpose({ showBadges })
             <li v-for="badge in displayedBadges.slice(start, end)" :key="badge.id" :class="{ 'badge-unlocked': badge.unlocked }">
               <GameItemSlot :label="badge.title" :icon="badge.icon" :quantity="badge.claimed ? '已领' : badge.unlocked ? '可领取' : '待解锁'">
                 <p class="muted">{{ badge.description }}</p>
+                <p v-if="badge.crossDayProgress && (!badge.unlocked || badge.crossDayProgress.current === badge.crossDayProgress.total)" class="muted">
+                  已跨天答对 {{ badge.crossDayProgress.current }}/{{ badge.crossDayProgress.total }} 个词
+                </p>
                 <button v-if="badge.unlocked && !badge.claimed" type="button" class="badge-claim button game-button"
                   :disabled="!!claiming" :aria-label="`${badge.title}，领取 ${badge.coins} 金币`" @click="claimBadge(badge.id)">
                   {{ claiming === badge.id ? '领取中…' : `领取 +${badge.coins} 金币` }}

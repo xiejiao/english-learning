@@ -53,7 +53,7 @@ export const standardBadgeCoins = 5
 
 export const achievements = [
   { id: 'first-steps', metric: 'learned', threshold: 1, icon: 'spark', title: '初次启程', description: '完成首次有效学习' },
-  { id: 'meaning-beginner', metric: 'meaning', threshold: 5, icon: 'book', title: '记忆新手', description: '稳定掌握 5 个单词的词义' },
+  { id: 'meaning-beginner', metric: 'crossDaySpelling', threshold: 5, icon: 'book', title: '记忆新手', description: '每个词从首次学习的第二天起计算，在今日考核中累计拼写答对 5 个不同的词' },
   { id: 'spelling-champion', metric: 'spelling', threshold: 5, icon: 'check', title: '拼写达人', description: '稳定掌握 5 个单词的拼写' },
   ...streakMilestoneBadges,
   { id: 'unit-explorer', metric: 'units', threshold: 1, icon: 'layers', title: '单元探索者', description: '学完一个教材单元的新词' },
